@@ -180,7 +180,28 @@ st.markdown("""
     font-weight: 600 !important;
 }
 
+/* Fix TransitPulse heading visibility */
+.stApp h1,
+.stApp h2,
+.stApp h3 {
+    color: #172554 !important;
+    opacity: 1 !important;
+    font-weight: 800 !important;
+}
 
+/* Fix welcome message */
+.stApp [data-testid="stMarkdownContainer"] h1,
+.stApp [data-testid="stMarkdownContainer"] h2,
+.stApp [data-testid="stMarkdownContainer"] p {
+    color: #172554 !important;
+    opacity: 1 !important;
+}
+
+/* Improve tab visibility */
+.stTabs [data-baseweb="tab"] {
+    color: #172554 !important;
+    opacity: 1 !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
@@ -329,28 +350,6 @@ div.stButton > button:focus {
     padding: 25px 0 5px 0;
 }
 
-/* Fix TransitPulse heading visibility */
-.stApp h1,
-.stApp h2,
-.stApp h3 {
-    color: #172554 !important;
-    opacity: 1 !important;
-    font-weight: 800 !important;
-}
-
-/* Fix welcome message */
-.stApp [data-testid="stMarkdownContainer"] h1,
-.stApp [data-testid="stMarkdownContainer"] h2,
-.stApp [data-testid="stMarkdownContainer"] p {
-    color: #172554 !important;
-    opacity: 1 !important;
-}
-
-/* Improve tab visibility */
-.stTabs [data-baseweb="tab"] {
-    color: #172554 !important;
-    opacity: 1 !important;
-}
 </style>
 """, unsafe_allow_html=True)
 
