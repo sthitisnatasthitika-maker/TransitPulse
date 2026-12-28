@@ -1,0 +1,2677 @@
+route_id,service_id,trip_id,trip_headsign
+CTC0005D,daily,5974,Kataka
+BRP0002D,daily,792,Brahmapur
+CTC0002U,daily,293,Lanjhigarh
+CTC0006U,daily,296,Rayagada
+ANG0005U,daily,256,Jayapur
+VIZ0008U,daily,259,Chitrakonda
+BRP0002U,daily,432,Balimela
+PAD0005U,daily,264,Brahmapur
+MPT0012U,daily,744,Bhanjanagar
+ROU0016U,daily,5708,Jayapur
+BOL0022U,daily,7673,Brahmapur
+SAB0003U,daily,165,Sunabeda
+VIZ0005U,daily,237,Umarkot
+CTC0021U,daily,6813,Chitrakonda
+CTC0021D,daily,6819,Kataka
+BSR0012D,daily,726,Bhubaneswar [BSABT]
+VIZ0009U,daily,268,Jagadalpur(CG)
+BRP0010U,daily,650,Chandahandi
+JPR0048D,daily,8181,Nabarangpur
+VIZ0009D,daily,269,Visakhapatnam(AP)
+JPR0011U,daily,453,Sorada
+BPT0012D,daily,833,Bhabanipatana
+JPR0011D,daily,657,Jayapur
+BSR0056U,daily,775,Sinapali
+BJN0003U,daily,53,Kalimela
+SAB0013D,daily,694,Sambalpur
+BSR0048U,daily,733,Motu
+JE_0207U,daily,4612,Kolkata (Babu Ghat)
+JE_0043U,daily,6623,Ghatagaon
+JE_0043D,daily,6636,Bhabanipatana
+BSR0013U,daily,390,Koraput
+JE_0235U,daily,6718,Bhilai (CG)
+JE_0234U,daily,6685,Mayapur (WB)
+JE_0239D,daily,7956,Puri
+BAR0045D,daily,426,Baragada
+NAU0013D,daily,8003,Khadial Road
+BSR0042U,daily,474,Machhakunda
+JE_0012U,daily,4602,Puri
+JE_0012D,daily,4603,Sundaragada
+JE_0038U,daily,5883,Nabarangpur
+JE_0009U,daily,4675,Puri
+JE_0025U,daily,6181,Baleshwar
+JE_0023D,daily,6008,Puri
+JE_0004D,daily,4577,Thermal
+JE_0023U,daily,5992,Badabil
+JE_0208U,daily,4762,Asansol(Chelidanga)
+JE_0201D,daily,4596,Jayapur
+JE_0008D,daily,7938,Harisankar Temple
+JE_0015D,daily,5990,Puri
+JE_0209D,daily,4912,Jharsuguda
+JE_0202U,daily,4587,Vijayawada (AP)
+JE_0202D,daily,4588,Nabarangpur
+JE_0041U,daily,6534,Raurkela
+JE_0250D,daily,7781,Puri
+JE_0030D,daily,5081,Brahmapur
+JE_0206U,daily,4610,Simanchalam
+ROU0017D,daily,6890,Raurkela
+SAB0013U,daily,687,Mukhiguda
+VIZ0006U,daily,249,MV79
+VIZ0006D,daily,255,Visakhapatnam(AP)
+VIZ0012U,daily,348,Malkangiri
+SAB0004D,daily,712,Jharsuguda
+ROU0017U,daily,5775,Nayagada
+ROU0014D,daily,5581,Raurkela
+ROU0014U,daily,5573,Asika
+MPT0020U,daily,5154,Kotsamalai
+CTC0003U,daily,294,Mukhiguda
+BSR0041U,daily,461,Malkangiri
+BSR0091D,daily,5578,Bhubaneswar [BSABT]
+BSR0041D,daily,473,Bhubaneswar [BSABT]
+BSR0022U,daily,59,Jharsuguda
+BSR0022D,daily,633,Bhubaneswar [BSABT]
+BSR0051U,daily,751,Paralakhemundi
+BSR0051D,daily,752,Bhubaneswar [BSABT]
+JPR0040U,daily,5089,Kataka
+JPR0040D,daily,5085,Baribetta
+BJN0007U,daily,153,Indravati
+JPR0004D,daily,414,Jayapur
+BJN0007D,daily,154,Bhanjanagar
+JPR0004U,daily,412,Kataka
+JPR0026D,daily,573,Jayapur
+BSR0023D,daily,548,Bhubaneswar [BSABT]
+JPR0021D,daily,639,Jayapur
+BAR0044U,daily,422,Brahmapur
+JPR0023D,daily,557,Jayapur
+BRP0004D,daily,442,Brahmapur
+BRP0004U,daily,440,Chitrakonda
+BSR0107D,daily,8187,Bhubaneswar [BSABT]
+BRP0011U,daily,910,Nabarangpur
+BJN0011U,daily,5882,Nandapur
+BOL0008D,daily,901,Balangir
+BOL0008U,daily,900,Damanjodi
+BSR0107U,daily,8186,Indravati
+BOL0004D,daily,326,Balangir
+BPT0005D,daily,706,Bhabanipatana
+BAR0045U,daily,425,Kataka
+BSR0023U,daily,60,Thermal
+BAR0047D,daily,439,Jharsuguda
+BAR0047U,daily,437,Malkangiri
+ANG0004U,daily,251,Damanjodi
+BSR0054U,daily,758,Raurkela
+CTC0018U,daily,3974,Nabarangpur
+BSR0012U,daily,382,Umarkot
+BSR0054D,daily,759,Bhubaneswar [BSABT]
+BPT0002U,daily,462,Brahmapur
+BPT0001D,daily,42,Bhabanipatana
+CTC0015D,daily,4195,Bhubaneswar [BSABT]
+BSR0046D,daily,710,Bhubaneswar [BSABT]
+BOL0002U,daily,318,Khadial Road
+BSR0057D,daily,779,Bhubaneswar [BSABT]
+BSR0065D,daily,823,Bhubaneswar [BSABT]
+BAR0043D,daily,417,Baragada
+MKL0010D,daily,486,Jayapur
+MPT0011U,daily,677,Brahmapur
+BOL0001U,daily,317,Phulbani
+BSR0063D,daily,806,Bhubaneswar [BSABT]
+CTC0017D,daily,836,Kataka
+VIZ0013D,daily,356,Visakhapatnam(AP)
+JPR0006D,daily,651,Jayapur
+PAD0001U,daily,245,Bhabanipatana
+ANG0008U,daily,528,Baripada
+BJN0001U,daily,434,Kataka
+ANG0006D,daily,876,Anugola
+SAB0006D,daily,713,Sambalpur
+CTC0007D,daily,4156,Kataka
+CTC0009U,daily,300,Asika
+BOL0007D,daily,324,Balangir
+MPT0010D,daily,696,Puri
+NAU0002D,daily,545,Nuapada
+NWP0007D,daily,616,Jayapur
+KOJ0046U,daily,920,Bhubaneswar [BSABT]
+CTC0009D,daily,4181,Kataka
+JPR0024D,daily,555,Jayapur
+KOJ0037U,daily,114,Akhandalmani
+BSR0055U,daily,769,Badagada so
+MPT0021D,daily,5705,Puri
+BSR0037D,daily,480,Bhubaneswar [BSABT]
+BIR0009ZZ,daily,5506,Biramaharajpur MBS
+NAU0002U,daily,498,Mukhiguda
+SUN0004U,daily,281,Sonpur
+PBN0002D,daily,286,Phulbani
+BAM0007U,daily,3772,Bamra
+PBN0020U,daily,4874,Kataka
+KUJ0024ZZ,daily,7692,Kujanga
+BSR0065U,daily,822,Kantamala
+JPR0048DU,daily,8182,Nabarangpur
+DMS0004U,daily,2163,Duburi Chhaka
+PBN0031D,daily,7872,Phulbani
+ROU0022D,daily,8216,Sector 2
+PBN0003D,daily,861,Phulbani
+SAB0006U,daily,173,Phulbani
+BRP0007D,daily,448,Brahmapur
+BRP0007U,daily,445,Nabarangpur
+BSO0003U,daily,6785,CHANUA SDR
+BSO0002U,daily,1260,SRIRAMPUR BALASORE
+DGN0010ZZ,daily,5898,Deogaon Block
+SUN0015U,daily,7978,DHARMAGADA OSRTC
+LAH0012ZZ,daily,6584,LAHUNIPADA GP
+BJN0010U,daily,5007,Kataka
+KOJ0038D,daily,846,Kendujhar
+MOH0011U,daily,7736,GORADOMA
+GOP0017U,daily,6554,GOP - CHC
+KUC0002U,daily,1003,Dumermal
+KUL0025U,daily,5566,KULIANA CHOWK
+ATH0003U,daily,7851,Binkeyee
+JUJ0014U,daily,4440,Kusanpuri Jmr
+BON0014U,daily,6827,SIHIDIHA CLG
+BON0003U,daily,2074,Indrapur MBS
+PAI0003U,daily,2805,Lakhamaraa
+TIG0005U,daily,3227,BIDHARPUR a
+PAI0002U,daily,2796,Bukramunda CHC
+BDH0001U,daily,1926,Baragochha
+RED0004U,daily,3775,Bhaliakata RKL
+TUR0013ZZ,daily,6402,Turekela BHQ
+PTP0004U,daily,5201,Gangadahani
+PAI0005U,daily,2817,Saraikela
+KUL0005U,daily,5568,jagananthapur end
+PAN0011U,daily,7213,Gadabakatara
+TUR0011U,daily,3898,Lathore
+KUL0004U,daily,7813,Dumurdiha GP
+TIT0011U,daily,4885,Alanda Bangomunda
+BPL0003U,daily,1526,Satalma
+KTM0001U,daily,1529,Ghantapada Kantamal
+BDH0002U,daily,1939,Ambajari Gajapati
+RAM0005ZZ,daily,7438,Ramanaguda
+KUJ0022ZZ,daily,6440,Kujanga
+KSA0035U,daily,6925,KARANJIAPADA mbs
+KEP0001U,daily,3641,Phorada kdp
+BDH0010ZZ,daily,5380,Boudh bus stand
+BOG0011ZZ,daily,5405,Boipariguda(GPS)
+DSR0011U,daily,8131,SEMILIGUDA BUS STAND
+BSO0001U,daily,2505,kasafal
+KUJ0021ZZ,daily,6235,Kujanga
+KEP0004U,daily,3647,Keshpur kdp
+TIT0014U,daily,7522,Harishankar MBS
+KUL0026ZZ,daily,5571,Chandua Block office
+POT0001U,daily,1779,Talagalur
+ODA0001U,daily,2441,kamalanga kml
+KUL0016U,daily,5322,Mundhabani
+TIG0006U,daily,3301,Gadadharpur
+ODA0003U,daily,2662,Nimidha
+NIA0003U,daily,2012,Tihudi
+DMS0001U,daily,2153,Endalaba Kalanda
+RAS0003U,daily,4633,Bari Mound
+KAM0001U,daily,931,Sogar
+DSA0007U,daily,3229,Saptasajya Temple
+KAM0002U,daily,1600,GANGIJODI
+HBA0001U,daily,1655,Talagaon(Harabanga)
+DMS0002U,daily,2156,Banamallipur
+KAM0004U,daily,2644,Kotagara
+DSA0010U,daily,3073,Radhadeipurschoo
+HIN0005U,daily,2766,Thokar
+JHP0014U,daily,5017,Tangrusahi mbj
+BAN0002U,daily,1690,Pandalam
+RNR0002U,daily,3525,Bagapatia Chhak
+RAR0003U,daily,2005,Naksara
+TIG0004U,daily,3225,Bhiruda
+PAJ0001U,daily,3307,SARKISHORPAL
+DSA0008U,daily,3212,Kapilash
+RAR0002U,daily,2017,Chhelianali
+JUJ0005U,daily,3756,Jayantpur Jmr
+RNR0014U,daily,3500,Talchua Market
+JUJ0002U,daily,6048,Jayantpur Jmr
+DSA0001U,daily,3213,Balyamba GP Office
+KUL0001U,daily,5197,Gangraj HM temple
+BAN0001U,daily,1658,Kalapathar MBS
+BAS0003U,daily,3758,Karanjadia
+KPK0004U,daily,2712,Matiabhata
+BOT0003U,daily,6640,Gopinathpur Gp
+HIN0008U,daily,3407,GURUJANGA HIN
+HIN0003U,daily,2745,Nimbhali
+KKD0004U,daily,3308,Marambur KK
+BAS0010U,daily,3827,Highschoolchhaka
+KKD0001U,daily,3304,SUNDARMUNDI
+OUP0007ZZ,daily,5570,Talakia
+GAR0002U,daily,2056,Tarpur Bypass
+BGM0004U,daily,3893,Jamakhunta
+DER0003U,daily,3667,Karilopatna Hata
+BDK0001U,daily,6881,Anijo
+BPD0011ZZ,daily,6387,New Bus stand BLP
+JHP0001U,daily,1743,Chakidi
+DER0005U,daily,3591,Narasinghapur Gdgopa
+NUJ0023ZZ,daily,6936,naugaon block
+KRR0003U,daily,2832,Sunari Sikuan
+NPA0001U,daily,5704,Amodi
+PGH0010U,daily,3929,Ghasian
+TIH0004ZZ,daily,5486,TIHIDI A
+NIL0003U,daily,2721,Tentulia Nilagiri
+GON0009U,daily,2703,Sorisiapada
+JHP0016ZZ,daily,5521,Jashipur BHQ
+GON0002U,daily,2707,Khankira
+TIH0002U,daily,7477,Bodak
+AMB0003U,daily,3780,Bhatli K
+BHO0006U,daily,7452,KIRTANIA
+PAJ0011ZZ,daily,7272,PARJANG
+AUL0001U,daily,4245,KOLIDIHA
+DSA0012U,daily,3233,Parikheda
+BHD0002U,daily,4462,ODASALA
+KKD0005U,daily,3310,RAIBOL  KK
+DPR0001U,daily,2976,CISF
+KPK0003U,daily,2702,Changaria
+MRS0004U,daily,3607,Antei
+KUK0002U,daily,3834,HARADAKHANDI CHAKA
+BOG0014ZZ,daily,8224,Boipariguda(GPS)
+KKD0018ZZ,daily,6906,Kankadahad
+ODA0006U,daily,2669,Gundichapada
+PIP0014U,daily,3331,SARASWATIPUR MEDICAL
+PIP0024U,daily,6972,Jatani Station
+GDV0003U,daily,1759,Badangomunda
+BPD0003U,daily,3903,Bajal sagar BLP
+BLD0004U,daily,3900,Sikachhida
+KOM0016U,daily,7664,NUAPADA MBS
+BRI0005U,daily,5189,Sathibhuni Chhaka
+SAA0009U,daily,5910,Jurabandh Saintala
+GOP0021U,daily,7069,Puri(GPS)
+DHT0004U,daily,5641,Pattapur DHT
+BDK0009U,daily,3504,Gujidarada
+PAI0001U,daily,2791,Gangadabar MBS
+KUK0005U,daily,5110,MADANMOHANPUR
+TLQ0010U,daily,5659,Gopalaprasad
+KUL0002U,daily,5203,Ghodapal Padia
+BDK0004U,daily,7393,Arnapal
+NAL0011U,daily,5952,Baddharpur
+KSG0001U,daily,1737,sirjapali
+KNN0025U,daily,6563,Biratoei Village
+CHT0004U,daily,5283,Badakelajhuri
+CHT0016U,daily,5752,Patasunapur
+JBA0003U,daily,2747,Gothuguda
+PAN0010U,daily,7188,Dabugam
+BUG0004U,daily,1105,Arakhapur
+SUK0003U,daily,2052,Duburi Chhaka
+NIL0001U,daily,5490,BAINCHA NIL
+GOP0022ZZ,daily,7170,Gop- Block Office
+CHK0008U,daily,3948,Gangadharpur Block Office
+SAT0012ZZ,daily,6969,RMC Campus
+BTN0002U,daily,1306,Mahisasole
+RNR0001U,daily,1851,Nagad
+JHP0018ZZ,daily,7805,Jashipur MBJ
+BSR0047U,daily,746,Kamaladiha
+GOP0010U,daily,6556,GOP - CHC
+SAT0011ZZ,daily,5509,RMC Campus
+BGN0013ZZ,daily,6724,BADAGAN GPS
+BOM0002U,daily,1257,Pandasguda
+SKD0003U,daily,7240,Gudiapatana skd
+KNN0004U,daily,2862,Anlajodi
+BUG0015ZZ,daily,5440,BUGUDA GPS
+TIH0011ZZ,daily,5385,Tihidi
+RNP0006U,daily,6385,Godipada road
+GOL0013U,daily,4948,Karmat Golamunda
+BOT0001U,daily,7402,BaradeswarTodanga GP
+JHM0002U,daily,2653,Cheptiamba
+KUT0001ZZ,daily,5479,Kutra
+CHT0015U,daily,5781,SURALA GP
+NGS0010ZZ,daily,6735,"Nuagaon, Sundargarh"
+MOH0004U,daily,3648,jubo
+SGD0016ZZ,daily,5431,SHERAGADA ABS
+AGH0001U,daily,1366,Khaksa
+NGN0023ZZ,daily,6824,Nuagaon
+GNA0002U,daily,1492,Badasilinga
+GNA0008ZZ,daily,5445,GANIA ATAL
+OGN0009U,daily,2689,Komanda MBS
+KNN0017U,daily,3092,KARAMALA
+NIS0011ZZ,daily,8101,Nischintakoili HQ
+TAN0001U,daily,1914,Kakhadi Kataka
+DIG0004U,daily,5120,GADAGOVINDAPUR
+BAD0002U,daily,1675,GALLIPINDILLI
+KOL0001ZZ,daily,6135,KOLNARA ONE
+NGR0009ZZ,daily,5497,NAYAGADA NEWBUSSTAND
+LMP0012ZZ,daily,8143,Lamtaput
+KIS0010U,daily,5658,Ichhapur AB
+RNP0005U,daily,2775,JANKIA GP
+KDP0015ZZ,daily,5528,KHANDAPADA ABS
+KMD0018ZZ,daily,7975,Karlamunda Block
+BOD0004U,daily,1029,Karlakot
+KUT0002U,daily,2301,Nuagaon(Rangamati)
+BGN0012U,daily,6720,Bansikar SDG
+BHU0004U,daily,3576,Odisha GP BBN
+KUT0003U,daily,2429,Taarkera
+RAI0020ZZ,daily,7288,Raighar
+OGN0003U,daily,2687,Banthapur
+KPD0012U,daily,6381,Autonomus Collage
+MRL0002U,daily,3908,Bankel
+TAI0003U,daily,1938,Lendo Chhaka
+PNG0002U,daily,1786,Katapanga(Kiamunda)
+BSR0038D,daily,120,Bhubaneswar [BSABT]
+PNG0003U,daily,1794,Luising
+OGN0012ZZ,daily,5422,Odangaon
+TAI0004U,daily,1945,Jankia Chhaka
+NGN0002U,daily,2179,Haripur Odogaon Rd
+HIT0004U,daily,5052,Durbandha
+SGD0012ZZ,daily,5424,Sheragada
+SGD0014ZZ,daily,8060,SHERAGADA ABS
+BHT0014U,daily,5376,Artal
+KUK0001U,daily,1186,Regidi Chhowk
+SGD0013ZZ,daily,5426,Sheragada
+SKD0006U,daily,1060,Bhishamgri
+KUK0004U,daily,5102,Asika Road (BAM)
+RNP0002U,daily,2714,Champagarh
+KKD0002U,daily,3306,KUTURIA
+PAU0003U,daily,7711,Tadakasahi Patrapur
+NGD0008U,daily,5640,Sambalapur
+NAL0010U,daily,5389,Hatikhoj
+GHA0027U,daily,6523,ukhuchabeda gtn
+RNP0013U,daily,4104,KHAMANA ROAD
+LAH0014ZZ,daily,6586,LAHUNIPADA GP
+SKD0001U,daily,8052,Dayandhipur
+HIT0005U,daily,5054,ALLAPUR
+NUJ0024ZZ,daily,6944,naugaon block
+JHM0004U,daily,2539,Telnadigam
+RAS0001U,daily,2387,Kusuma Field
+DPR0002U,daily,2978,Tulasipur
+TUR0010U,daily,3897,Chaulsukha
+RKK0004U,daily,1735,Charipokhari
+NGN0003U,daily,2181,Khanduagaon
+UDA0009ZZ,daily,5504,Udala
+NAD0010ZZ,daily,7155,Dhangarbheja MBS
+KAL0007U,daily,7123,katanpali
+RDG0003U,daily,1005,Champi RGD
+ASK0004U,daily,2735,GAHANGU
+SUN0013D,daily,829,Sundaragada
+SKD0005U,daily,7235,Pudamari
+PNG0016U,daily,5824,Pairaju
+PAU0002U,daily,7709,Buratala
+BGN0014ZZ,daily,6729,BADAGAN GPS
+SOH0001U,daily,2757,Jhar
+HIN0002U,daily,2742,Sanjapada
+KOK0002U,daily,1320,Badpodaguda
+BMB0012ZZ,daily,7321,Gandhi Chhak Badamba
+JE_0003U,daily,4580,Puri
+KOK0001U,daily,1259,Gambhariguda
+BON0006U,daily,6829,Bhalupani
+NAD0009ZZ,daily,7037,Dhangarbheja MBS
+JHG0010U,daily,3757,Kantatikira (JSG)
+KSG0015ZZ,daily,7707,Kesinga Bus Stand
+KOL0002U,daily,1521,Pujariguda RGD
+BDK0002U,daily,1229,Sahada
+DER0012U,daily,7057,BENIPUR CHHAK
+RAY0010U,daily,7004,Burukhata
+KTP0003U,daily,1804,Botakhala
+MKL0002D,daily,338,Malkangiri
+KOM0005U,daily,1631,MBS Chanamunda
+BLD0001U,daily,2836,Karlapita
+HIT0001U,daily,1041,Regidi Chhowk
+TAI0002U,daily,1909,Ugratara Chhaka
+MOH0010ZZ,daily,7479,Mohana MBS
+RAI0001U,daily,2004,Kaudola GP
+SKD0017U,daily,7993,NADI BANDHA CHHAKA (KARAKHANDI)
+ASK0017U,daily,7473,DHANIJA
+KOT0018ZZ,daily,8160,Kotpad depot
+SGD0015ZZ,daily,5430,SHERAGADA ABS
+PAU0004U,daily,7719,Patrapur Ganjam
+HIT0003ZZ,daily,7733,HINJILICUT BUS STAND
+CHA0005U,daily,1636,JyotipurH
+NIS0003DU,daily,7419,Tarat N
+NGD0003U,daily,3219,Tangili
+GSP0002U,daily,1641,Saladei (Ghasipur)
+GUD0001U,daily,2533,Madhukupuda
+PNG0006U,daily,1811,Pangaupersahi
+GON0011U,daily,2279,Kaluriapatana
+JHU0035U,daily,8211,MANDAMA mbs
+NAL0012U,daily,7690,Bhatel
+JBA0002U,daily,2738,GPS Badanki
+DUN0001U,daily,5800,RAMPUR WOMENS COLLEG
+GON0015ZZ,daily,7572,Gondia
+CHT0003U,daily,7401,Kotilingi
+GHA0028U,daily,6526,Khantaghara
+MRL0001U,daily,3895,Malisira
+TKM0023U,daily,4302,jamubani mbj
+AUL0003U,daily,4259,MOHANPUR
+GHA0026U,daily,6521,SARASPASI
+BIN0006ZZ,daily,5463,BINIKA MBS
+TKM0022U,daily,4221,Kesdiha
+GON0001U,daily,1943,karamulpatana
+AGH0003U,daily,1647,Badabhuindesh
+ASK0016ZZ,daily,5415,Aska (MBS)
+BHE0003U,daily,7947,Patarpali Chowk
+KRT0007ZZ,daily,6455,Koraput(GPS)
+NIS0002U,daily,1475,Salepur MBS
+RAI0007U,daily,2145,Hatigam
+BPL0002U,daily,1517,Sohela BPL
+KOS0014ZZ,daily,7074,Kosagumunda
+SKD0004U,daily,7108,Taptapani(GPS)
+TEL0024U,daily,3011,Marda telkoi
+KAA0012ZZ,daily,7693,Kalampur MBS
+PTM0002U,daily,1581,Badamohanpur GP
+KKD0006U,daily,3309,BAHADAPAL K
+BAD0001U,daily,1630,Pedawalda
+BIR0011U,daily,5827,SAGAJURI BMPUR SNP
+RAI0023U,daily,7328,Khiloli
+TEL0017U,daily,2973,Bimala MBS
+TEL0026U,daily,4803,BinjhabahaI
+KUC0013ZZ,daily,5783,Kuchinda(GP)
+KIR0002U,daily,6752,Jharsuguda(BS)
+HAT0030U,daily,6492,ana htdi
+DGD0022ZZ,daily,5763,Daringibadi
+TIL0028U,daily,6649,kondarpo
+JHU0037U,daily,8241,Ukhunda JP
+KSA0039U,daily,8074,Talapada Kendujhar
+NAB0009U,daily,7105,Kodinga
+DUN0003U,daily,1677,KANDUMUNDA CHOWK DUN
+NAB0010U,daily,7121,Modeigam
+POS0003U,daily,5238,KASIPADA
+REA0012ZZ,daily,6905,Reamal GPS
+REA0003U,daily,2214,Tungamal
+KTM0002U,daily,2494,Kurumunda
+KSA0038U,daily,8073,IDTRS
+REA0002U,daily,6902,Para Riamal
+BKE0002U,daily,961,Saruabali (Saruali)
+SDG0015U,daily,6596,Amasdegi
+JHU0030U,daily,8093,BAUNSULI CHAKA JHP
+JAI0029U,daily,7694,Kundamal
+CHH0010U,daily,7180,Boinda AB
+ANA0028U,daily,7287,KADABAHALI MBS
+TEL0019U,daily,2985,Jagamohanpur
+REM0003U,daily,6876,Tentulida chowk
+LAN0015U,daily,7738,Ramchandrapur MBS
+HAT0043ZZ,daily,8116,Hatadihi
+REA0004U,daily,2218,Utunia
+RAY0004U,daily,3502,Loba
+CHA0001U,daily,1168,JAJAPOSI
+BUG0014ZZ,daily,7072,Buguda
+RUD0021ZZ,daily,7493,R Udayagiri MBS
+KSA0034U,daily,6841,ChakundapaI
+PAL0004U,daily,5537,Sibagrampur
+AGL0004U,daily,1270,Tikarpada
+ULL0001U,daily,1258,Kutapali
+BIN0001U,daily,1322,Kaintara
+AGL0003U,daily,1194,Kothabhuin
+BUG0005U,daily,1077,KARASINGI
+JHM0011U,daily,7283,Kuambo CHD
+DSA0002U,daily,3214,Balyamba sdr
+SON0002U,daily,1031,Menda
+BAS0001U,daily,1226,Laxmidaspur
+DAB0013ZZ,daily,7185,Dabugam
+SAH0020U,daily,6467,Kamaramara
+TEL0018U,daily,2982,PITHAGOLA HCP
+TLQ0001U,daily,1453,Chitalpur Talacher
+GOS0001U,daily,928,Labanyagada
+DHT0013ZZ,daily,5441,Dharakote DHT
+CDL0005U,daily,4992,Dhamara GP
+MOH0007ZZ,daily,7127,Mohana MBS
+GOL0017U,daily,7681,Khamarhaldi Bhati Ch
+TIT0010U,daily,3904,Chandotara MBS
+TEL0027U,daily,4896,KALIAHATAA TEL
+LOI0009U,daily,6576,Kusmel Loisingha
+SON0001U,daily,1520,Chhakormal
+KIS0004U,daily,1437,Boinda AB
+SON0003U,daily,1566,Rengali SN
+SOH0005U,daily,2749,Bijapali
+KRI0001U,daily,2227,Kuakhia Jajpur
+KIS0012U,daily,7145,Ambasaramunda
+GAI0011U,daily,2722,Jagalpath
+PAL0002U,daily,1649,Rajdanga
+GOL0003U,daily,1349,kantamal kholpala
+CHH0005U,daily,7199,ANUGOLA (GPS)
+LAN0001U,daily,2618,Bengaon
+KNA0004U,daily,1333,Rengali Ak
+TIH0001U,daily,3786,Gabeipokhari
+BHO0005U,daily,3281,N M PADIA
+ATH0015ZZ,daily,7282,Ranidantkathia
+BED0003U,daily,5186,Kumaripari
+MOH0009ZZ,daily,7740,Mohana MBS
+RAM0002ZZ,daily,6159,Ramanaguda
+PAJ0002U,daily,3316,JAYPURKATENI
+RED0010U,daily,4990,BHRTAPUR Redh
+TAR0012U,daily,5665,KARLAMUHAN TARBH SNP
+KNA0011U,daily,5726,GPSSansamara Anugola
+RUD0003ZZ,daily,6754,R Udayagiri MBS
+TIL0017U,daily,5311,Bhulukabahal
+JAM0020U,daily,7761,Kuchinda(GP)
+HIN0007U,daily,3444,GOBINDPUR HIN
+GAR0012U,daily,7149,KENDRAPADA Bus Stand
+ATH0016U,daily,7259,Boinda AB
+NAB0011U,daily,7133,Pappadahandi MBS
+NIA0011U,daily,1033,Pahanga
+POD0009U,daily,7940,Malkangiri
+GHA0022U,daily,4717,Masinajodi (Harichan
+KOR0010U,daily,7017,Govindapalli
+PAL0013U,daily,6407,Baradiha GP
+BOL0007U,daily,322,Damanjodi
+BHE0004U,daily,2363,Khuntulipali
+SEM0003U,daily,2008,KhajuripadarKS
+GUD0002ZZ,daily,5925,Gudari(GP)
+SUK0001U,daily,2047,Military Chhak
+BJT0010ZZ,daily,5461,Bijatala MBS
+BUG0002U,daily,5047,DANGISAHI
+MRK0001U,daily,7574,Ranital
+KIR0004ZZ,daily,5543,Kirmira
+RAY0015ZZ,daily,7339,Rayagada(Gajpati)
+BIN0003U,daily,1458,Ba bupali
+KMD0014U,daily,7699,Madanpur
+RBS0001U,daily,3740,Kendumunda Bargarh
+PAN0003U,daily,1748,Sanbarli
+PNT0003U,daily,4381,Bahalpadar puintala
+KSG0016ZZ,daily,7729,Kesinga Bus Stand
+KOL0004U,daily,3221,Panichatra RGD
+NRD0009U,daily,6056,Chikalgumandi
+GAI0001U,daily,2695,GP kuliari
+BIJ0002U,daily,2681,Sohela Block
+GOL0015U,daily,6496,Gundri G
+PTM0012U,daily,7090,KENDRAPADA Bus Stand
+BRI0003U,daily,2372,Arana GP Office
+DAB0011U,daily,7130,Nandpura
+NAA0012U,daily,8139,Chatua
+GUN0003U,daily,2334,Morama
+SAL0002U,daily,2310,Naiguan
+MUN0001U,daily,1987,Beruguda Chhak
+LOI0004U,daily,2713,Rengali LSG
+DKA0004U,daily,6050,Kilasama
+AMB0002U,daily,3590,lelehar uttam
+BOG0001ZZ,daily,5408,Boipariguda(GPS)
+BEN0002U,daily,4425,Begunia Block Office
+MRS0011U,daily,7068,KENDRAPADA Bus Stand
+MRS0013U,daily,7191,AKHUA GP OFFICE
+GUM0004U,daily,5329,Kujasingi
+BTN0001U,daily,1275,KANTHI BETANATI
+GAR0004U,daily,2067,Haladiagada
+MRL0003U,daily,3930,Tikrapada Saintala
+JTP0018ZZ,daily,6296,Jagatsinghpur BHQ
+HBA0012ZZ,daily,7754,Bandhapathar(Boudh)
+BHE0001U,daily,1982,Dalab
+SOH0008U,daily,2779,Damapali
+BJP0002U,daily,2260,Matiakana
+BPL0001U,daily,1504,TRIVENI CHOWK
+BDP0009ZZ,daily,5548,Bhandaripokhari ABS
+BPL0004U,daily,1539,Saharatikra Barpali
+BIJ0001U,daily,2436,Beherapali
+ERA0018ZZ,daily,7451,Erasama
+PHL0005U,daily,5627,Rama Ghati
+SRS0003U,daily,4987,Jamsola saraskana
+BGH0006U,daily,1414,CHAKARKEND VILLAGE
+LAX0004U,daily,7377,Damanjodi MBS
+GPN0002U,daily,1533,NUAHATA MAYU
+JHG0011U,daily,4498,Darlipali(J)
+BTL0002U,daily,1965,JAYAPUR Baragada
+HIN0001U,daily,2739,BRAMHANIAPAL
+REM0001U,daily,3234,Inchudi Hospital
+SUR0001U,daily,2521,Kusunupur
+PBN0004D,daily,271,Phulbani
+BOM0013ZZ,daily,7300,Borigumma MBS
+GUN0001U,daily,2293,Abada
+JHG0012U,daily,4750,Rampur(Malda)
+KUS0003U,daily,2396,Kargil mbj
+JAL0002U,daily,3626,Shyamnagar
+BSR0044U,daily,685,Bhanjanagar
+KOM0006U,daily,2069,Ghatipada MBS
+DGN0005U,daily,2756,Ramchandrapur Deogan
+JMD0011ZZ,daily,5720,Jamda( Bombey chhaka
+NIM0015U,daily,6469,Balanga College
+KUN0010ZZ,daily,6170,Kundura
+SAL0001U,daily,3323,Mahajanpur
+BSI0002U,daily,1488,JagannathpurBisoi
+KUS0011ZZ,daily,6633,Kusumi block
+GUN0004U,daily,2356,Kulusing
+BED0009ZZ,daily,5784,BEGUNIAPADA BLOCK
+RBS0004U,daily,2828,Dahigaon
+REM0009ZZ,daily,6904,Remuna
+PAJ0005U,daily,3979,KANKILI  ST
+JMD0010ZZ,daily,5555,Jamda( Bombey chhaka
+BOA0004U,daily,3469,Kalanga BQS
+BHO0003U,daily,3291,BALIM BHO
+BKA0033U,daily,6326,Dhiasahi
+AGP0011DU,daily,6874,Agalpur B
+RRG0010U,daily,7802,Dangapani
+PAD0004D,daily,531,Padmapur
+ARI0005U,daily,2225,Palatpur
+BED0006ZZ,daily,5740,BEGUNIAPADA BLOCK
+BED0005U,daily,5226,Talagaon
+KAP0011U,daily,2280,Noto
+MOR0010ZZ,daily,6579,chitrada mmm
+DMN0003U,daily,3862,Kubera
+KLB0007ZZ,daily,7086,Kolabira(ABS)
+BTN0003U,daily,1338,AMBAGADIA BETANATI
+RDG0005U,daily,3635,Rambu
+ODA0005U,daily,2667,Sadasivapur
+BJT0002U,daily,1413,Bankati
+RNR0019U,daily,7113,Pattaparia
+ARI0010U,daily,2940,Angalo Jajpur
+KEP0009U,daily,7066,Pattamundai ABS
+BGH0048U,daily,6762,sahajbahal village
+BGM0005U,daily,3916,Arsatula MBS
+GDV0009U,daily,3922,Rakshibhata
+BED0010ZZ,daily,7725,BEGUNIAPADA BLOCK
+AGP0004U,daily,2379,Bakti Agalpur
+KPK0005U,daily,2729,Rengali Khaprakhol
+RYD0013D,daily,5127,Rayagada
+BRA0006ZZ,daily,6149,Brahmagiri
+MUN0010ZZ,daily,6251,Muniguda MBS
+ODA0002U,daily,2660,Motanga
+MKP0011U,daily,7077,KENDRAPADA Bus Stand
+HBA0011ZZ,daily,5407,Purunakatak ABS
+POT0002U,daily,1788,Chandaka
+SOH0009U,daily,2783,ABS Bijepur
+BPL0014ZZ,daily,5488,Barpali Block office
+BED0007ZZ,daily,7724,BEGUNIAPADA BLOCK
+BKA0034ZZ,daily,6961,Balikuda new bus sta
+RDG0004U,daily,3609,Jimbakuti & Back
+PHL0007U,daily,5631,Banglasahi school
+CHA0004U,daily,1634,Parsala KJR
+LMP0013ZZ,daily,8144,Lamtaput
+KUJ0017ZZ,daily,5959,Kujanga
+KUJ0019ZZ,daily,6031,Kujanga
+CHI0006U,daily,7383,Dhuliput
+MUN0002U,daily,2184,icchhapur
+TEN0001U,daily,2147,Merei
+GOP0016U,daily,6547,Gop- Block Office
+JPR0039U,daily,5066,Gupteswar
+TIR0019ZZ,daily,5619,Sanara chhaka
+KRR0011ZZ,daily,6236,Khadial
+JTP0015U,daily,5777,Ram Mandir
+ODA0004U,daily,2664,Ghatipiri Chhak odpa
+PAT0022U,daily,7116,BANAMAHULDIYA
+KAP0009U,daily,5151,Bagdafa
+BPD0010ZZ,daily,6394,New Bus stand BLP
+MKP0012U,daily,7165,Romita Chanda
+NAA0013U,daily,8140,Parajabadapada
+GAI0002U,daily,2697,Chikhili
+JTP0019ZZ,daily,6945,Jagatsinghpur BHQ
+BHD0005U,daily,7201,Srijung market
+LAI0008U,daily,4567,MADHUPUR(JSG)
+KUJ0020ZZ,daily,6230,Kujanga
+NIA0001U,daily,2001,Kasarda
+BKA0036ZZ,daily,6971,Machhagaon bazar BLK
+PTM0011U,daily,1659,Alapua Talapadia Ch
+RBS0003U,daily,3857,Jaypur RBS
+BJP0004U,daily,2278,Bangara GP
+PAJ0004U,daily,3322,MAHABIR ROAD
+SOH0010U,daily,2786,Melchhamunda
+KTP0001U,daily,1742,NAHALPUR
+BGH0003U,daily,1380,Tumgaon
+BHD0001U,daily,7284,Khara(bahanag
+BHO0020U,daily,7375,Bhusandeswar
+MKP0001U,daily,3715,Kharinasi Jetty
+ERA0004U,daily,2404,Ramatara Chhaka
+BST0004U,daily,5278,PANCHURUKHI
+SAT0003U,daily,2799,Ketakipatana - Ketak
+BIP0007U,daily,7256,KANKODAPAL BALIAPAL
+BDP0007ZZ,daily,5436,Bhandaripokhari ABS
+BAD0003U,daily,1680,Narayanpatna GPS
+DSA0020ZZ,daily,6901,Dhenkanal Stand
+SIN0013ZZ,daily,5583,Sinapali Bus Stand
+KNN0021U,daily,3151,Gopinathpr(Badgotha)
+GAI0003U,daily,2711,Jharmunda OAV
+LOI0011ZZ,daily,6396,Loisingha GPS
+ERA0003U,daily,2392,Sarabanta Mandira
+KTP0002U,daily,1789,Rahamba square
+DHA0015ZZ,daily,6077,DHARMAGADA OSRTC
+TAR0011U,daily,5663,KUMUNDE TARBBHA SNP
+BSO0004U,daily,3298,RASALPUR SDR
+TIR0021U,daily,5742,Sanara chhaka
+ODA0007U,daily,2672,Kalanga GP Office
+BAN0003U,daily,1698,Nuapatna GPS
+JHM0003U,daily,2657,Kanakote & Nirundi
+KEP0003U,daily,2942,Sanamanatia GP Offic
+KOT0013ZZ,daily,7512,Kotpad depot
+BKA0028U,daily,6142,Dhanuharbelari
+DSA0019ZZ,daily,6856,Dhenkanal Stand
+BKA0027U,daily,5647,OLARA
+DKA0015U,daily,3264,Bishalkhinda
+KAP0001U,daily,1778,Sripadamanjaripur
+JMD0009U,daily,4297,PETROL PUMP
+DER0013U,daily,7161,JB Mul GP Office chhaka
+CTC0001U,daily,292,Brahmapur
+RAG0012ZZ,daily,6956,BijupattanaikChhakaA
+KAP0006U,daily,4172,GANDIDHARA
+KAP0031ZZ,daily,5554,Kaptipada
+ERA0006U,daily,2414,tikarapada chhak
+RGP0009U,daily,7819,Gadighati
+KKD0003U,daily,3305,BIRIBOLEI
+BSR0047D,daily,748,Bhubaneswar [BSABT]
+RKK0001U,daily,3261,Charapada
+ARI0009U,daily,2237,Baruan Chhaka
+HIN0004U,daily,3133,Hatura
+NAR0003U,daily,3978,KAINTARA ctc
+GAR0015U,daily,8053,Katikata
+GPN0003U,daily,1556,Jaypore
+KAP0027U,daily,4237,RAJAT NAGAR
+TIR0022ZZ,daily,6041,Tirtol
+DAN0003U,daily,2149,Kiajhara
+ATT0002U,daily,1346,PAHADSRIGIDA  MARKET
+TNG0002U,daily,2045,Maghua
+BGP0002U,daily,1483,JOKA BANG
+KPL0007ZZ,daily,6335,Kuanpal
+BKA0029U,daily,6153,Tarasahi
+RGP0002U,daily,2592,Paiksahi
+BAH0017ZZ,daily,7499,Bahalda Bypass B
+KRJ0003U,daily,2347,KHADIKUDAR dc
+SRS0004ZZ,daily,5644,SARASKANA
+TIR0005U,daily,2512,Krishnanandapur PHC
+MOR0014U,daily,6934,Chikitamatia
+BAN0004U,daily,1715,Kantapanhara
+SUK0004U,daily,2072,KansaJAJPUR
+BKA0030U,daily,6160,Tentulibelari
+BGA0005U,daily,1299,UN AUTONOMOUS COLLAG
+UDA0002U,daily,2248,Kundabai
+BST0005U,daily,5339,Nabara Chhaka
+TKM0029ZZ,daily,7657,THAKURAMUNDA
+RGP0003U,daily,2633,Kanpur
+PTM0003U,daily,1654,Raghavpur Chhak
+OUP0009U,daily,7435,DN PUR
+BRI0018U,daily,6176,kishornagar
+BIJ0003U,daily,3428,Surubali
+KHT0002U,daily,2507,Dengam
+GPN0001U,daily,1512,Pasuda
+SUL0002U,daily,2035,FANIA SLP
+KAP0007U,daily,1828,Ramachandrapur
+BIN0002U,daily,1419,Julunda
+DUN0011U,daily,5810,GAJBANDH COLLEGE SNP
+REM0002U,daily,2759,Kalyanpur GP Office chhak
+MOR0012ZZ,daily,6189,chitrada mmm
+BHU0003U,daily,1587,Kanheipal
+TKM0025U,daily,4315,Kendujiani
+CSA0009U,daily,7042,Sirlo
+KHT0003U,daily,2538,Sapanchua
+BIR0010ZZ,daily,5545,Biramaharajpur MBS
+BRI0025U,daily,7467,JOGDHARI
+HAR0018U,daily,4810,HUNDA HCP
+BGA0004U,daily,1269,GOBINDPUR CLG
+TAN0003U,daily,1981,JAGATPUR SQUARE
+AGH0002U,daily,1434,DHABALESWAR CTC
+GUN0002U,daily,2306,Bhimpur
+RRG0009ZZ,daily,6565,Rairangpur
+BGM0010ZZ,daily,5538,Bangomundaa
+CDL0002U,daily,4993,Panchutikiri Ghaat
+DMN0001U,daily,3750,Padhani
+NRD0010U,daily,7517,Raibalasa
+SIN0012ZZ,daily,5595,Sinapali Bus Stand
+NPA0014ZZ,daily,5390,NUAPADA MBS
+KRR0012ZZ,daily,6262,Khadial
+NAK0002U,daily,3768,Gogua Naktideul
+KPL0002U,daily,3147,Haladia Mahanga
+KOM0001U,daily,5039,Deodara
+BRI0015U,daily,3496,Akhandalamani
+CSA0002U,daily,1202,"Praharajpur,GP,Offic"
+MKP0002U,daily,1160,Jamboo
+PNT0002U,daily,3891,Nakenpali
+SEM0009ZZ,daily,8179,SEMILIGUDA BUS STAND
+RAG0011U,daily,6952,JOGDHARI
+JTP0020ZZ,daily,6953,Jagatsinghpur BHQ
+NAR0012U,daily,4922,ctc BARSINGHA
+JAL0011ZZ,daily,5481,Jaleswar
+BGA0001U,daily,929,BANKI VHG
+ERA0013U,daily,3524,Bhitarandhari
+BTC0013ZZ,daily,6120,BISSAM Kataka BUS ST
+BIP0002U,daily,3338,JAMBHIRAI BALIAPAL
+KTM0003U,daily,2564,Lambasari
+ARI0003U,daily,2202,Bari Mound Bari
+KAM0015U,daily,6998,Mathakaragola Colleg
+DGN0009U,daily,3982,Bhimdungri
+KHH0004U,daily,4244,RAPEYA KHR
+PNT0004ZZ,daily,5413,Puintala BHQ
+CSA0003U,daily,3180,Sidheswarpur  Chaka
+SAL0003U,daily,2330,Sudhakhanda
+AGP0009ZZ,daily,5626,Agalpur B
+NIA0002U,daily,2006,Sikharaghata
+PGH0003U,daily,1993,Dhubalpada(GPS)
+NAU0015U,daily,8080,Sambalpur
+ATH0004U,daily,7861,Sankhamal
+AMB0001U,daily,3645,KHOLA VILLAGE
+MRK0002U,daily,7576,Basudevpur
+BHU0007U,daily,3425,Jaypur
+SRD0002U,daily,1100,MERIKOT
+KUK0015U,daily,5079,Regidi Square
+PUS0008U,daily,6447,Bijay Ramachandrapur
+BGH0004U,daily,1393,PATRAPALI CHOWK
+BRP0008D,daily,4496,Brahmapur
+KAK0013U,daily,6411,Bhandisahi Ghata
+AUL0002U,daily,4252,PATRAPUR CHHAKA
+BHR0002U,daily,1222,BADANGI BNJ
+BEN0006U,daily,6186,Khordha GPS
+SGD0017ZZ,daily,5433,Sheragada
+JAI0030ZZ,daily,7757,JAYAPATANA
+CHR0004U,daily,1051,Laxmipur Chattarapur
+BHR0016ZZ,daily,5434,Bhanjanagar(GPS)
+CHH0002U,daily,1466,Kanaloi
+RGN0021ZZ,daily,5469,RANGEILUNDA BLOCK (KANISI)
+CHR0005U,daily,5028,Gopalpur Square RNG
+PIP0017U,daily,4062,Uttara chaka
+JAD0002U,daily,5252,Kokalaba GP
+MAT0012U,daily,7022,Pitatang
+JAD0005U,daily,5392,NIMAPADAR
+DEL0016U,daily,6916,Dhankera(Baleipadia)
+JAD0008U,daily,5482,SUGUMU
+KUS0010U,daily,6552,Mayurdhar panchayat
+BHR0005U,daily,2576,Baiballi
+DAN0001U,daily,2091,Uchhabali
+RGN0024ZZ,daily,5467,RANGEILUNDA BLOCK (KANISI)
+RGN0001U,daily,1055,Brajanagar R
+ARI0004U,daily,2209,Jajpur Town
+SAB0009D,daily,717,Sambalpur
+BHR0003U,daily,2557,KUPATI
+JUN0004U,daily,2270,Dedara
+DSP0003U,daily,2167,Kayan
+GUD0003U,daily,2566,Hanumantpur MBS
+KHH0005U,daily,7457,Tulogadia KHH
+BGT0004U,daily,8056,Souragaon
+KLE0006U,daily,7462,Gurapalli
+DIG0006U,daily,7243,Jakar Digpahandi
+RGN0022ZZ,daily,5468,RANGEILUNDA BLOCK (KANISI)
+KAK0021ZZ,daily,7447,Kakatpur Bus stand
+KAK0018U,daily,7139,Puri(GPS)
+NIM0005U,daily,6495,Kalapanchan- Kalapanchan GP Office
+NIM0017U,daily,6987,Puri(GPS)
+SRD0017ZZ,daily,5410,Sorada so
+DEL0019ZZ,daily,6771,Delang(block-office)
+GDV0004U,daily,3917,Madhiapali MBS
+JAD0003U,daily,7542,Khetamundali
+PUS0007U,daily,8083,Charisri
+NIM0013ZZ,daily,6517,NimapadaNewBusStand
+DSP0005U,daily,2174,UDRANGA
+JUN0002U,daily,2217,Talmala
+JAI0015U,daily,3187,Ladugaon sunamal
+BDS0003U,daily,1540,jadunathpur badasahi
+JAD0022ZZ,daily,5452,JAGANNATH PRASAD BLK
+AST0015ZZ,daily,6359,Astaranga
+TGP0013ZZ,daily,6661,tangarpaliblock
+BIJ0005U,daily,2693,Tuhilamal Balangir
+RAJ0011U,daily,6743,Laing
+PUS0009U,daily,6456,Hantuk - Cyclone Cen
+GOP0024U,daily,7984,Kadua Nuagaon - GP O
+BRA0015U,daily,7005,Puri(GPS)
+BIS0003U,daily,1963,Jhirpani B
+JAI0026ZZ,daily,7697,JAYAPATANA
+JAM0017U,daily,5162,PADIABAHAL JKR
+TLQ0009U,daily,5657,Banarpal
+BPR0012ZZ,daily,7647,Bhapur
+CHA0002U,daily,1170,Rangamatia(Kendujhar
+SDG0013U,daily,6595,MadhupurSDG
+PTP0002ZZ,daily,6646,Purusottampur MBS
+LEP0017U,daily,6669,Butrakachar
+MKL0017DD,daily,6101,Malkangiri
+BOT0002U,daily,3746,Anijo
+TGP0012ZZ,daily,6659,tangarpaliblock
+JAL0001U,daily,3624,Sardarbandh
+NGS0008ZZ,daily,6733,"Nuagaon, Sundargarh"
+LAH0013ZZ,daily,6585,LAHUNIPADA GP
+JE_0019D,daily,4960,Kataka
+LEP0020U,daily,6679,SagjoreSDG
+PUS0004U,daily,6423,K bidyadarpur Siruli
+BPR0011ZZ,daily,6719,Bhapur
+AST0016ZZ,daily,7101,Astaranga
+AST0018ZZ,daily,8008,Astaranga
+RAJ0002U,daily,2425,Sagjore
+NGN0004U,daily,2190,Beruanabari
+LAT0001U,daily,2321,Goilo
+OGN0011U,daily,4265,JAKEDA GP
+NGS0009U,daily,6734,Jhirpani SDG
+NGS0006U,daily,6673,Bankuba
+UMR0014ZZ,daily,5456,UMARKOT GPS
+LEP0018U,daily,6675,Darlipali
+DPA0004U,daily,1433,Nuagaon (Dashapalla)
+LAT0002U,daily,2246,Kalunga MBS
+TGP0014ZZ,daily,6727,tangarpaliblock
+RAJ0003U,daily,2734,Chhatam
+LEP0019U,daily,6677,Halma chowk
+THU0011U,daily,3408,Kiapadar B
+BON0011U,daily,6704,Dalki MBS
+BPR0010U,daily,3939,Dhanachangada
+NGR0005U,daily,6388,baulasahi
+KDP0012U,daily,4033,Sidhamula GP
+KUA0011U,daily,6671,Sunajore  Kr
+SDG0017U,daily,7033,Pandermal
+BAU0003U,daily,4326,Damiabarabara
+BIS0010U,daily,6739,Badabambu
+DGD0019U,daily,5620,MINJAPANKA
+BSK0002U,daily,1593,Lulkidihi MBS
+SDG0016U,daily,6598,Goiljhumpa
+BSK0014U,daily,6707,Dhubendand
+BIS0011U,daily,6740,Theteiposh
+KUK0003U,daily,5873,Madhuri
+KUA0002U,daily,2259,Pandrisila k
+UMR0015ZZ,daily,5701,UMARKOT GPS
+RKK0011U,daily,3790,Pradhanpada
+SUR0004U,daily,2573,Galusahi sukruli
+KLE0001U,daily,7460,Bilaspur (Ganjam)
+KSN0007ZZ,daily,5400,Kasinagar
+BAU0001U,daily,4312,"Moramori (GP Hq.), Salapadiha"
+PAU0001U,daily,8016,Nuagada ptp
+ANA0022U,daily,6845,Budhikuda ANP
+DGD0020U,daily,5624,mardipanka
+RGN0003U,daily,1078,MANDIAPALLI
+SAH0018U,daily,4765,Kundala
+GSP0003U,daily,1643,Keshadurapal
+NAA0001U,daily,1872,Khinbar
+KUN0003U,daily,1806,Ghumar
+TAI0006U,daily,7423,Khordha GPS
+JUN0019U,daily,7777,Habaspur
+DHT0014U,daily,6082,Aska (MBS)
+KSA0037U,daily,7526,Kusumita
+BSR0098D,daily,6932,Bhubaneswar [BSABT]
+RAG0010U,daily,6949,JOGDHARI
+MAT0013U,daily,7097,Mathili Sarangapali
+MLD0031U,daily,7151,Kamaliguda
+BHT0004U,daily,974,Jugsaipatna
+DAB0012ZZ,daily,7175,Dabugam
+DHT0001U,daily,5296,PATASALA DHT
+DHA0018U,daily,7695,Mukhiguda DMGH
+NAA0014ZZ,daily,8146,Nandapur GPS
+CHN0006ZZ,daily,5926,Chandrapur bus stand
+RGN0023ZZ,daily,5562,RANGEILUNDA BLOCK (KANISI)
+POD0007U,daily,7003,Kalimela(GPS)
+PTP0005ZZ,daily,7791,Purusottampur
+BGD0016U,daily,6872,Kutikia
+NAB0001U,daily,2513,Basini
+NAR0002U,daily,1889,JAYADAMADARAPUR NAR
+ARI0013U,daily,6334,Boitalupatna
+PNG0017U,daily,5823,Munda Sahi K
+KPD0003ZZ,daily,6384,Khajuripada BHQ
+GSP0012U,daily,5190,GHASIPURA ABS
+KOS0015U,daily,7147,Ramdharguda Chowk
+KLE0007U,daily,7482,Manapalli Sqare
+PAT0023U,daily,8077,DABARCHUAA
+HAR0019U,daily,4800,JANGHIRA HCP
+BAU0011U,daily,6474,Badasula
+KOS0004U,daily,3278,K semla
+DMN0004U,daily,3821,Kasimpur
+KSA0041ZZ,daily,8111,Kendujhar sadar
+CHA0022U,daily,6432,Basudevpur Village
+BKE0023ZZ,daily,6885,Barkote GPS
+CHT0005U,daily,7770,Dauni
+KSA0027U,daily,6451,KONAPOSI
+REA0006U,daily,6436,DHH Debagada
+DGD0024ZZ,daily,5821,Daringibadi
+BRP0014U,daily,6244,Bhagbatchandrapur GP
+KHA0001U,daily,1574,Badadural
+KOT0017U,daily,8136,JAYAPUR GPS
+CHD0007ZZ,daily,5437,Chandahandi GPS CHD
+TEN0007ZZ,daily,5811,Kurmakote TTLK
+UMR0013U,daily,4087,TORENGA
+BHU0002U,daily,1573,Jiral new
+PDM0003U,daily,3422,Guluguda
+KAR0009ZZ,daily,5553,Kalyansinghpur
+CSA0004U,daily,1245,Kulasarichuan Bridge
+KAP0004U,daily,4264,Chakradharpurkpt
+KPD0010U,daily,5586,Getamunda
+RAR0001U,daily,2023,KUDALIDHUA RARUAN
+KSN0009U,daily,5976,Partada
+BIP0008U,daily,3370,SAUDI BALIPAL
+BTL0001U,daily,1960,Kharmunda Bhatli
+DEO0004U,daily,669,Jharagogua OSRTC
+TAN0004ZZ,daily,7807,Tangi Block HQ
+BTC0002U,daily,2541,Durgi
+BOM0004U,daily,1283,Haridaguda
+REN0002U,daily,3764,LAIDA
+BKE0025ZZ,daily,6900,Barkote GPS
+PAT0017ZZ,daily,6822,Patna gp
+DIG0002U,daily,5168,Nimakhandipentha
+KSA0026ZZ,daily,6446,Kendujhar sadar
+POS0004U,daily,8004,BAUNSIA
+PAT0003U,daily,1187,Budhikapudi
+CHT0002U,daily,7080,Ekasingi
+TIL0029U,daily,6760,Dhengurijor
+DHT0002U,daily,5298,KADAGUDA DHT
+KLE0004U,daily,7624,Kharipalli LST
+TIL0025U,daily,5288,Tendakota
+BKE0020ZZ,daily,5511,Barkote
+BNP0011U,daily,5895,Jamunda(B)
+KPL0001U,daily,3113,Kurujanga
+TIL0016U,daily,5286,Dangakhol
+ANA0023U,daily,6847,Manoharpurkendujhar
+BNP0010U,daily,6221,Jarapada MBS
+GAN0002U,daily,1183,Rambha (GPS)
+BNP0012U,daily,6223,ANUGOLA (GPS)
+POS0002U,daily,5232,KENDUBADI
+DIG0003ZZ,daily,7070,Digapahandi (GPS)
+BGT0011ZZ,daily,7122,Bellaguntha NAC Stnd
+KUC0009U,daily,4627,Badbahal Kuchinda
+SRD0003U,daily,1171,Goudagotha
+HAR0015U,daily,4760,DAITARY
+JOD0029U,daily,8091,Dhodakuchuda
+DMN0002U,daily,3781,Bankasahi
+NGD0007ZZ,daily,5388,Nuagada
+JAD0001U,daily,5239,Rudhapadar MBS
+TAR0013U,daily,5668,ARDA TARBHA SNP
+BGT0012ZZ,daily,5447,Bellaguntha NAC Stnd
+SUR0005U,daily,4788,Dari Chhak Sukruli
+JUN0017U,daily,7679,Bandhagaon CHHAK
+JUN0020U,daily,7789,Chikili Chowk
+KOS0003U,daily,3276,M.Kedaragam
+CDL0003U,daily,4868,MADHAPUR CDL
+BST0006U,daily,5341,Renupada (Basta)
+SAH0016U,daily,4702,KENDUJODA
+DHA0003U,daily,2211,Chanchanbahali
+BHT0012U,daily,5372,Thuapadar
+GAN0003U,daily,5141,CHHOTABASA
+JAD0004U,daily,7099,KUDUTAI
+MAT0004U,daily,1622,KALIAGUDA MATHILI
+BRP0012U,daily,1340,Khadisole BPD
+PAL0003U,daily,5453,Rohila
+BTC0004U,daily,3320,Durgi bctc
+KAR0007ZZ,daily,7443,kalyansingpur ksp
+MAT0001U,daily,1617,Kamarpalli
+BHT0013U,daily,5374,Cheliamal
+RBS0005ZZ,daily,7926,Padampur
+JAD0006U,daily,5249,Khamarapalli JNP
+HAR0021ZZ,daily,6416,HARICHANDANPUR ABS
+RAY0008U,daily,6003,Engarsingi
+ATT0001U,daily,1328,Dalbi Chawk
+THU0004U,daily,2476,Nakrundi
+JAI0028U,daily,7677,Moter
+KRT0001U,daily,2077,Kendar
+SMK0002U,daily,4932,Gabindchandrapursama
+PDM0002U,daily,3355,Dhepaguda RGD
+DUN0002U,daily,1706,Bhimtikra
+PTP0003U,daily,1235,ARAKHAPUR(GANJAM)
+KOM0003U,daily,5637,Soseng
+JPR0016D,daily,516,Motu
+LAK0004U,daily,3455,Telenpali(Thermal)
+RBS0002U,daily,2824,Diptipur
+BTC0012ZZ,daily,6109,BISSAM Kataka BUS ST
+BGP0003U,daily,1554,Kalabadia MBS
+SRS0002ZZ,daily,6873,SARASKANA
+KAR0002U,daily,1764,Seriguma
+NRD0004U,daily,7428,Koraput(GPS)
+BDC0005U,daily,2373,jap Barada
+THU0002U,daily,2432,Kanasukli B
+BHU0007D,daily,3531,Bhuban BBN
+JAD0008D,daily,5518,JAGANNATH PRASAD BLK
+PBN0026U,daily,6644,Bilamal
+CHN0002ZZ,daily,7244,Chandrapur bus stand
+SAA0011ZZ,daily,5539,Saintala
+KLB0008ZZ,daily,6877,Kolabira(ABS)
+BSK0011U,daily,6748,Kusumura
+JAL0012ZZ,daily,6302,Jaleswar
+PAT0020U,daily,7109,CHILIDA GPS
+PAJ0004D,daily,5994,PARJANG
+CTC0008U,daily,299,Baliguda
+PAD0006U,daily,481,Sambalpur
+KOJ0037D,daily,913,Kendujhar
+BGH0006D,daily,1424,Baragada GPS
+PAN0009U,daily,7083,Kantamal mbs
+RYD0011D,daily,6122,Rayagada
+MLD0028U,daily,7119,Akur
+NAK0010U,daily,5438,Soda
+BPT0006D,daily,684,Bhabanipatana
+THU0003U,daily,3657,Mahulpatna
+KRT0010U,daily,8128,Bandhugaon(MBS)
+SIN0011ZZ,daily,5517,Sinapali Bus Stand
+PUS0002U,daily,6711,Jamarasuan Village
+KHH0003U,daily,4238,Raikula KHR
+CHA0004D,daily,2855,Champua(MBS)
+DEO0011U,daily,7569,Sado
+RKK0003U,daily,1713,Jhadamala
+KRJ0002D,daily,2345,Karanjia Chawk
+BSI0009ZZ,daily,5696,Bisoi
+TKM0019U,daily,4330,nada mbj
+BDS0002U,daily,1902,PATISARI BDH
+BTL0001D,daily,1964,ABS Bhatli
+BAH0013U,daily,6199,Sapghara B
+JE_0026U,daily,4958,Baripada
+BPD0012U,daily,8174,Uding BLP
+NAK0007U,daily,5717,Naktideul Block
+AGP0005U,daily,2413,Kutasingha
+BSR0095D,daily,6140,Bhubaneswar [BSABT]
+JAD0021ZZ,daily,5450,JAGANNATH PRASAD BLK
+DEL0010U,daily,6537,Delang(gp_office)
+BDC0003U,daily,2340,Ratnagiri
+SBD0013ZZ,daily,5541,SABDEGA BLOCK
+KSA0039D,daily,8075,Kendujhar sadar
+KHO0005U,daily,3766,Khordha GPS
+SUN0010D,daily,345,Sundaragada
+BSR0095U,daily,6138,Baragada
+BUG0005D,daily,5051,Buguda
+BOM0016ZZ,daily,8178,Borigumma MBS
+TKM0022D,daily,4284,THAKURAMUNDA
+MAN0005U,daily,4420,Guderpur
+KAP0004D,daily,4561,Kaptipada
+BOL0006D,daily,361,Balangir
+GPN0001D,daily,4980,Gopabandhunagar
+BGT0013ZZ,daily,7107,Bellaguntha NAC Stnd
+ULL0009ZZ,daily,5412,ULUNDA MBS
+JYP0011ZZ,daily,8175,JAYAPUR GPS
+JPR0006U,daily,416,Bhadrachalam
+SRD0021U,daily,7858,Chhatrapur MBS
+BPT0006U,daily,722,Raighar
+KUK0005D,daily,5112,KUKUDAKHANDI
+PAR0002D,daily,818,Paralakhemundi
+KOJ0034U,daily,736,Jaleswar OSRTC
+BAR0042U,daily,408,Sambalpur
+BRP0008U,daily,447,Jaykaypur
+BOA0004D,daily,3470,Bolagarh Block
+ODA0005D,daily,8058,Odapada
+KRR0013ZZ,daily,6260,Khadial
+BGH0007U,daily,1449,CHADEIGAON VILLAGE
+RAG0010D,daily,6951,BijupattanaikChhakaA
+BDC0004U,daily,2449,Khankira
+BHU0004D,daily,3577,Bhuban BBN
+CHT0005D,daily,7771,Chikiti
+PAD0008D,daily,926,Padmapur
+POS0004D,daily,8006,POLASARA
+BTL0002D,daily,5367,ABS Bhatli
+SRD0020D,daily,5964,Sorada so
+TIR0021D,daily,5749,Collage Chaka TRT
+BUG0002D,daily,5049,Buguda
+SDG0015D,daily,6597,Sundaragada BusStand
+PIP0024D,daily,6973,Pipili - Hata Chaka
+ODA0002D,daily,5968,Odapada
+SOH0008D,daily,7930,SoheIa MBS
+DKA0004D,daily,6051,Dhankauda
+SAT0003D,daily,3405,RMC Campus
+KAM0015D,daily,7820,Kamakhyanagar Dkl
+JAD0005D,daily,5393,JAGANNATH PRASAD BLK
+POT0010U,daily,6571,Kotiya
+CHT0015D,daily,5782,Chikiti
+DIG0006D,daily,7247,Digapahandi (GPS)
+GOP0010D,daily,6557,JangalboriPanichatra
+TIG0005D,daily,7766,Tigiria MBS
+GDV0003D,daily,6489,Gudvela
+KUA0004U,daily,4622,Kuarmunda
+PAI0001D,daily,2792,ABS Paikmal
+BAM0007D,daily,3773,SAGARA RAILWAY STATI
+BAN0001D,daily,7743,Banki block
+UDA0002D,daily,6131,Udala
+HIN0004D,daily,3244,Hindol
+DAN0003D,daily,2150,Danagadi
+MRS0014U,daily,7662,KENDRAPADA Bus Stand
+GOP0017D,daily,6555,konark bus stand
+JTP0015D,daily,5778,Jagatsinghpur BHQ
+PAT0020D,daily,7111,Patna gp
+BHU0003D,daily,1918,Bhuban BBN
+KUL0004D,daily,7815,Chandua Block office
+NIA0001D,daily,7078,Niali GPS
+SKD0001D,daily,8055,Sanakhemundi
+GOS0003U,daily,3503,Paralakhemundi
+KUK0004D,daily,5111,KUKUDAKHANDI
+TEL0026D,daily,4805,ABS Telkoi
+BSR0038U,daily,119,Kendujhar
+NAL0012D,daily,7691,Narla MBS
+KOL0002D,daily,3248,Kolanara
+BOD0001U,daily,5036,Khadial GP
+PAD0003U,daily,258,Sundaragada
+GUR0003D,daily,4892,Gurundia
+KRI0001D,daily,7982,Korei ABS
+BRI0005D,daily,5192,Biridi block
+ASK0004D,daily,1937,Aska (MBS)
+KSA0035D,daily,6926,Kendujhar sadar
+TIG0004D,daily,4278,Tigiria MBS
+SOH0009D,daily,7910,Sohela Block
+BAM0005U,daily,3410,Bamra
+NGS0009D,daily,6738,"Nuagaon, Sundargarh"
+NGS0006D,daily,6674,"Nuagaon, Sundargarh"
+PAJ0001D,daily,6133,PARJANG
+BIS0011D,daily,6742,Bisra
+BHU0019D,daily,7596,Bhuban BBN
+AST0017U,daily,7794,Puri(GPS)
+BSK0002D,daily,1637,Balisankara MBS
+DUN0001D,daily,5801,Dunguripali(GPS)
+ANA0028D,daily,7290,Anandpur GPS
+JE_0202DU,daily,5094,Nabarangpur
+RRG0002D,daily,2583,Rairangpur
+MRL0001D,daily,3940,Muribahal BHQ
+BHU0001D,daily,1381,Bhuban BBN
+BJP0002D,daily,7632,Binjharpur Block OFC
+HIN0021U,daily,7262,HATA KHAJURIAKATA
+NAB0010D,daily,7160,Nabarangpur MBS
+BOM0005U,daily,4951,Borigumma MBS
+DHT0004D,daily,5642,Dharakote DHT
+LEP0020D,daily,6680,Lephripada
+TIG0003D,daily,4590,Tigiria MBS
+ULL0001D,daily,5807,ULUNDA MBS
+KUT0002D,daily,4313,Kutra
+HIN0003D,daily,6355,Hindol
+REN0003D,daily,4746,Rengali RNG
+RGP0003D,daily,4625,Rasgobindapur
+SON0002D,daily,7999,Sonpur (GPS)
+MRK0001D,daily,7620,Markona
+TAR0004D,daily,5935,Tarbha
+ODA0003D,daily,4571,Odapada
+DMS0002D,daily,2159,Jaraka
+KUL0002D,daily,5206,Chandua Block office
+JUN0020D,daily,7896,JUNAGADA MBS
+SAH0020D,daily,6468,Saharapada
+BSO0005D,daily,5020,Baleshwar
+PGH0003D,daily,4150,Patnagarh BHQ
+SKD0005D,daily,7241,Sanakhemundi
+CHR0013D,daily,5009,Chhatrapur MBS
+CHR0015D,daily,5195,Chhatrapur MBS
+BPL0004D,daily,1544,Barpali Block office
+CHR0004D,daily,5044,Chhatrapur MBS
+TAR0012D,daily,5667,Tarbha
+BUG0004D,daily,5207,Buguda
+DEL0016D,daily,6917,Delang(block-office)
+KAA0001D,daily,3755,Kalampur MBS
+RNP0005D,daily,4472,Ranpur ABS
+SOR0003D,daily,6865,Sora
+BSK0001D,daily,1591,Balisankara MBS
+JE_0230U,daily,6689,Vrindavan(UP)
+JAD0006D,daily,5303,JAGANNATH PRASAD BLK
+NAB0009D,daily,7157,Nabarangpur MBS
+DSP0003D,daily,2169,DASHARATHPUR
+KSA0038D,daily,8076,Kendujhar sadar
+BHE0004D,daily,2378,Bheden
+ASK0006D,daily,7553,Aska (MBS)
+BSK0011D,daily,6755,Balisankara MBS
+BAU0005U,daily,6323,Khordha GPS
+JPR0028D,daily,579,Jayapur
+BGH0007D,daily,1498,BARGADA BUS STAND
+JHP0001D,daily,1754,Jashipur BHQ
+JE_0029D,daily,5088,Bhubaneswar [BSABT]
+RAI0007D,daily,5711,Raighar
+NRD0010D,daily,7519,Narayanpatna GPS
+RBS0004D,daily,2829,Padampur
+MLD0032U,daily,7424,BURDI
+RAS0001D,daily,7536,Rasulpur BlockOffice
+KAB0004D,daily,5913,KSNagar Busstand
+PHL0007D,daily,6894,Phulbani  GPS
+MKL0005U,daily,337,Jayapur
+BAU0001D,daily,5099,Banapur Block Office
+JUN0006U,daily,2386,Taljaring
+JE_0029U,daily,5087,Brahmapur
+ODA0004D,daily,6126,Odapada
+BED0005D,daily,5229,BEGUNIAPADA BLOCK
+CHT0004D,daily,5284,Chikiti
+RUD0018ZZ,daily,7258,R Udayagiri MBS
+KHH0001D,daily,7706,KHAIRA BLOCK
+CDL0002D,daily,5425,Chandbali NAC BStand
+DSA0012D,daily,4518,Dhenkanal Stand
+MKP0001D,daily,4075,MAHAKALAPADA ABS
+HAR0019D,daily,4809,HARICHANDANPUR ABS
+KLE0005D,daily,5218,Khalikote
+BAN0002D,daily,7744,Banki block
+POD0008U,daily,7045,Padia GP
+KUC0002D,daily,1004,Kuchinda(GP)
+KUL0025D,daily,5567,Chandua Block office
+KSN0009D,daily,5977,Kashinagar
+RYD0012U,daily,878,Brahmapur
+BKA0029D,daily,6155,Balikuda Gopalpur bl
+TEL0019D,daily,4795,ABS Telkoi
+BHE0001D,daily,1986,Bheden
+DKA0015D,daily,3696,Dhankauda
+BAM0006U,daily,3761,Bamra
+HAT0025D,daily,4901,Hatadihi
+DUN0011D,daily,5812,Dunguripali(GPS)
+PAU0003D,daily,7712,SAMANTAPALLI
+KUK0015D,daily,5113,KUKUDAKHANDI
+NGN0003D,daily,7772,Nuagaon
+BKE0008U,daily,6652,Debagada
+DUN0003D,daily,5813,Dunguripali(GPS)
+BST0003D,daily,6868,Patrajhada Block HQ
+KNA0012U,daily,7075,TALACHER BUS STAND
+CSA0003D,daily,6118,Kataka Sadar HQ
+AGH0003D,daily,5638,ATHAGADA HQ.
+TAI0004D,daily,6473,Tangi (Khordha) HQ
+KLE0006D,daily,7487,Khalikote
+BHT0012D,daily,5373,BHABANIPATANA MBS
+GAN0003D,daily,5142,GANJAM MBS
+SUK0003D,daily,2058,Sukinda
+JTP0002D,daily,4404,Jagatsinghpur BHQ
+BOM0002D,daily,1267,Borigumma MBS
+JAM0007U,daily,4559,JAMANKIRA SBP
+BPT0017U,daily,891,Gopinathpur
+RGN0001D,daily,1071,RANGEILUNDA BLOCK (KANISI)
+JAI0028D,daily,7678,JAYAPATANA
+KPL0002D,daily,4055,Kuanpal
+KUK0001D,daily,1195,KUKUDAKHANDI
+KOR0008U,daily,7009,Korukonda MBS
+ARI0003D,daily,2208,Bari Ramachandrapur
+JAD0003D,daily,7543,JAGANNATH PRASAD BLK
+GAN0001D,daily,4879,GANJAM MBS
+LAI0003U,daily,3174,Jharsuguda(BS)
+RAJ0011D,daily,6758,Rajgangpur(GPS)
+KRR0003D,daily,2833,Khadial
+HIN0005D,daily,7633,Hindol
+CHA0002D,daily,2853,Champua(MBS)
+PAT0003D,daily,2911,Patna gp
+KAL0010U,daily,7590,Mv-81
+KSA0034D,daily,6844,Kendujhar sadar
+KAR0002D,daily,1837,kalyansingpur ks
+BDK0009D,daily,3867,Bhadrak (MBS)
+AUL0001D,daily,4251,AALI ABS
+LAK0007U,daily,4069,Lakhanpur(LKP)
+ROU0019U,daily,7544,Bolani bus stand
+KAP0012D,daily,2366,Kaptipada
+MRM0003D,daily,2284,M. Rampur
+SKD0017D,daily,7994,Sanakhemundi
+MLD0028D,daily,7120,Malkangiri(GPS)
+RAS0003D,daily,4643,Rasulpur
+JPR0025D,daily,558,Jayapur
+LAK0003D,daily,5494,Lakhanpur(LKP)
+SUR0001D,daily,2825,Sukuruli
+ATH0006U,daily,6545,ANUGOLA (GPS)
+BGD0016D,daily,6893,Baliguda BHQ
+NAB0011D,daily,7169,Nabarangpur MBS
+GPN0002D,daily,6255,Gopabandhunagar
+SAL0002D,daily,7753,Chandradeipur SAL
+TAI0002D,daily,4394,Tangi (Khordha) HQ
+BIJ0002D,daily,7842,ABS Bijepur
+BGP0003D,daily,1578,Bangriposi
+RNR0001D,daily,3941,Rajnagar ABS
+KUT0003D,daily,4729,Kutra
+KOS0004D,daily,5031,Kosagumunda
+SIN0005U,daily,3942,NUAPADA MBS
+PUS0007D,daily,8084,Puri(GPS)
+KUN0012U,daily,7378,JAYAPUR GPS
+RAR0001D,daily,2030,Raruan Block
+OGN0011D,daily,4273,Odangaon
+BLD0004D,daily,5746,Balangir HQ
+CHT0002D,daily,7190,Chikiti
+DHT0002D,daily,5299,Dharakote DHT
+ODA0006D,daily,4405,Odapada
+JUN0019D,daily,7782,JUNAGADA MBS
+BHD0005D,daily,7292,Bahanaga gps
+TIL0016D,daily,5295,Tileibani (GPS)
+NIA0003D,daily,4248,Niali GPS
+GAN0002D,daily,5166,GANJAM MBS
+BGH0003D,daily,1384,Baragada GPS
+UDA0003D,daily,5185,Udala
+BHE0003D,daily,7948,Bheden
+OGN0003D,daily,4243,Odangaon
+JBA0002D,daily,2741,JharbandhBlock
+BHU0002D,daily,1915,Bhuban BBN
+GHA0026D,daily,6522,Ghatgaon ABS
+KKD0002D,daily,4160,Kankadahad
+BIJ0004U,daily,4758,ABS Bijepur
+AMB0003D,daily,3853,Prakashpur
+ARI0009D,daily,2241,Bari Ramachandrapur
+BHT0013D,daily,5375,BHABANIPATANA MBS
+BAN0004D,daily,7742,Banki HQ.
+BIR0011D,daily,5828,Biramaharajpur MBS
+LEP0018D,daily,6676,Lephripada
+BIN0002D,daily,1456,BINIKA MBS
+KPK0003D,daily,6398,Khaprakhol BHQ
+GAI0001D,daily,6445,Gaisilet GPS
+BRI0003D,daily,6370,Biridi block
+NGN0004D,daily,5013,Nuagaon
+SAL0003D,daily,4664,Chandradeipur SAL
+GAI0011D,daily,4430,Gaisilet block offce
+KSG0001D,daily,5737,Kesinga
+BGH0004D,daily,1398,BARAGADA(GPS)
+SUR0004D,daily,2710,Sukruli
+KAK0013D,daily,6413,Kakatpur Bus stand
+KSA0037D,daily,7582,Kendujhar sadar
+KUS0010D,daily,6553,Kusumi block
+JAI0029D,daily,7696,JAYAPATANA
+NWP0005U,daily,581,Kesinga
+DUN0002D,daily,5634,Dunguripali(GPS)
+DPR0001D,daily,7741,Dampada Block
+TAI0003D,daily,2922,Tangi (Khordha) HQ
+MRL0003D,daily,3933,Muribahal BHQ
+KAL0007D,daily,7276,Kalimela(GPS)
+CHA0001D,daily,2851,Champua(MBS)
+KOM0006D,daily,7132,Komna
+GHA0028D,daily,6528,Ghatgaon ABS
+BEN0002D,daily,4428,Deuli GP Office
+DGN0005D,daily,2767,MBS Deogaon
+RAR0003D,daily,7631,Raruan Block
+NAK0002D,daily,4528,Naktideul Block
+LEP0017D,daily,6670,Lephripada
+KOM0005D,daily,7171,Komna
+KNN0017D,daily,3517,Kanas(Balighai)Chaka
+DSA0001D,daily,6401,Dhenkanal Stand
+NGN0002D,daily,2180,Nuagaon
+NAB0001D,daily,5140,Nabarangpur MBS
+NIM0015D,daily,6470,NimapadaNewBusStand
+JAM0017D,daily,5163,JAMANKIRA SBP
+KAM0001D,daily,5731,Kamakhyanagar Dkl
+TIG0006D,daily,4277,Tigiria MBS
+GPN0003D,daily,4737,Gopabandhunagar
+RAR0002D,daily,7625,Raruan Block
+TIL0017D,daily,6593,Tileibani (GPS)
+PAJ0002D,daily,4349,PARJANG
+BAU0003D,daily,5074,Banapur Block Office
+BIP0007D,daily,7366,BALIAPAL ABS
+BJP0004D,daily,2291,Binjharpur Block OFC
+CDL0003D,daily,4873,Chandbali NAC BStand
+MAT0013D,daily,7327,Mathili MBS
+BHO0020D,daily,7372,Thanachak
+JAD0004D,daily,7150,JAGANNATH PRASAD BLK
+GDV0009D,daily,7952,Gudvela
+LOI0009D,daily,6577,Loisingha GPS
+BGN0012D,daily,6722,BADAGAN GPS
+KLE0005U,daily,1109,Sabulia
+JBA0003D,daily,7951,JharbandhBlock
+AGH0001D,daily,7734,ATHAGADA HQ.
+OGN0009D,daily,5148,Odanga
+HIT0001D,daily,5042,HINJILICUT BUS STAND
+GON0001D,daily,3465,Gondia
+RNR0002D,daily,3938,Rajnagar ABS
+BOT0001D,daily,7403,Banta Block
+REM0001D,daily,7115,Remuna
+KPD0012D,daily,6382,Khajuripada BHQ
+PNG0006D,daily,6568,Phiringia
+BNP0012D,daily,6229,Banarpal
+KKD0004D,daily,5984,Kankadahad
+SAH0018D,daily,4767,Saharapada
+PTM0003D,daily,7459,Pattamundai ABS
+PAT0022D,daily,7118,Patna gp
+MLD0031D,daily,7357,Malkangiri(GPS)
+KUL0001D,daily,5202,Chandua Ashramschool
+SDG0017D,daily,7058,Sundaragada BusStand
+BGM0004D,daily,3927,Bangomundaa
+GOP0016D,daily,6548,NimapadaNewBusStand
+DMN0004D,daily,3837,Dhamnagar GPS
+BPL0003D,daily,1536,Barpali Block office
+BSO0004D,daily,5021,Baleshwar
+NIM0005D,daily,6504,NimapadaNewBusStand
+AMB0002D,daily,4439,Prakashpur
+TIR0005D,daily,4370,Tirtol
+AMB0001D,daily,3672,Prakashpur
+SMK0002D,daily,4966,Shamakhunta
+JMD0009D,daily,4304,Jamda( Bombey chhaka
+MRS0004D,daily,4095,Marshaghai ABS
+KRJ0003D,daily,7812,Karanjia Chawk
+BKA0030D,daily,6161,Balikuda Gopalpur bl
+KHT0002D,daily,2516,Khunta GPS
+KHT0003D,daily,2546,Khunta GPS
+REM0003D,daily,7148,Remuna
+SUN0015D,daily,7981,Sundaragada
+JHG0011D,daily,4540,Jharsuguda(BS)
+DER0005D,daily,4796,Derabish Block HQ
+DMN0001D,daily,6648,Dhamnagar GPS
+DSA0008D,daily,5962,Dhenkanal Stand
+RAG0011D,daily,6955,BijupattanaikChhakaA
+NIA0002D,daily,4250,Niali GPS
+DIG0004D,daily,5137,Digapahandi (GPS)
+KTP0003D,daily,7311,Kantapada HQ.
+BRP0014D,daily,2885,Baripada(MBS)
+DMS0004D,daily,7983,Jaraka
+HIT0005D,daily,5055,HINJILICUT BUS STAND
+BOA0001U,daily,7373,Jatni - Station chaka
+NWP0006D,daily,5999,Jayapur
+CTC0004D,daily,311,Kataka
+DSA0010D,daily,6121,Dhenkanal Stand
+REN0004U,daily,4396,ABS Rengali
+NPA0002U,daily,5310,NUAPADA MBS
+GOS0004U,daily,3567,Paralakhemundi
+TIH0001D,daily,7469,Tihidi
+ANG0008D,daily,764,Anugola
+BHO0005D,daily,4654,Thanachak
+TIR0020ZZ,daily,5622,Tirtol
+NIS0003DD,daily,7421,Nischintakoili HQ
+JPI0002D,daily,4834,Kusuma Ground
+SUL0001D,daily,4881,Suliapada
+KRJ0006D,daily,2423,Karanjia Chawk
+PAL0004D,daily,7966,PALALAHADA(GPS)
+GHA0022D,daily,4744,Ghatgaon ABS
+REA0003D,daily,6924,Reamal GPS
+BDK0001D,daily,6882,Bhadrak (MBS)
+KOK0001D,daily,1303,Koksara new busstand
+BKA0028D,daily,6143,Balikuda Gopalpur bl
+HIN0007D,daily,5122,Hindol
+KUC0009D,daily,4632,Kuchinda(GP)
+JHM0004D,daily,7399,Jharigam GP
+HAT0030D,daily,6494,Hatadihi
+RNP0006D,daily,6386,Ranpur ABS
+BSO0002D,daily,5649,Baleshwar
+KAP0006D,daily,4524,Kaptipada
+TNG0010U,daily,8061,Dhoba Dhobani
+BIP0008D,daily,3629,BALIAPAL ABS
+RKK0001D,daily,4514,Rajkanika ABS
+GAR0015D,daily,8054,GARADPUR ABS HARIPUR
+DER0003D,daily,4323,Derabish Block HQ
+ATH0003D,daily,7855,Athamallik (GP)
+AGH0002D,daily,6116,ATHAGADA HQ.
+JHG0010D,daily,5495,Jharsuguda(BS)
+MAT0004D,daily,1623,Mathili MBS
+RED0010D,daily,4991,LUHAPANK
+CDL0004D,daily,4847,Chandbali NAC BStand
+GOP0024D,daily,7985,Gop- Block Office
+HIT0004D,daily,5130,HINJILICUT BUS STAND
+SOR0002D,daily,4641,Sora
+BIJ0003D,daily,7843,ABS Bijepur
+BHE0002D,daily,2000,Bheden Block
+TKM0025D,daily,4328,THAKURAMUNDA
+JOD0029D,daily,8102,Joda
+PAI0005D,daily,2823,ABS Paikmal
+BEN0003U,daily,3699,Begunia Block Office
+JYP0001U,daily,4919,JAYAPUR GPS
+LAI0008D,daily,5083,LAIKERA
+RKK0004D,daily,4517,Rajkanika ABS
+PIP0014D,daily,4060,Pipili - Hata Chaka
+BIP0002D,daily,6880,BALIAPAL ABS
+KHH0004D,daily,7573,KHAIRA BLOCK
+TIH0002D,daily,7478,Tihidi
+KUA0003D,daily,2461,Kuarmunda
+BOD0004D,daily,1030,BodenMBS
+BHD0001D,daily,7456,Bahanaga gps
+GAR0004D,daily,4497,GARADPUR ABS HARIPUR
+BAS0003D,daily,3825,Basudevpur
+ODA0001D,daily,5969,Odapada
+MRK0003D,daily,7622,Markona
+ATT0001D,daily,3832,Attabira
+KKD0005D,daily,5995,Kankadahad
+MRM0004D,daily,2325,M. Rampur
+BIS0004U,daily,1971,NIT Backpost CWS
+BHD0002D,daily,7062,Bahanaga gps
+GDV0004D,daily,7998,Gudvela
+PUS0009D,daily,6457,Puri(GPS)
+NGR0004D,daily,7667,NAYAGADA NEWBUSSTAND
+BPR0010D,daily,7648,Bhapur MBS
+RBS0003D,daily,4526,Padampur
+BDK0004D,daily,7394,Bhadrak (MBS)
+MLD0029U,daily,7167,Malkangiri(GPS)
+PTM0011D,daily,3795,Pattamundai ABS
+TIT0011D,daily,6928,TITILAGARH-G.P
+DEL0010D,daily,6538,Rengal(melan_padia)
+BPL0001D,daily,4108,Barpali Block office
+JHU0035D,daily,8212,BUS STAND JHUMPURA
+GAI0003D,daily,2720,Gaisilet block offce
+DHT0014D,daily,6083,Dharakote DHT
+GSP0012D,daily,5193,Radhikadeipur
+KKD0003D,daily,5983,Kankadahad
+BON0014D,daily,6828,BANAIGADA
+BKE0002D,daily,6830,Barkote GPS
+KAB0013ZZ,daily,6660,Kavisuryanagar Block
+TNG0002D,daily,2048,Tiring Block
+GOL0003D,daily,1364,golamunda GPS
+BHR0002D,daily,5026,Bhanjanagar(GPS)
+PNG0003D,daily,6567,Phiringia
+KAM0004D,daily,5944,Kamakhyanagar Dkl
+KUK0002D,daily,3885,KUKUDAKHANDI
+KUC0010U,daily,3777,Kuchinda(GP)
+NIL0001D,daily,5594,Nilagiri
+TUR0010D,daily,6965,GPS Kantabanji
+REN0002D,daily,4743,Rengali RNG
+NPA0006U,daily,4940,NUAPADA MBS
+KAM0002D,daily,5955,Kamakhyanagar Dkl
+KUA0002D,daily,2322,Kuarmunda
+GOS0001D,daily,934,Paralakhemundi
+CSA0009D,daily,7444,Kataka Sadar HQ
+RYD0012D,daily,6338,Rayagada
+KHA0007ZZ,daily,7514,Khairaput
+SUR0005D,daily,4789,Sukruli
+DMN0003D,daily,3993,Dhamnagar GPS
+PNT0002D,daily,3902,Puintala BHQ
+BOT0002D,daily,7703,Banta Block
+DGN0009D,daily,3990,MBS Deogaon
+JAD0001D,daily,5243,JAGANNATH PRASAD BLK
+TUR0011D,daily,6962,GPS Kantabanji
+GAI0002D,daily,4579,Gaisilet block offce
+PTP0014ZZ,daily,5439,Purusottampur MBS
+DKA0014U,daily,4489,Dhankauda
+BOT0003D,daily,6641,Banta Block
+MLD0001U,daily,7942,Malkangiri
+PAJ0005D,daily,6134,PARJANG
+BAS0010D,daily,3863,Basudevpur
+NGR0005D,daily,7652,NAYAGADA NEWBUSSTAND
+BAS0001D,daily,7748,Basudevpur
+MKP0012D,daily,7219,MAHAKALAPADA ABS
+SOR0001D,daily,7718,Sora
+BHR0001U,daily,7011,MUDULIPALLI
+DMS0001D,daily,2155,Jaraka
+PNT0003D,daily,4388,Puintala BHQ
+SBD0017D,daily,7551,SABDEGA BLOCK
+PNG0017D,daily,6377,Phiringia
+GON0011D,daily,3505,Gondia
+SOH0015ZZ,daily,5473,Sohela Block
+SDG0013D,daily,6589,Sundaragada BusStand
+LAX0001D,daily,6570,Panchada(Gps)
+JHU0030D,daily,8094,BUS STAND JHUMPURA
+KOK0002D,daily,1348,Koksara new busstand
+BDS0007D,daily,6817,Badasahi
+JUJ0005D,daily,3783,Jujomura ABS
+JHM0002D,daily,7400,Jharigam GP
+NPA0003U,daily,5751,NUAPADA MBS
+MRS0011D,daily,7204,Marshaghai ABS
+PAR0002U,daily,381,Brahmapur
+BAN0003D,daily,7735,Banki HQ.
+RAI0001D,daily,7359,Raighar
+GUD0003D,daily,7317,Gudari(GP)
+ASK0017D,daily,7474,Asika
+TIT0010D,daily,6392,TITILAGARH-G.P
+BLD0001D,daily,5744,Balangir HQ
+POS0003D,daily,5241,POLASARA
+SON0003D,daily,6112,Sonpur (GPS)
+CDL0005D,daily,5012,Chandbali NAC BStand
+KUK0003D,daily,5875,KUKUDAKHANDI
+JHU0036D,daily,8221,BUS STAND JHUMPURA
+BSI0002D,daily,6263,Bisoi
+PAU0001D,daily,8017,SAMANTIAPALLI
+LAK0008U,daily,4061,Lakhanpur(LKP)
+RGN0003D,daily,5134,RANGEILUNDA BLOCK (KANISI)
+KUS0003D,daily,2420,Kusumi mbj
+GHA0027D,daily,6524,Ghatgaon ABS
+ATT0002D,daily,7054,Attabira
+PUS0008D,daily,6732,Puri(GPS)
+KOS0015D,daily,7515,Kosagumunda
+PBN0003U,daily,262,Tamangi
+NIL0003D,daily,4739,Nilagiri
+BDH0001D,daily,7972,Boudh New Medical
+LAN0015D,daily,7769,Biswanathpur
+NAL0010D,daily,5391,Narla MBS
+GOL0013D,daily,4949,golamunda GPS
+BRP0012D,daily,4926,Baripada(MBS)
+SRS0003D,daily,4988,SARASKANA
+TAN0001D,daily,4714,Tangi Block HQ
+RNR0014D,daily,3845,Rajnagar ABS
+GON0009D,daily,7713,Gondia
+JAM0020D,daily,7763,OAV JKR
+PAN0003D,daily,4127,Pappadahandi MBS
+NAL0011D,daily,5971,Narla MBS
+KRT0001D,daily,8225,Koraput(GPS)
+KUL0005D,daily,6378,Chandua Block office
+BTN0003D,daily,6226,BETANATI ABS
+KAP0011D,daily,2308,Kaptipada
+BTC0004D,daily,7417,BISSAM Kataka BUS ST
+ARI0005D,daily,7607,Bari Ramachandrapur
+ATH0004D,daily,7864,Athamallik (GP)
+SRD0020U,daily,5963,Mill Chowk Gochha
+TIL0025D,daily,5294,Tileibani (GPS)
+BGA0005D,daily,7792,ABS BARANGA
+RGP0002D,daily,4386,Rasgobindapur
+JHP0014D,daily,5018,Jashipur BHQ
+PIP0017D,daily,4063,Pipili - Hata Chaka
+KLE0004D,daily,7637,Khallikote
+BNP0011D,daily,5966,Banarpal
+BNP0010D,daily,6228,Banarpal
+MKP0002D,daily,4077,MAHAKALAPADA ABS
+KNN0004D,daily,4103,Kanas - Balighai Chaka
+BDS0003D,daily,8013,Badasahi
+MAN0005D,daily,4466,Birghat
+HBA0002D,daily,4166,Purunakatak ABS
+PAN0011D,daily,7432,Pappadahandi MBS
+JHM0003D,daily,2658,Jharigam GP
+KIS0012D,daily,7186,Kishorenagar
+BAD0001D,daily,8229,Bandhugaon(MBS)
+KOS0003D,daily,3955,Kosagumunda
+TEN0001D,daily,7537,Kurmakote TTLK
+SAL0001D,daily,4385,Chandradeipur SAL
+TLQ0001D,daily,7971,TALACHER GPS
+BHO0003D,daily,4653,Thanachak
+KNN0021D,daily,3516,Kanas(Balighai)Chaka
+HIN0002D,daily,3375,Hindol
+HAR0023ZZ,daily,6486,HARICHANDANPUR ABS
+TAN0003D,daily,7814,Tangi Block HQ
+CSA0004D,daily,6123,Kataka Sadar HQ
+BON0006D,daily,6834,BANAIGADA
+KNN0025D,daily,6564,Kanas(Balighai)Chaka
+SAA0009D,daily,6927,Saintala
+KMD0014D,daily,7700,Karlamunda Block
+PNG0002D,daily,6566,Phiringia
+RBS0002D,daily,2827,Padampur
+BGP0002D,daily,7822,Bangriposi
+BRI0025D,daily,7470,Biridi block
+BTN0001D,daily,6225,BETANATI ABS
+DGD0020D,daily,5822,Daringibadi
+BDC0004D,daily,7301,Badchana Block OFC
+BON0003D,daily,4126,BANAIGADA
+BKA0033D,daily,6328,Balikuda new bus sta
+GOP0021D,daily,7084,Gop- Block Office
+PAI0003D,daily,2806,ABS Paikmal
+PAI0002D,daily,5353,ABS Paikmal
+KOM0016D,daily,7665,Komna
+REA0004D,daily,6921,Reamal GPS
+PAL0003D,daily,5499,Palalahada
+JUJ0002D,daily,6049,Jujomura ABS
+BST0005D,daily,5340,BASTA BUS STAND
+HAR0015D,daily,4761,HARICHANDANPUR ABS
+KNA0011D,daily,5732,GPS Kaniha Anugola
+KOM0001D,daily,5038,Komna
+SUK0001D,daily,2051,Sukinda
+CHH0002D,daily,4157,chhendipada A
+REA0006D,daily,6920,Reamal GPS
+ATH0017ZZ,daily,7350,Athamallik (GP)
+RAI0023D,daily,7333,Raighar
+HIN0008D,daily,6346,Hindol
+PAU0002D,daily,7721,Patrapur OSRTC
+BIJ0001D,daily,7859,ABS Bijepur
+GOL0017D,daily,7682,golamunda GPS
+REA0002D,daily,6903,Reamal GPS
+PDM0002D,daily,7406,Padmapur(RYD) MBS
+NAU0005D,daily,622,Nuapada
+SUN0011D,daily,5334,Sundaragada
+BHR0003D,daily,7778,Bhanjanagar(GPS)
+PGH0010D,daily,3931,Patnagarh BHQ
+LEP0019D,daily,6678,Lephripada
+KPK0005D,daily,6400,Khaprakhol BHQ
+KUN0003D,daily,6065,Kundura
+LOI0004D,daily,6573,Loisingha GPS
+LAK0003U,daily,3177,Belpahad (JSG)
+MUN0001D,daily,6246,Muniguda MBS
+ODA0007D,daily,4029,Odapada
+NIM0017D,daily,7049,NimapadaNewBusStand
+PTM0012D,daily,7581,Pattamundai ABS
+BOA0003D,daily,6227,Bolagarh Block
+BST0003U,daily,1019,Gadapada(Basta)
+BIN0003D,daily,5363,BINIKA MBS
+PDM0003D,daily,7410,Padmapur(RYD) MBS
+MRL0002D,daily,5948,Muribahal BHQ
+DHA0003D,daily,2255,Dharmagada ABS
+AUL0002D,daily,4256,AALI ABS
+CHH0005D,daily,7238,Chhendipada
+GUN0002D,daily,7308,Gunupur MBS
+JAL0002D,daily,4501,Jaleswar
+AGL0003D,daily,1215,ANUGOLA (GPS)
+JPI0003U,daily,5525,Jhalpada
+LAK0004D,daily,5713,Lakhanpur(LKP)
+KTM0002ZZ,daily,7776,Kantamal Bus Stand
+KTM0001D,daily,4169,Kantamal Bus Stand
+JUJ0014D,daily,7759,Jujomura ABS
+ATT0003D,daily,3836,Attabira
+KAB0004U,daily,5787,Nachunibadi
+PAL0002D,daily,7965,PALALAHADA(GPS)
+PTP0004D,daily,5255,Purusottampur MBS
+BGM0005D,daily,6488,Bangomundaa
+SRD0002D,daily,5198,Sorada so
+BRA0008U,daily,6418,BrahmagiriBlockOffic
+PIP0021ZZ,daily,7187,Pipili - Hata Chaka
+DEL0021U,daily,7092,Puri(GPS)
+RNP0014U,daily,7644,Talakani
+KOI0003D,daily,2582,Koida (MBS)
+BEN0004U,daily,4434,Begunia Block Office
+BSR0049U,daily,803,Kiriburu
+BHO0006D,daily,7481,Thanachak
+GAR0002D,daily,4484,GARADPUR ABS HARIPUR
+KHO0008U,daily,2912,Khordha GPS
+BRP0006D,daily,446,Brahmapur
+JE_0217U,daily,8119,Kota (RJ)
+BHR0001D,daily,7016,Bhanjanagar(GPS)
+LAX0005D,daily,8065,Pipalpadar
+NGD0003D,daily,4458,Nuagada
+KEP0003D,daily,3793,Block HQ  KENDRAPADA
+BGH0049ZZ,daily,5491,BARGADA BUS STAND
+RYD0008U,daily,869,Narayanpatna
+JUJ0013U,daily,6046,Redhakhol MBS
+SUN0010U,daily,344,Lulkidihi
+SAB0008U,daily,180,Khadial
+PTM0002D,daily,3798,Pattamundai ABS
+SOH0001D,daily,7534,Sohela Block
+KAP0005D,daily,2213,Kaptipada
+BKA0027D,daily,5651,Balikuda Gopalpur bl
+NWP0011DU,daily,5164,Kosagumuda
+CHK0008D,daily,5768,Chandeswar
+BDS0004D,daily,2625,Badasahi
+KAP0008D,daily,2244,Kaptipada
+TIG0003U,daily,1402,Sampur Tigiria
+AGP0004D,daily,6891,Agalpur B
+NPA0001D,daily,5738,NUAPADA MBS
+TLQ0010D,daily,5695,TALACHER GPS
+BSK0014D,daily,6708,Balisankara
+TKM0019D,daily,4346,THAKURAMUNDA
+HIN0001D,daily,5996,Hindol
+JHG0012D,daily,7207,Jharsuguda(BS)
+PUS0004D,daily,6426,Puri(GPS)
+DSR0011D,daily,8150,Dasmantpur GPS
+ERA0013D,daily,4209,Erasama
+LAT0002D,daily,2562,Lathikata
+BDK0002D,daily,2948,Bhadrak (MBS)
+KIS0004D,daily,1480,Kishorenagar AB
+BAH0013D,daily,6201,Bahalda Bypass B
+SUK0004D,daily,2080,Sukinda
+BSO0001D,daily,5879,Baleshwar
+BTL0011ZZ,daily,5489,Bhatli
+KPL0002DU,daily,7755,JAGATPUR ctc
+PUS0002D,daily,6884,Puri(GPS)
+PAN0010D,daily,7413,Pappadahandi MBS
+GAN0001U,daily,4876,PRAYAGI
+SON0001D,daily,6115,Sonpur (GPS)
+JAL0001D,daily,4500,Jaleswar
+BPD0012D,daily,8176,New Bus stand BLP
+BIS0004D,daily,4997,Bisra
+KEP0001D,daily,3826,Block HQ  KENDRAPADA
+KKD0006D,daily,3333,Kankadahad
+JUN0006D,daily,2397,JUNAGADA MBS
+KPL0001D,daily,7751,Kuanpal
+SUL0002D,daily,4904,Suliapada
+BRA0015D,daily,7015,BrahmagiriBlockOffic
+KNA0004D,daily,1368,Kaniha
+MRK0003U,daily,2323,Andarai
+JAD0002D,daily,5256,JAGANNATH PRASAD BLK
+KPD0010D,daily,6376,Khajuripada BHQ
+JPI0002U,daily,4833,Kuakhia Jajpur
+KTP0001D,daily,7355,Kantapada HQ.
+LAI0003D,daily,3633,LAIKERA JSG
+BIN0001D,daily,1329,BINIKA MBS
+RRG0002U,daily,1868,Hatia
+BKE0008D,daily,6658,Barkote
+HIN0021D,daily,7659,Hindol
+ARI0004D,daily,7684,Bari Ramachandrapur
+CHH0010D,daily,7239,Chhendipada
+KKD0001D,daily,3551,Kankadahad
+KHH0003D,daily,7779,KHAIRA BLOCK
+BAD0003D,daily,8228,Bandhugaon(MBS)
+TIR0009U,daily,2569,Sirasta chaka
+KOJ0038U,daily,411,Ranchi (Jharkhand)
+KNG0003U,daily,1829,Letingia Budrumaha
+BTN0002D,daily,1334,BETANATI ABS
+KIS0010D,daily,5671,Kishorenagar AB
+BDC0003D,daily,2351,Badchana Block OFC
+ARI0013D,daily,6341,Bari Jajpur
+BGA0004D,daily,7773,ABS BARANGA
+JPR0002U,daily,719,Jagadalpur(CG)
+SOH0010D,daily,2795,Sohela Block
+KAP0027D,daily,4734,Kaptipada
+BRI0015D,daily,4738,Biridi block
+POD0009D,daily,7941,Padia
+BAM0006D,daily,3765,Similibahal
+BTC0002D,daily,7252,BISSAM Kataka BUS ST
+ANA0024U,daily,6850,Panchupali kendujhar
+PNG0016D,daily,6569,Phiringia
+SOR0002U,daily,2463,Singakhunta
+RED0011D,daily,4691,Kukudabahali RKL
+GUM0004D,daily,5680,Gumma Gajapati
+AGP0005D,daily,6818,Agalpur B
+KAB0015ZZ,daily,6645,KSNagar Busstand
+KTP0002D,daily,7810,Kantapada HQ.
+ATH0016D,daily,7343,Athamallik (GP)
+ATT0011ZZ,daily,5485,Attabira Block Chowk
+KSN0012ZZ,daily,7178,Kasinagar
+MKP0011D,daily,7216,MAHAKALAPADA ABS
+BAR0042D,daily,409,Baragada
+JPI0003D,daily,5526,Kusuma Field
+JE_0204U,daily,3108,Ayodhya New BusStand
+CTC0015DD,daily,4194,Kataka
+RNP0002D,daily,7655,Ranpur ABS
+SBD0017U,daily,7549,NTPC Sbd
+ARI0010D,daily,2941,Bari Jajpur
+RBS0001D,daily,4522,Padampur
+JTP0002U,daily,2262,Jahanpur JSP
+GOS0003D,daily,3604,Sailada
+KRJ0006U,daily,2419,Badgaon_Karanjia
+BGA0001D,daily,7775,ABS BARANGA
+KEP0009D,daily,7197,Block HQ  KENDRAPADA
+PHL0005D,daily,6102,Phulbani  GPS
+RAJ0002D,daily,3835,Rajgangpur
+BRA0008D,daily,6419,Kandagoda -Mundal
+GAR0012D,daily,7222,GARADPUR ABS HARIPUR
+BJN0003D,daily,56,Bhanjanagar
+TNG0010D,daily,8062,Tiring Block
+KOR0010D,daily,7019,Korukonda MBS
+BHU0001U,daily,1302,Dighi bhuban
+KHH0005D,daily,7628,KHAIRA BLOCK
+DPR0002D,daily,3039,Dampada Block
+MKL0013D,daily,512,Koraput
+RAM0007ZZ,daily,7439,Ramanaguda
+JPR0005D,daily,649,Jayapur
+JPR0005U,daily,648,Motu
+DIG0001ZZ,daily,7142,Digapahandi (GPS)
+POD0007D,daily,7018,Padia
+KAK0018D,daily,7168,Kakatpur Bus stand
+KUA0011D,daily,6703,Kuarmunda
+MLD0001D,daily,7943,Biralaxmanpur
+BOM0005D,daily,8237,Munja
+NIS0003D,daily,7430,Nischintakoili HQ
+RAI0021ZZ,daily,7303,Raighar
+KRJ0004D,daily,2400,Karanjia Chawk
+RNR0019D,daily,7138,Rajnagar ABS
+MKL0014U,daily,522,Motu
+UDA0003U,daily,2207,Khaladi
+BEN0004D,daily,4488,Kantabada
+BOM0015ZZ,daily,8177,Borigumma MBS
+JAM0007D,daily,4626,DHUDIPALI JKR
+ATH0006D,daily,6546,Athamallik (GP)
+KOT0017D,daily,8145,Kotpad depot
+PNG0018ZZ,daily,6858,Phiringia
+MRS0014D,daily,7663,Marshaghai ABS
+POD0008D,daily,7046,Kalimela(GPS)
+UMR0002U,daily,2399,Rajpur UKT
+GSP0003D,daily,2879,GHASIPURA ABS
+KPL0002DD,daily,7756,Kuanpal
+NGD0008D,daily,7270,Nuagada
+HAT0025U,daily,4899,Hadagarh
+JE_0209U,daily,4903,Gaya (Bihar)
+BEN0003D,daily,4422,Haja GP Office
+DEO0011D,daily,7571,Debagada
+NPA0002D,daily,2916,Kotenchuan
+KAP0005U,daily,2191,iti koolialm
+DEO0009U,daily,5613,Sado
+KHO0008D,daily,3762,Orabarasingh
+MRM0004U,daily,2286,Mundapala(M.Rampur)
+MRM0003U,daily,2236,Mohangiri MBS
+REN0004D,daily,4395,TAMPERKELA RNG
+JYP0001D,daily,4921,Ranigada
+BIJ0004D,daily,7844,Ganthiapali
+KUN0012D,daily,7490,Pakhanaguda
+JYP0012ZZ,daily,8210,JAYAPUR GPS
+GOS0004D,daily,3603,Rampa
+CTC0010DD,daily,4254,Kataka
+KSA0025U,daily,6442,Bardapal KS
+MLD0029D,daily,7172,Pedawada
+KRJ0005D,daily,2407,Karanjia Chawk
+NPA0003D,daily,4938,Bhanpur
+DAN0013ZZ,daily,5792,Danagadi
+NPA0004D,daily,5024,Sergirhi
+PBN0004U,daily,265,Jhiripani
+JPR0001U,daily,341,Gunupur
+KOR0008D,daily,7020,Korukonda MBS
+KAA0001U,daily,1406,Bandhkana
+TIR0009D,daily,4317,Tirtol
+LAK0007D,daily,5187,Kandheikela
+REN0003U,daily,3890,BEUNRA
+KOK0017U,daily,7839,Dalguma Koksara
+SUN0011DU,daily,5328,Rajbahal Osrtc
+VIZ0004DU,daily,5354,Visakhapatnam(AP)
+NIA0011D,daily,4065,Niali GPS
+TAI0006D,daily,7429,Tangi (Khordha) HQ
+PBN0009U,daily,396,Bilamal
+MLD0032D,daily,7425,Kamwada
+GHA0030U,daily,7143,nuapada gtn
+RKK0003D,daily,3806,Rajkanika ABS
+KUA0003U,daily,2315,Jhunmur
+NPA0006D,daily,4939,Bhisadadar
+AST0017D,daily,7816,Astaranga
+BOA0003U,daily,3384,Gediapalli
+POS0001U,daily,5230,Bhatakhali POL
+KAL0011D,daily,7418,MPV 115
+HAT0035U,daily,6946,GASIPURA MEDICAL
+SEM0010D,daily,8252,Sadam
+BOD0003D,daily,4916,Nagpada
+JYP0010ZZ,daily,7656,JAYAPUR GPS
+CTC0005U,daily,295,Meghojholi
+ANA0022D,daily,6846,Anandpur GPS
+JUJ0013D,daily,7762,Padapani
+BOL0002D,daily,328,Balangir
+RED0011U,daily,4682,BANTLOI
+SUL0001U,daily,2038,Jhaliamara
+KLE0007D,daily,7486,Khallikote
+KUC0010D,daily,7760,Bauriguda
+BAM0005D,daily,3423,Turei
+HAT0035D,daily,6948,Hatadihi
+DKA0014D,daily,4506,Kud-Gunderpur
+JHU0031U,daily,8095,BAUNSULI CHAKA JHP
+KAP0008U,daily,2216,Saradiha
+KUA0004D,daily,4623,Karmabahal
+KOI0011ZZ,daily,6357,Koida (MBS)
+HAR0025U,daily,6986,Ghatgaon ABS
+HAR0026U,daily,8088,JIRANG HCP
+DEL0021D,daily,7140,Sauri- GP Office Chaka
+ROU0021U,daily,8213,Jada
+TAR0013D,daily,5669,Tarbha
+CDL0004U,daily,4840,Chardia
+NWP0011U,daily,5169,Jayapur
+HEM0005D,daily,5662,Hemgiri
+AGL0008D,daily,5533,Gadataras
+JBA0001U,daily,2727,Putka
+HAR0026D,daily,8090,HARICHANDANPUR ABS
+KAP0012U,daily,2313,Debala
+KHA0001D,daily,1575,Khairaput
+RYD0015U,daily,896,Chitrakonda
+VIZ0016D,daily,917,Vizianagaram(AP)
+DAB0011D,daily,7203,Dabugam
+HAR0025D,daily,6988,HARICHANDANPUR ABS
+RYD0011U,daily,877,Chandrapur
+BDC0002D,daily,2101,Badchana Block OFC
+PBN0026D,daily,6654,Phulbani
+JPR0013U,daily,459,Kasipur
+TAR0004U,daily,1664,Katapali GPS
+KSA0033ZZ,daily,6721,Kendujhar sadar
+POS0001D,daily,7774,POLASARA
+KSA0025D,daily,6443,Kendujhar sadar
+HEM0006D,daily,6578,Hemgir Bus Stand
+NWP0004D,daily,592,Nabarangpur
+GHA0030D,daily,7154,Ghatgaon ABS
+KNG0003D,daily,4793,K. Nuagaon
+CHI0006D,daily,7944,Chitrakonda MBS
+LAK0008D,daily,5501,Rengali(PS)
+PAD0004U,daily,261,Amodi OSRTC
+CHI0004D,daily,7325,Kurmanur
+KDP0012D,daily,4894,KHANDAPADA ABS
+BAU0011D,daily,6475,Banapur Block Office
+KIR0002D,daily,7181,Kirmira
+BDH0013ZZ,daily,7651,Boudh bus stand
+KOJ0037DU,daily,912,Koida
+RYD0008D,daily,875,Rayagada
+JHU0031D,daily,8096,BUS STAND JHUMPURA
+MOH0004D,daily,3731,Mohana MBS
+JHU0037D,daily,8242,BUS STAND JHUMPURA
+KAS0002D,daily,7286,Kashipur
+TLQ0004D,daily,7988,TALACHER GPS
+NAK0010D,daily,7758,Naktideul Block
+KNA0005U,daily,7528,ANUGOLA (GPS)
+KUL0016D,daily,6245,Chandua Block office
+MRS0013D,daily,7206,Marshaghai ABS
+NPA0004U,daily,5332,NUAPADA MBS
+JBA0001D,daily,7959,JharbandhBlock
+HEM0004U,daily,2273,Girisima Bus Stand
+BOD0001D,daily,7110,Rokal
+MAT0001D,daily,1618,Mathili MBS
+PAD0001D,daily,504,Padmapur
+NIS0002D,daily,7411,Nischintakoili HQ
+CTC0017U,daily,815,Dehudi Anandpur
+KPK0004D,daily,6399,Khaprakhol BHQ
+RUD0020ZZ,daily,7275,R.udayagiri
+BHO0018U,daily,7580,Sribatsapur
+GUN0003D,daily,7379,Gunupur MBS
+PBN0031U,daily,7871,Srirampur Osrtc
+HEM0015U,daily,7035,Lipaspali
+PAD0006D,daily,485,Padmapur
+KAP0002U,daily,1798,BIRSAMUNDA GOLEI
+KAL0011U,daily,7415,Padia
+AGL0008U,daily,5414,ANUGOLA (GPS)
+UMR0013D,daily,5593,Umarkot
+ASK0006U,daily,7550,MBS Bhetanai
+PAD0008U,daily,927,Bhabanipatana
+KOL0004D,daily,3290,Kolanara
+SOR0003U,daily,4298,MADHUSUDANPUR SORA
+RNP0014D,daily,7645,Ranpur ABS
+JE_0042D,daily,6664,Pattamundai Bustand
+BDS0004U,daily,1825,Gudialbandh
+MKL0010DD,daily,488,Malkangiri
+KAS0004U,daily,1891,Kucheaipadar
+JPR0024U,daily,553,Parvathipuram(AP)
+ROU0022U,daily,8215,Mithirda
+DPA0010ZZ,daily,5527,Dasapalla (MBS)
+JHM0011D,daily,7313,Jharigam GP
+BSR0048D,daily,734,Bhubaneswar [BSABT]
+MKL0002U,daily,332,Panasput
+PBN0002U,daily,275,Kerubadi OSRTC
+BSO0003D,daily,4356,Baleshwar
+SUN0013U,daily,830,"Nuagaon, Sundargarh"
+ERA0003D,daily,4213,Erasama
+BRP0005D,daily,443,Brahmapur
+HAT0038U,daily,8087,Inchol
+ANG0005D,daily,763,Anugola
+MKL0009DD,daily,496,Malkangiri
+KAP0007D,daily,1863,Kaptipada
+KHH0001U,daily,3280,BARADA KHA
+CTC0001D,daily,883,Kataka
+KOJ0046D,daily,921,Kendujhar
+SRD0021D,daily,7860,Sorada ABS
+MKL0017U,daily,6100,MV79
+JPR0028U,daily,577,Katagan
+BPT0017D,daily,6044,Bhabanipatana
+KRT0010D,daily,8219,Koraput(GPS)
+BIS0010D,daily,6741,Bisra
+NWP0005D,daily,583,Nabarangpur
+JPR0025U,daily,556,Kotiya
+ANG0006U,daily,273,Phulbani
+KOK0015U,daily,3660,TARAPURA
+KAS0004D,daily,5648,Kashipur
+JOD0025U,daily,6453,Hill Top Gate
+JPR0039D,daily,5068,Damanjodi
+GUD0001D,daily,2542,Gudari(GP)
+BOL0001D,daily,330,Balangir
+PAD0003D,daily,497,Padmapur
+NAU0005U,daily,218,Nangalbod
+JYP0009ZZ,daily,7535,JAYAPUR GPS
+BJN0010D,daily,5008,Bhanjanagar
+JPR0007U,daily,419,Kamaladiha
+MKL0018D,daily,6332,Malkangiri
+MKL0005D,daily,339,Malkangiri DHH
+BPT0004U,daily,471,Churagaon
+BHO0021U,daily,7390,JAYRAMPUR HAT BHO
+TAR0011D,daily,5664,Tarbha
+BSI0010ZZ,daily,7857,Bisoi
+BDS0001U,daily,1370,SALAGANBDSH
+HEM0004D,daily,5673,Hemgiri
+JHU0036U,daily,8220,Ukhunda JP
+VIZ0013U,daily,354,Gunupur
+SAB0009U,daily,183,Gaisilat
+SAB0010U,daily,192,Mursundhi
+BSR0046U,daily,709,Pangatira
+KOR0009D,daily,7358,NARINGIJHOLA
+KAS0001U,daily,1870,Uperkodi
+DGD0018U,daily,5618,Alimaha
+BSR0057U,daily,777,Gorumahisani
+BPT0012U,daily,671,Visakhapatnam(AP)
+BSR0037U,daily,116,Jambu
+BOL0006U,daily,323,Kalampur
+SUN0004D,daily,282,Sundaragada
+MKL0009U,daily,478,Mudulipada
+KAS0002U,daily,1874,Sikarpai(Ks)
+TIT0014D,daily,7523,TITILAGARH-G.P
+BOA0006U,daily,7050,Khordha GPS
+BOA0001D,daily,7376,Asaraladal
+NRD0004D,daily,7520,Narayanpatna GPS
+BHE0002U,daily,1989,Hatipali Chowk
+TLQ0004U,daily,7484,ANUGOLA (GPS)
+BAU0004ZZ,daily,6322,Banpur Block Hq.
+DHT0001D,daily,5297,Dharakote DHT
+BSK0001U,daily,1580,Beheradihi
+HEM0014D,daily,6667,Hemgir GP
+BHO0018D,daily,7618,Thanachak
+NAR0003D,daily,7818,NARASINGHPUR BLOCK
+NAU0015D,daily,8081,Khadial Road
+CTC0015U,daily,781,Raibol
+KAS0005U,daily,1957,Adajore
+ROU0016D,daily,5794,Raurkela
+KAL0010D,daily,7591,Chitrangpali
+SKD0004D,daily,7202,Sanakhemundi
+CTC0010U,daily,301,Garia
+NWP0006U,daily,595,Khatiguda OSRTC
+CTC0004U,daily,297,Narasinghapur
+JE_0018U,daily,5336,Debagada
+JOD0025D,daily,6550,BUS STAND JODA
+BTL0012ZZ,daily,5542,Bhatli
+KEP0004D,daily,3792,Block HQ  KENDRAPADA
+BRP0011D,daily,911,Brahmapur
+BSR0098U,daily,6930,Maliajhola
+DSA0007D,daily,6158,Dhenkanal Stand
+GUR0007D,daily,4832,Kucheita
+ANG0004D,daily,770,Anugola
+BSR0056D,daily,776,Bhubaneswar [BSABT]
+KAS0003U,daily,1882,Manusgam
+NAR0012D,daily,4928,NARASINGHPUR-BLOCK
+TLQ0009D,daily,5674,TALACHER
+BJN0001D,daily,435,Bhanjanagar
+PBN0020D,daily,4877,Phulbani
+CTC0002D,daily,4143,Kataka
+RYD0010U,daily,874,Dangapai
+KOJ0047U,daily,6103,Kaliahata
+NWP0011D,daily,5170,Nabarangpur
+JE_0025D,daily,6220,Jayapur
+JE_0211U,daily,5859,Visakhapatnam(AP)
+KNN0003U,daily,2860,DIBYASINGHPUR CHAKA
+SIN0005D,daily,3964,Sinapali MBS
+DIG0005U,daily,5138,BHRAMARAPUR
+KOI0004D,daily,4236,Koida (MBS)
+HEM0003D,daily,5691,Hemgiri
+DGD0018D,daily,5623,Daringibadi
+KOL0003D,daily,7483,KOLNARA ONE
+MPT0011D,daily,678,Puri
+MAT0014D,daily,7502,Mathili MBS
+MAT0012D,daily,7023,Mathili MBS
+CTC0006D,daily,895,Kataka
+CHK0014D,daily,7507,Gangadharpur Block Office
+MKL0020D,daily,6942,Malkangiri
+BRP0003U,daily,436,Bandhabahal
+BSR0063U,daily,805,Bhanjanagar
+BOL0003D,daily,327,Balangir
+GNA0002D,daily,5205,GANIA ATAL
+BRP0003D,daily,438,Brahmapur
+JE_0019U,daily,4961,Brahmapur
+JE_0056D,daily,7838,Puri
+BSR0042D,daily,819,Kataka
+JE_0213U,daily,5872,Kolkata (Babu Ghat)
+JE_0003D,daily,4582,Bhanjanagar
+SOH0005D,daily,4034,Sohela Block
+BHO0021D,daily,7396,Thanachak
+KAP0002D,daily,1816,Kaptipada
+KNA0005D,daily,7529,GPS Kaniha Anugola
+SOR0001U,daily,6867,Tentei
+JPR0026U,daily,559,Phulbani
+LAT0001D,daily,2553,Lathikata
+BPT0001U,daily,41,Jayapur
+KAL0008D,daily,7088,Kalimela(GPS)
+SAB0018U,daily,7726,Brahmapur
+BHR0005D,daily,5034,Bhanjanagar(GPS)
+GUN0004D,daily,7319,Gunupur MBS
+JE_0049U,daily,6763,Dhamara Stand OSRTC
+BON0011D,daily,6705,BANAIGADA
+VIZ0008D,daily,266,Visakhapatnam(AP)
+JE_0026D,daily,4957,Bhubaneswar [BSABT]
+JE_0010D,daily,5861,Puri
+CSA0002D,daily,7752,Kataka Sadar HQ
+KSA0042DD,daily,8112,Kendujhar sadar
+CTC0007U,daily,298,Hinjili Town
+CTC0018D,daily,3989,Kataka
+MPT0010U,daily,695,Jagatsinghpur
+BSR0018D,daily,544,Bhubaneswar [BSABT]
+PTP0003D,daily,5133,Purusottampur MBS
+KNN0003D,daily,3566,Kanas - Balighai Chaka
+BRI0018D,daily,6177,Biridi block
+BOA0006D,daily,7059,Bolagarh Block
+GOL0015D,daily,6549,golamunda GPS
+JE_0011U,daily,8130,Malkangiri
+JE_0033U,daily,5874,Brahmapur
+JE_0056U,daily,7837,Raighar
+JE_0213D,daily,5876,Badabil
+KLE0001D,daily,7488,Khallikote
+VIZ0005D,daily,238,Visakhapatnam(AP)
+BRP0006U,daily,444,Kataka
+SAB0003D,daily,642,Sambalpur
+JE_0235D,daily,6723,Puri
+JE_0239U,daily,7955,Vijayawada (AP)
+PUS0017DD,daily,6716,Malatipatapur A
+BSR0044D,daily,686,Bhubaneswar [BSABT]
+JE_0022U,daily,4584,Raighar
+BPT0005U,daily,476,Kataka
+JE_0038D,daily,5967,Puri
+SAB0004U,daily,168,Brahmapur
+JE_0206D,daily,4611,Bhanjanagar
+JE_0010U,daily,5860,Kotapad
+JE_0041D,daily,6535,Damanjodi
+PAD0005D,daily,505,Padmapur
+JPR0048U,daily,8180,Paralakhemundi
+BJN0011D,daily,5909,Bhanjanagar
+JE_0250U,daily,7780,Kolkata (Babu Ghat)
+JE_0009D,daily,4681,Khadial Road
+JE_0237U,daily,7649,Raipur(CG)
+SAB0018D,daily,7728,Burla
+JE_0208D,daily,4773,Puri
+VIZ0017D,daily,918,Visakhapatnam(AP)
+BSR0055D,daily,772,Kataka
+JE_0006U,daily,6898,Jayapur
+JE_0017D,daily,4583,Rairangpur OSRTC
+JE_0004U,daily,4576,Puri
+BSR0091U,daily,5576,Kantamala
+BSR0013D,daily,661,Bhubaneswar [BSABT]
+NAU0013U,daily,8001,Kataka
+BOL0004U,daily,320,Kataka
+BOL0022D,daily,7676,Balangir
+JE_0207D,daily,4689,Puri
+BPT0002D,daily,838,Bhabanipatana
+JE_0201U,daily,4597,Rajahmundry (AP)
+MPT0012D,daily,747,Puri
+MKL0013DD,daily,513,Malkangiri
+MKL0017D,daily,6098,Katagan
+SAB0008D,daily,714,Sambalpur
+BSR0049D,daily,804,Bhubaneswar [BSABT]
+SAB0011U,daily,194,Khadial Road
+BAR0043U,daily,415,Nabarangpur
+LAN0009U,daily,3181,Jamchuan
+BOL0003U,daily,319,Anugola
+DSR0004U,daily,7374,Koraput(GPS)
+SMK0001U,daily,4931,BHALUBAS SHAMAKHUNTA
+JHG0002ZZ,daily,5661,Jharsuguda(BS)
+KAM0006U,daily,2646,Jiral
+NIM0014U,daily,6173,Pipili - Over bridge
+BSO0005U,daily,3273,BALRAMGADI SDR
+CTC0010D,daily,452,Bhubaneswar [BSABT]
+KOM0002U,daily,1583,Sunadei Temple
+KUJ0005U,daily,2457,Gorada
+KLE0003U,daily,7461,Narayani Gate(NH)
+MKL0018U,daily,6333,Motu
+BNP0014ZZ,daily,7449,Jamunali
+CHR0015U,daily,4812,Regidi Chhowk
+ULL0010U,daily,5735,KUMARKELI ULL SNP
+MAT0014ZZ,daily,7027,Luler
+CHK0014U,daily,7503,Chhatargada
+KOT0019ZZ,daily,8167,Kotpad depot
+HAT0041U,daily,8099,KURADIGHASA
+NWP0004U,daily,590,Umarkot
+DSA0025ZZ,daily,7932,Dhenkanal Stand
+CHT0003D,daily,7434,Chikiti
+ROU0019D,daily,7548,Raurkela
+LMP0009ZZ,daily,6068,Lamtaput
+GSP0002D,daily,2868,GHASIPURA ABS
+RYD0015D,daily,899,Rayagada
+BRP0005U,daily,441,Gania
+SMK0001D,daily,4967,Shamakhunta
+NIM0014D,daily,6174,NimapadaNewBusStand
+JPR0001D,daily,643,Jayapur
+KSA0027D,daily,6452,Kendujhar sadar
+NWP0010U,daily,808,Kundei
+RYD0014D,daily,898,Rayagada
+HEM0006U,daily,5897,RAURKELA(GPS)
+BPT0004D,daily,6045,Bhabanipatana
+JPR0016DD,daily,532,Jayapur
+KUJ0005D,daily,5998,Kujanga
+KAM0006D,daily,6125,Kamakhyanagar Dkl
+UMR0005D,daily,7398,UMARKOT GPS
+KLE0003D,daily,7489,Khallikote
+KTM0003D,daily,4224,Kantamal Bus Stand
+HAT0041D,daily,8100,Hatadihi
+DSR0004D,daily,7463,Dasmantpur GPS
+MKL0014DD,daily,526,Malkangiri
+ULL0010D,daily,5736,ULUNDA MBS
+KOL0003U,daily,2895,Gadisekhal
+CHI0005U,daily,7384,Balimela
+MKL0020U,daily,6941,Jantapai
+PAN0009D,daily,7412,Pappadahandi MBS
+MRM0001U,daily,1273,Chitra(Dudukaranja GP)
+UMR0005U,daily,2447,Umargaon(Bakoda)
+RYD0010D,daily,886,Rayagada
+HEM0005U,daily,2287,Chandanpur hem
+NGR0004U,daily,7654,Badagorada sq
+BDC0002U,daily,1627,Kala Kala
+RDG0001U,daily,3252,Rayagada Badacheka
+HEM0003U,daily,2251,Tihuria
+KRJ0002U,daily,2331,Sarangagarh
+MKL0013U,daily,511,Motu
+SIN0001U,daily,7836,DHANGRITAL
+BAU0005D,daily,6327,Banpur Block Hq.
+LAX0001U,daily,5183,BHALUJORI
+KAS0001DU,daily,7336,Tikiri MBS
+NWP0007DD,daily,618,Nabarangpur
+DIG0005D,daily,5180,Digapahandi (GPS)
+KAP0009D,daily,5152,Kaptipada
+CHA0022D,daily,6438,Champua(MBS)
+BHT0004D,daily,4889,BHABANIPATANA MBS
+SAB0011D,daily,715,Sambalpur
+NWP0007U,daily,615,DHARMAGADA OSRTC
+NAU0004U,daily,492,Komna
+VIZ0016U,daily,915,Nabarangpur
+KAL0008U,daily,7087,Balimela GPS
+JPR0002D,daily,347,Jayapur
+JPR0016U,daily,515,Bhabanipatana
+NWP0006DD,daily,632,Nabarangpur
+TAN0002U,daily,3157,GANDHI SQUARE a
+BOD0011ZZ,daily,5643,BODEN BUS STAND
+GSP0015U,daily,6979,Garhbandhogoda
+PBN0029D,daily,7587,Phiringia
+MOR0014D,daily,6935,chitrada mmm
+CTC0008D,daily,4144,Kataka
+BEN0006D,daily,6212,Begunia Block Office
+JPR0007D,daily,705,Jayapur
+MPT0021U,daily,5706,Hinjili Town
+DIG0002D,daily,5181,Digapahandi (GPS)
+VIZ0004U,daily,235,Jayapur
+GSP0015D,daily,6980,GHASIPURA ABS
+ERA0004D,daily,4210,Erasama
+PDM0001ZZ,daily,6195,Padmapur(RYD) MBS
+RGP0009D,daily,7821,Rasgobindapur
+NWP0010DD,daily,810,Nabarangpur
+BDC0005D,daily,7395,Badchana Block OFC
+JE_0237D,daily,7653,Brahmapur
+SKD0006D,daily,5253,Sanakhemundi
+JE_0022D,daily,4606,Raurkela
+BSR0018U,daily,48,Jayapur
+JE_0011D,daily,8134,Puri
+JE_0211D,daily,5868,Khadial Road
+MPT0020D,daily,5158,Puri
+VIZ0017U,daily,916,Nabarangpur
+JE_0203U,daily,4607,Visakhapatnam(AP)
+JE_0037U,daily,5911,Baleshwar
+JE_0203D,daily,4608,Bhabanipatana
+JE_0212U,daily,5931,Gunupur
+JE_0030U,daily,5076,Raurkela
+JE_0042U,daily,6621,Kalimela
+JE_0006D,daily,6899,Bhubaneswar [BSABT]
+JE_0033D,daily,5877,Chandahandi
+JPR0023U,daily,554,Visakhapatnam(AP)
+JE_0045D,daily,6861,Puri
+JPR0013D,daily,659,Jayapur
+KHT0001U,daily,2395,Dhanghera
+PAI0004U,daily,2811,Mandosil MBS
+PUS0017DU,daily,6715,Puri(GPS)
+KOS0013U,daily,3134,Bhainsabeda
+SUL0003U,daily,2032,Paktia
+JE_0048D,daily,6714,Kendujhar
+NAU0004D,daily,494,Khadial Road
+KHT0001D,daily,2671,Khunta GPS
+BIJ0005D,daily,7853,ABS Bijepur
+JE_0049D,daily,6767,Puri
+PAI0004D,daily,2816,ABS Paikmal
+BHU0019U,daily,7593,Kunda
+MAN0004U,daily,5839,Gunderpur
+KAS0001D,daily,7335,Kashipur
+DMN0002D,daily,3905,Dhamnagar GPS
+SRD0018ZZ,daily,5428,Sorada so
+KOS0013D,daily,8254,Kosagumunda
+MAN0004D,daily,5853,mura
+RAY0008D,daily,6183,Rayagada(Gajpati)
+DEO0009D,daily,5625,Debagada
+LAX0005U,daily,8009,Kholkona
+ANG0012U,daily,370,Tikarapada
+SAH0016D,daily,4703,Saharapada
+JAI0015D,daily,3681,JAYAPATANA
+DSP0005D,daily,7446,Mangalpur DASHARATHP
+UMR0002D,daily,5228,Umarkot
+RED0004D,daily,4947,Redhakhol MBS
+BPL0002D,daily,1523,Barpali Block office
+BPD0003D,daily,7841,New Bus stand BLP
+JE_0212D,daily,5932,Kataka
+JE_0015U,daily,5989,Padmapur
+JE_0045U,daily,6859,Baliguda
+JE_0037D,daily,5933,Raurkela
+JE_0008U,daily,7939,Puri
+PBN0009D,daily,399,Phulbani
+VIZ0004D,daily,236,Visakhapatnam(AP)
+BKE0026ZZ,daily,8263,Barkote GPS
+BAH0016U,daily,7497,Dhungiadi B
+SAA0010U,daily,8264,Dunguripali Saintala
+AGP0005DU,daily,6811,Agalpur B
+JOD0030U,daily,8103,Katesahi
+BGP0001U,daily,1382,BRAHMANAKUND
+DGD0023ZZ,daily,5809,Daringibadi
+RAI0006U,daily,2143,Dangripara rai
+JE_0018D,daily,5337,Puri
+TIT0015ZZ,daily,8262,TITILAGARH-G.P
+JE_0217D,daily,8120,Puri
+GUM0007U,daily,7026,Kashinagar
+RAI0006D,daily,8261,RaigharMBS
+BAH0016D,daily,7498,Bahalda Bypass B
+SAA0010D,daily,8265,Saintala PS
+JOD0030D,daily,8105,Joda
+NAK0007D,daily,5718,Jamjori Naktideul
+ROU0015U,daily,5574,Burla
+BGD0004ZZ,daily,5923,Baliguda BHQ
+GUM0007D,daily,7192,Gumma Gajapati
+JPR0021U,daily,550,Vizianagaram(AP)
+BST0006D,daily,5351,BASTA BUS STAND
+RDG0003D,daily,7136,Rayagada(GPS)
+ROU0015D,daily,5592,Sector 2
+DSR0012ZZ,daily,8157,Dasmantpur GPS
+CHR0013U,daily,4920,Mahanadapur
+ATT0003U,daily,1359,Silet
+MKL0014D,daily,524,Tangapali
+JE_0048U,daily,6713,Balangir
+TAN0002D,daily,7279,Tangi Block HQ
+RRG0010D,daily,7804,Rairangpur
+BAR0044D,daily,423,Baragada
+RDG0002U,daily,3313,Kereda
+BLD0005U,daily,8268,Manhira BGR
+CHD0010U,daily,8278,Dalabeda
+RAI0027ZZ,daily,8253,RaigharMBS
+JAM0019ZZ,daily,6797,JAMANKIRA SBP
+SUN0023U,daily,8270,DHARMAGADA OSRTC
+RAY0016ZZ,daily,7340,Rayagada(Gajpati)
+TBL0001U,daily,1727,Paburia MBS
+BMB0003U,daily,2182,GOPALPUR CTC
+NAU0001U,daily,206,Balangir
+TIL0026U,daily,5857,Maradang
+LAI0007ZZ,daily,5462,LAIKERA
+TIL0026D,daily,5871,Tileibani (GPS)
+RDG0002D,daily,3324,Rayagada(GPS)
+CHK0011U,daily,3050,Gangadharpur Block Office
+TBL0001D,daily,4537,Tikabali MBS
+BLD0005D,daily,8269,Balangir HQ
+MKL0011D,daily,501,Malkangiri
+CHD0010D,daily,8279,Chandahandi GPS CHD
+KHA0006U,daily,7041,Balimela GPS
+CHK0011D,daily,5765,Chasangara
+KSA0043ZZ,daily,8142,Kendujhar sadar
+KHA0006D,daily,7043,Khairaput
+NAU0003U,daily,214,Bhabanipatana
+NAU0001D,daily,621,Khadial Road
+BOM0004D,daily,1330,Borigumma MBS
+KGH0011U,daily,4219,jubaguda gp
+CHI0005D,daily,7385,Panasput MBS
+KAL0006D,daily,7067,Motu(GPS)
+MKL0011U,daily,500,Mahupadar
+OUP0009D,daily,7436,Talakia
+KGH0011D,daily,4220,Kotagad MBS
+MKL0010U,daily,484,Padia
+SKD0003D,daily,7245,Sanakhemundi
+JE_0002D,daily,7731,Puri
+JE_0002U,daily,7730,DHARMAGADA OSRTC
+JE_0051D,daily,6773,Kataka
+NAU0017U,daily,8274,Sonpur
+NIL0002U,daily,2699,Arbandh GP Nilagiri
+TEL0028ZZ,daily,5808,ABS Telkoi
+BSP0016ZZ,daily,6175,BanspaI
+SUN0023D,daily,8272,Sundaragada
+JUN0017D,daily,7683,JUNAGADA MBS
+POS0002D,daily,5237,POLASARA
+BMB0003D,daily,7277,Badamba(MBS)
+CHR0005D,daily,5030,Chhatrapur MBS
+NAU0003D,daily,519,Nuapada
+GON0002D,daily,3350,Gondia
+NIL0002D,daily,8244,Nilagiri
+RKK0011D,daily,4184,Rajkanika ABS
+SAB0010D,daily,683,Sambalpur
+REM0002D,daily,2764,Remuna
+HEM0014U,daily,6666,Ratakhandi He
+CHT0016D,daily,5776,Chikiti
+DSA0002D,daily,5118,Dhenkanal Stand
+PAD0002U,daily,247,Kataka
+KOJ0034D,daily,848,Kendujhar
+NAU0017D,daily,8275,Nuapada
+BPT0008U,daily,665,Tashiguda
+JE_0234D,daily,6686,Brahmapur
+SUN0011U,daily,5333,Sikajore
+RAY0004D,daily,3506,Rayagada(Gajpati)
+CTC0003D,daily,4154,Kataka
+JUN0004D,daily,2354,JUNAGADA MBS
+RYD0013U,daily,879,Kasipur
+JE_0051U,daily,6766,Bhabanipatana
+BRP0010D,daily,655,Brahmapur
+KOI0001U,daily,6336,Malda Koida
+BDS0001D,daily,4728,Badasahi
+LOI0004D,daily,8281,Loisingha GPS
+KHO0003ZZ,daily,7511,Khordha GPS
+RYD0014U,daily,881,Thuamul Rampur
+LAT0003U,daily,2204,Mundajore
+KOI0001D,daily,6337,Koida (MBS)
+KRJ0005U,daily,2402,Patbil
+PAD0002D,daily,668,Padmapur
+VIZ0012D,daily,353,Vizianagaram(AP)
+BJP0003D,daily,2258,Binjharpur Block OFC
+TEL0017D,daily,4799,ABS Telkoi
+BOL0021D,daily,7619,Balangir
+BED0003D,daily,5204,BEGUNIAPADA BLOCK
+RAJ0012U,daily,6756,KICHIMIRI
+ROU0023U,daily,8217,Sole
+NGR0003U,daily,2109,Malisahi gp
+BKE0005U,daily,1218,Tusula
+NAR0002D,daily,7767,NARASINGHPUR BLOCK
+HAR0020ZZ,daily,6410,HARICHANDANPUR ABS
+NGR0003D,daily,4754,NAYAGADA NEWBUSSTAND
+MUN0002D,daily,7368,Muniguda MBS
+BKE0005D,daily,4856,Barkote
+HAT0037ZZ,daily,8086,Hatadihi
+HAR0022ZZ,daily,6444,HARICHANDANPUR ABS
+CHD0002U,daily,1928,Kuambo CHD
+TNG0011U,daily,8230,Badadalima
+KUL0003U,daily,5319,Chandua Ashramschool
+KUL0003D,daily,5320,KULIANA CHOWK
+BOL0021U,daily,7617,Bhabanipatana
+LAX0004D,daily,7392,Laksmipur GPS
+DER0013D,daily,7214,Derabish Block HQ
+DER0012D,daily,7220,Derabish Block HQ
+CHD0002D,daily,8276,Chandahandi GPS CHD
+DAN0001D,daily,2098,Danagadi
+BSP0019D,daily,6428,BanspaI
+ERA0006D,daily,4212,Erasama
+KRJ0001D,daily,2328,Karanjia Chawk
+CHA0005D,daily,2856,Champua(MBS)
+TNG0011D,daily,8280,Tiring Block
+KRJ0001U,daily,2205,HALPUR
+BSP0003D,daily,4671,BanspaI
+JE_0042DD,daily,6816,Pattamundai Bustand
+VIZ0013DU,daily,5356,Visakhapatnam(AP)
+BGH0048D,daily,6778,BARGADA BUS STAND
+BOD0003U,daily,4917,BodenMBS
+RAJ0003D,daily,4149,Rajgangpur
+NWP0010D,daily,809,Jayapur
+PGH0011ZZ,daily,8273,Patnagarh BHQ
+RNP0013D,daily,5892,Ranpur ABS
+SAH0019U,daily,6463,Barabeda Saharpada
+SAH0019D,daily,8085,Saharapada
+BGT0004D,daily,8059,Bellaguntha NAC Stnd
+BIS0003D,daily,4339,Bisra
+PAU0004D,daily,7720,Patrapur OSRTC
+CHN0003D,daily,7294,Chandrapur bus stand
+NAA0013D,daily,8243,Nandapur GPS
+CHN0003U,daily,3266,delapoda
+BRA0013ZZ,daily,5557,BrahmagiriBlockOffic
+BRP0001U,daily,430,Baliguda
+SUL0003D,daily,4984,Suliapada
+DGD0019D,daily,5755,Daringibadi
+JPI0002DD,daily,5210,Jajpur Block Office
+JHU0034U,daily,8195,NARADAPUR Keo
+JHU0033ZZ,daily,8194,BUS STAND JHUMPURA
+RAJ0012D,daily,6757,Rajgangpur(GPS)
+JHU0027U,daily,6476,NARADAPUR Keo
+JHU0032ZZ,daily,8189,BUS STAND JHUMPURA
+BSR0014D,daily,369,Puri
+MPT0028U,daily,7957,Paralakhemundi
+SRD0003D,daily,5200,Sorada so
+MPT0025U,daily,7808,Daringbadi
+VIZ0020U,daily,7705,Indravati
+BSR0014U,daily,368,Sheragada
+VIZ0020D,daily,7708,Visakhapatnam(AP)
+BSR0110D,daily,8293,Bhubaneswar [BSABT]
+HBA0001ZZ,daily,8288,Purunakatak ABS
+KRJ0004U,daily,2380,Dari Chhak Sukruli
+BDH0001ZZ,daily,8287,Boudh bus stand
+HAT0040U,daily,8097,raghabpur
+RAY0018U,daily,8294,Tumba Patrpur
+MKL0008D,daily,458,Malkangiri
+BST0004D,daily,5338,BASTA BUS STAND
+JHU0019ZZ,daily,8191,BUS STAND JHUMPURA
+BDH0014ZZ,daily,8286,Boudh bus stand
+HAT0040D,daily,8098,Hatadihi
+JUN0002D,daily,4839,JUNAGADA MBS
+HBA0013ZZ,daily,8285,Purunakatak ABS
+BSR0110U,daily,8292,Konarak OSRTC
+MKL0008U,daily,457,Papermetla
+MPT0025D,daily,7809,Puri
+LAK0013U,daily,3649,Singheipali
+LAK0013D,daily,7212,Lakhanpur(LKP)
+JE_0205U,daily,6695,Bengaluru-Tinfactory
+JHU0027D,daily,6477,BUS STAND JHUMPURA
+KOJ0035U,daily,663,Bhanjanagar
+KOJ0032U,daily,87,Balangir
+BKE0019ZZ,daily,5483,Barkote
+KOJ0049D,daily,6776,Kendujhar
+JE_0240U,daily,8121,Ujjain (Harifatak)
+KOJ0035D,daily,850,Kendujhar
+JPR0039DU,daily,5544,Damanjodi
+KOJ0032D,daily,851,Kendujhar
+JE_0253U,daily,8297,Visakhapatnam(AP)
+KOJ0049U,daily,6770,Ranchi (Jharkhand)
+JPR0042U,daily,6073,Paralakhemundi
+BSO0001D,daily,8326,BALASORE GPS
+BSP0019U,daily,6427,Kadakala
+BGP0001D,daily,1479,Bangriposi
+JE_0253D,daily,8298,Bhabanipatana
+JPR0042D,daily,6075,Nabarangpur
+BDK0009ZZ,daily,8289,Bhadrak (MBS)
+KOK0017D,daily,7840,Koksara
+HAR0018D,daily,4811,HARICHANDANPUR ABS
+PAT0023D,daily,8078,Patna gp
+ANA0027D,daily,7038,Anandpur GPS
+ANA0026D,daily,6855,Kathakata
+ANA0026U,daily,6854,Anandpur GPS
+AGL0004D,daily,4164,ANUGOLA (GPS)
+KOK0015D,daily,4444,Koksara
+JE_0017U,daily,4581,Puri
+JOD0026ZZ,daily,6454,BUS STAND JODA
+ANA0027U,daily,7036,Hatadihi
+RDG0004D,daily,7089,Rayagada(GPS)
+ANA0020U,daily,6150,Kendujhar sadar B
+NRD0009D,daily,6209,Narayanpatna
+RAY0018D,daily,8296,Rayagada(Gajpati)
+ANA0023D,daily,6848,Anandpur GPS
+POT0010D,daily,6581,Pottangi
+BSO0002D,daily,8327,BALASORE GPS
+BAR0046U,daily,427,Golamunda
+ANA0020D,daily,6152,Anandpur GPS
+BDH0002ZZ,daily,8328,Boudh bus stand
+BAR0046D,daily,429,Baragada
+NGR0001U,daily,2103,Kendudhipi clg
+DHA0018D,daily,7701,Dharmagada ABS
+BDH0015ZZ,daily,8329,Boudh bus stand
+NGR0001D,daily,4275,NAYAGADA NEWBUSSTAND
+BRP0026U,daily,8159,Raighar
+BRP0026D,daily,8152,Brahmapur
+LAT0003D,daily,2554,Lathikata
+BRP0029D,daily,8127,Brahmapur
+ANA0021U,daily,6840,Kantipal
+ANA0021D,daily,6842,Anandpur GPS
+BJP0003U,daily,2254,Jajpur Medical Chhak
+BSR0113U,daily,8301,Outr College
+BSR0119U,daily,8314,Outr College
+BSR0120U,daily,8316,Outr College
+HAT0038D,daily,8089,Hatadihi
+BRP0029U,daily,8126,Kamaladiha
+JE_0251U,daily,8233,Vrindavan(UP)
+BRP0031U,daily,8248,IREL (India) Limited
+BRP0031D,daily,8249,OSRTC Garage
+BRP0030D,daily,8247,OSRTC Garage
+BRP0030U,daily,8245,IREL (India) Limited
+BRP0032D,daily,8251,OSRTC Garage
+NAL0013ZZ,daily,8352,Narla MBS
+KSA0028U,daily,6460,KATHABARI(LAXMIPOSI)
+BIP0001ZZ,daily,7261,BALIAPAL ABS
+KSA0028D,daily,6462,Kendujhar sadar
+KHT0001ZZ,daily,8282,Khunta GPS
+SRD0019ZZ,daily,5448,Sorada so
+KHT0005ZZ,daily,8283,Khunta GPS
+HAT0042ZZ,daily,8109,Hatadihi
+PAR0001U,daily,379,Nuagada Serango
+HAT0039D,daily,8108,Hatadihi
+JTP0023ZZ,daily,8349,Jagatsinghpur BHQ
+JTP0021U,daily,8336,Gateswar Mandir
+NUJ0025ZZ,daily,8335,naugaon block
+BSR0112U,daily,8303,Outr College
+LEP0001U,daily,2242,Raidihi L
+JTP0021D,daily,8348,Jagatsinghpur BHQ
+PAR0001D,daily,742,Paralakhemundi
+BSR0125U,daily,8356,Daringbadi
+REM0002D,daily,8353,Remuna
+LEP0001D,daily,5234,LEPHRIPADA MBS

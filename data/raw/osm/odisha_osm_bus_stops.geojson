@@ -1,0 +1,6316 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-25T13:20:33Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/10840448",
+      "properties": {
+        "@id": "relation/10840448",
+        "addr:city": "Chatrapur",
+        "addr:postcode": "761020",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "internet_access": "wired",
+        "name": "Chatrapur Main Bus Stand",
+        "operator": "State Transport authority",
+        "public_transport": "station",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9815246,
+          19.3511906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/150671486",
+      "properties": {
+        "@id": "way/150671486",
+        "amenity": "bus_station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8610652,
+          22.2516133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/150810463",
+      "properties": {
+        "@id": "way/150810463",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.866563,
+          22.2265929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/230580613",
+      "properties": {
+        "@id": "way/230580613",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Baramunda Bus Stand",
+        "name:or": "ବାବା ସାହେବ ଭୀମ ରାଓ ଆମ୍ବେଦକର ବସ୍ ଷ୍ଟାଣ୍ଡ",
+        "official_name": "Baba Saheb Bhimrao Ambedkar Bus Stand (BSABT), Baramunda",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7922815,
+          20.2733463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/252237191",
+      "properties": {
+        "@id": "way/252237191",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Khandagiri Bus Stand",
+        "name:or": "ଖଣ୍ଡଗିରି ବସ୍ ଷ୍ଟାଣ୍ଡ",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.786278,
+          20.2654613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/335855183",
+      "properties": {
+        "@id": "way/335855183",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Badambadi Bus Stand",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8812925,
+          20.4586311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/343210200",
+      "properties": {
+        "@id": "way/343210200",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Brahmapur New Bus Stand",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8024958,
+          19.3125682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/344160056",
+      "properties": {
+        "@id": "way/344160056",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Bus Station",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1615142,
+          19.9062134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/454532639",
+      "properties": {
+        "@id": "way/454532639",
+        "amenity": "bus_station",
+        "building": "public",
+        "bus": "yes",
+        "layer": "1",
+        "name": "Rayagada",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4076694,
+          19.1681842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/459955213",
+      "properties": {
+        "@id": "way/459955213",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Private Bus Stand",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8843165,
+          20.4580366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/460000138",
+      "properties": {
+        "@id": "way/460000138",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Puri Bus Stand, Pala Mandap",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8851015,
+          20.4572856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/476221610",
+      "properties": {
+        "@id": "way/476221610",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Paradip Port Trust Bus Stand",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.6623345,
+          20.2673826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/487914766",
+      "properties": {
+        "@id": "way/487914766",
+        "amenity": "bus_station",
+        "building": "yes",
+        "name": "Athmallik Bus Stand",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.5341514,
+          20.7254851
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/617845616",
+      "properties": {
+        "@id": "way/617845616",
+        "addr:city": "KHURDHA",
+        "addr:housenumber": "PALLAHATA",
+        "addr:postcode": "752057",
+        "addr:street": "ODISHA",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "internet_access": "yes",
+        "internet_access:fee": "yes",
+        "name": "NEW BUS STAND",
+        "network": "GOVET,PVT BUS",
+        "operator": "GOVT",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6142694,
+          20.1745442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/618312767",
+      "properties": {
+        "@id": "way/618312767",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "internet_access": "no",
+        "internet_access:fee": "yes",
+        "name": "PURUNA BUS STANDE",
+        "network": "GOVT",
+        "operator": "GOVT",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6211717,
+          20.1869228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/618580863",
+      "properties": {
+        "@id": "way/618580863",
+        "addr:city": "DALATOLA,KHURDHA",
+        "addr:housenumber": "DALATOLA",
+        "addr:postcode": "752056",
+        "addr:street": "ODISHA",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "name": "DALATOLA BUS STAND",
+        "operator": "PVT,GOVT",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5102609,
+          20.1400268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/618947409",
+      "properties": {
+        "@id": "way/618947409",
+        "addr:city": "DALATOLA,KHURDHA",
+        "addr:housenumber": "AT-NIANMUHA CHOWK POST -DALATOLA",
+        "addr:postcode": "752056",
+        "addr:street": "ODISHA",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "name": "NIANMUHA BUS STOP",
+        "operator": "PVT",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5190093,
+          20.1382463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/664709648",
+      "properties": {
+        "@id": "way/664709648",
+        "amenity": "bus_station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.3772074,
+          22.0994356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/746288611",
+      "properties": {
+        "@id": "way/746288611",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Malatipatpur Bus Stand",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8293929,
+          19.8660288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/746538700",
+      "properties": {
+        "@id": "way/746538700",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8419148,
+          20.266764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/749341557",
+      "properties": {
+        "@id": "way/749341557",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8817197,
+          20.4585437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/836989748",
+      "properties": {
+        "@id": "way/836989748",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.4852198,
+          21.6211488
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/887893232",
+      "properties": {
+        "@id": "way/887893232",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "name": "Malkangiri Bus stand",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.8924509,
+          18.3643339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/915930040",
+      "properties": {
+        "@id": "way/915930040",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "name": "Birmaharajpur Bus Stand",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0498564,
+          20.8657806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/961272242",
+      "properties": {
+        "@id": "way/961272242",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Government Bus Stand Sundargarh",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0425974,
+          22.1220418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/983291705",
+      "properties": {
+        "@id": "way/983291705",
+        "amenity": "bus_station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6639718,
+          22.0640861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051410827",
+      "properties": {
+        "@id": "node/1051410827",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.2879559,
+          20.4891306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051410926",
+      "properties": {
+        "@id": "node/1051410926",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.458091,
+          20.5406936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051410988",
+      "properties": {
+        "@id": "node/1051410988",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.513262,
+          20.5722577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051411013",
+      "properties": {
+        "@id": "node/1051411013",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.338723,
+          20.5046466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051411125",
+      "properties": {
+        "@id": "node/1051411125",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.0100967,
+          20.4866702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051411173",
+      "properties": {
+        "@id": "node/1051411173",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.3797889,
+          20.5157245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051411216",
+      "properties": {
+        "@id": "node/1051411216",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.5547748,
+          20.5803274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051411453",
+      "properties": {
+        "@id": "node/1051411453",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.5916473,
+          20.5676717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051411480",
+      "properties": {
+        "@id": "node/1051411480",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.2292892,
+          20.4826667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051411643",
+      "properties": {
+        "@id": "node/1051411643",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1301963,
+          20.4760178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051411694",
+      "properties": {
+        "@id": "node/1051411694",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.4910416,
+          20.570416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457350",
+      "properties": {
+        "@id": "node/1051457350",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1072696,
+          20.4781782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457353",
+      "properties": {
+        "@id": "node/1051457353",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.3289075,
+          20.5019369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457357",
+      "properties": {
+        "@id": "node/1051457357",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.4222895,
+          20.5213059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457361",
+      "properties": {
+        "@id": "node/1051457361",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.2535455,
+          20.4871869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457379",
+      "properties": {
+        "@id": "node/1051457379",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.6119569,
+          20.5685004
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457383",
+      "properties": {
+        "@id": "node/1051457383",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.6019148,
+          20.5653714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457386",
+      "properties": {
+        "@id": "node/1051457386",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.184273,
+          20.4784285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457389",
+      "properties": {
+        "@id": "node/1051457389",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.5613756,
+          20.5830737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457406",
+      "properties": {
+        "@id": "node/1051457406",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.147596,
+          20.4788263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457409",
+      "properties": {
+        "@id": "node/1051457409",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1726796,
+          20.4785099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457413",
+      "properties": {
+        "@id": "node/1051457413",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.4011367,
+          20.5158238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457415",
+      "properties": {
+        "@id": "node/1051457415",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.0784322,
+          20.4834326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457423",
+      "properties": {
+        "@id": "node/1051457423",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.0509798,
+          20.4818007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051457424",
+      "properties": {
+        "@id": "node/1051457424",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1033322,
+          20.4788912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051497859",
+      "properties": {
+        "@id": "node/1051497859",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Badambadi Bus Station",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8809602,
+          20.4579483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051796516",
+      "properties": {
+        "@id": "node/1051796516",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Puri Bus Station",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8391133,
+          19.8147662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051796615",
+      "properties": {
+        "@id": "node/1051796615",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Puri Local Bus Stand",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8379388,
+          19.8157012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051796690",
+      "properties": {
+        "@id": "node/1051796690",
+        "highway": "bus_stop",
+        "name": "Kalpana Chowk",
+        "name:or": "କଳ୍ପନା ଛକ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8403809,
+          20.2555694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051796828",
+      "properties": {
+        "@id": "node/1051796828",
+        "highway": "bus_stop",
+        "name": "Kalpana Chowk",
+        "name:or": "କଳ୍ପନା ଛକ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8400668,
+          20.2558574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051822806",
+      "properties": {
+        "@id": "node/1051822806",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6464797,
+          19.7983114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051822853",
+      "properties": {
+        "@id": "node/1051822853",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6864005,
+          19.7975529
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051822887",
+      "properties": {
+        "@id": "node/1051822887",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6205831,
+          19.7897257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051822907",
+      "properties": {
+        "@id": "node/1051822907",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7374095,
+          19.8097474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051822973",
+      "properties": {
+        "@id": "node/1051822973",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5902204,
+          19.7565157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051823066",
+      "properties": {
+        "@id": "node/1051823066",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6738183,
+          19.7984083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051823264",
+      "properties": {
+        "@id": "node/1051823264",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.691011,
+          19.7988411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051823312",
+      "properties": {
+        "@id": "node/1051823312",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6397819,
+          19.7968512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051823321",
+      "properties": {
+        "@id": "node/1051823321",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6511189,
+          19.7978684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051829734",
+      "properties": {
+        "@id": "node/1051829734",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5606072,
+          19.7369382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051829735",
+      "properties": {
+        "@id": "node/1051829735",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7235197,
+          19.8073233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051829737",
+      "properties": {
+        "@id": "node/1051829737",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5393718,
+          19.7272041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051829741",
+      "properties": {
+        "@id": "node/1051829741",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6974445,
+          19.8015088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051829774",
+      "properties": {
+        "@id": "node/1051829774",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7478391,
+          19.8111908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051829787",
+      "properties": {
+        "@id": "node/1051829787",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5993801,
+          19.7696846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051829792",
+      "properties": {
+        "@id": "node/1051829792",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.716724,
+          19.8064245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051829800",
+      "properties": {
+        "@id": "node/1051829800",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5694405,
+          19.7419185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051829824",
+      "properties": {
+        "@id": "node/1051829824",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6665363,
+          19.7993435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051829847",
+      "properties": {
+        "@id": "node/1051829847",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5045052,
+          19.7023213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051829918",
+      "properties": {
+        "@id": "node/1051829918",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5074568,
+          19.7064069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051830055",
+      "properties": {
+        "@id": "node/1051830055",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5285684,
+          19.7218256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051830216",
+      "properties": {
+        "@id": "node/1051830216",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6308386,
+          19.792712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051830237",
+      "properties": {
+        "@id": "node/1051830237",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7037634,
+          19.8023366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051830238",
+      "properties": {
+        "@id": "node/1051830238",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.564448,
+          19.7392107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051920534",
+      "properties": {
+        "@id": "node/1051920534",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6563601,
+          19.7987922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051920828",
+      "properties": {
+        "@id": "node/1051920828",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6074661,
+          19.7837646
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051921000",
+      "properties": {
+        "@id": "node/1051921000",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.473234,
+          19.6905026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051921065",
+      "properties": {
+        "@id": "node/1051921065",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.524428,
+          19.7193121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051921239",
+      "properties": {
+        "@id": "node/1051921239",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6131084,
+          19.7871188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1051921256",
+      "properties": {
+        "@id": "node/1051921256",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6036514,
+          19.7793003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1083927295",
+      "properties": {
+        "@id": "way/1083927295",
+        "amenity": "bus_station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.573156,
+          18.8652242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1128438265",
+      "properties": {
+        "@id": "way/1128438265",
+        "amenity": "bus_station",
+        "check_date": "2024-11-03",
+        "name": "ᱵᱟᱹᱨᱯᱟᱫᱟ ᱵᱚᱥ ᱥᱴᱟᱱᱰ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.7292911,
+          21.941131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1166164510",
+      "properties": {
+        "@id": "way/1166164510",
+        "addr:postcode": "759119",
+        "amenity": "bus_station",
+        "name": "Pallahara Bus Station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.1922316,
+          21.4334988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1166186906",
+      "properties": {
+        "@id": "way/1166186906",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6083065,
+          21.6358047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1376418841",
+      "properties": {
+        "@id": "way/1376418841",
+        "amenity": "bus_station",
+        "building": "yes",
+        "bus": "yes",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7917173,
+          20.2741536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1410901356",
+      "properties": {
+        "@id": "way/1410901356",
+        "addr:city": "Cuttack",
+        "addr:district": "Cuttack",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Netaji Bus Terminal (CNBT)",
+        "operator": "Govt of Odisha",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8805395,
+          20.4546268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1410901371",
+      "properties": {
+        "@id": "way/1410901371",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Bus Parking Area",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8802017,
+          20.4559355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1410901372",
+      "properties": {
+        "@id": "way/1410901372",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Bus Parking Area",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.881637,
+          20.4547496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1460228218",
+      "properties": {
+        "@id": "way/1460228218",
+        "addr:city": "Sundargarh",
+        "addr:district": "Sundargarh",
+        "addr:postcode": "770011",
+        "addr:street": "Mudagaon_Mangaspur Road",
+        "amenity": "bus_station",
+        "building": "shed",
+        "bus": "yes",
+        "name": "Jogimal Bus Stop",
+        "public_transport": "station",
+        "wheelchair": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9767071,
+          21.9903956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1510209706",
+      "properties": {
+        "@id": "way/1510209706",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Motu Bus Station",
+        "public_transport": "station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.4004575,
+          17.8333557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1541207580",
+      "properties": {
+        "@id": "way/1541207580",
+        "amenity": "bus_station",
+        "name": "Raj Berhampur Bus Stand",
+        "name:or": "ରାଜ ବ୍ରହ୍ମପୁର ବସ୍ ଷ୍ଟାଣ୍ଡ",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.6531877,
+          21.531617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2038662949",
+      "properties": {
+        "@id": "node/2038662949",
+        "amenity": "bus_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.0975924,
+          20.8406301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2377763277",
+      "properties": {
+        "@id": "node/2377763277",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Narsinghpur Sidi",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8112731,
+          19.8956313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2408583734",
+      "properties": {
+        "@id": "node/2408583734",
+        "highway": "bus_stop",
+        "name": "Jayadev Vatika",
+        "name:or": "ଜୟଦେବ ବାଟିକା"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7845332,
+          20.2655664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2408586332",
+      "properties": {
+        "@id": "node/2408586332",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7950363,
+          20.2743952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2417835677",
+      "properties": {
+        "@id": "node/2417835677",
+        "highway": "bus_stop",
+        "name": "CRPF Square",
+        "name:or": "ସିଆରପିଏଫ ଛକ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8082248,
+          20.2845723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2417835679",
+      "properties": {
+        "@id": "node/2417835679",
+        "highway": "bus_stop",
+        "name": "Raj Mahal",
+        "name:or": "ରାଜ ମହଲ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8370237,
+          20.2621066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2417835684",
+      "properties": {
+        "@id": "node/2417835684",
+        "highway": "bus_stop",
+        "name": "Fire Station",
+        "name:or": "ଫାୟାର ଷ୍ଟେସନ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7989418,
+          20.2792914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2417835685",
+      "properties": {
+        "@id": "node/2417835685",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7935416,
+          20.2719683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2417835686",
+      "properties": {
+        "@id": "node/2417835686",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7789109,
+          20.2594746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2417835688",
+      "properties": {
+        "@id": "node/2417835688",
+        "highway": "bus_stop",
+        "name": "Power Station",
+        "name:or": "ପାୱାର ଷ୍ଟେସନ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8266704,
+          20.2728655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2417835689",
+      "properties": {
+        "@id": "node/2417835689",
+        "highway": "bus_stop",
+        "name": "Market Building",
+        "name:or": "ମାର୍କେଟ ବିଲ୍ଡିଂ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8325122,
+          20.2648141
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2417835690",
+      "properties": {
+        "@id": "node/2417835690",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8175128,
+          20.2758933
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2417835692",
+      "properties": {
+        "@id": "node/2417835692",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7819097,
+          20.2538105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2447870252",
+      "properties": {
+        "@id": "node/2447870252",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8359022,
+          20.2384214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2476722111",
+      "properties": {
+        "@id": "node/2476722111",
+        "bus": "yes",
+        "departures_board": "yes",
+        "highway": "bus_stop",
+        "name": "Kirtipur",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8339543,
+          19.2205664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2935273118",
+      "properties": {
+        "@id": "node/2935273118",
+        "highway": "bus_stop",
+        "name": "Paikakushdiha bus stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.2339055,
+          19.7846543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2999157386",
+      "properties": {
+        "@id": "node/2999157386",
+        "highway": "bus_stop",
+        "name": "Raj Mahal",
+        "name:or": "ରାଜ ମହଲ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8361148,
+          20.2617293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2999157406",
+      "properties": {
+        "@id": "node/2999157406",
+        "highway": "bus_stop",
+        "name": "AG Square",
+        "name:or": "ଏଜି ଛକ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8301523,
+          20.2659766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3062800477",
+      "properties": {
+        "@id": "node/3062800477",
+        "highway": "bus_stop",
+        "name": "Bolua Bus Stop",
+        "name:or": "ବୋଲୁଆ ବସ ଷ୍ଟପ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6215134,
+          20.8300856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3071437208",
+      "properties": {
+        "@id": "node/3071437208",
+        "amenity": "bus_station",
+        "name": "Bus Stand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.542945,
+          20.9325581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3071622767",
+      "properties": {
+        "@id": "node/3071622767",
+        "amenity": "bus_station",
+        "name": "Bus Stand, Dhenkanal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5993841,
+          20.6534069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3081945567",
+      "properties": {
+        "@id": "node/3081945567",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "New Bus Stand",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5935872,
+          20.6361891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3098491535",
+      "properties": {
+        "@id": "node/3098491535",
+        "highway": "bus_stop",
+        "name": "Jharigaon Bus Stand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.3699821,
+          19.7179704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3269960904",
+      "properties": {
+        "@id": "node/3269960904",
+        "amenity": "bus_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.2329433,
+          20.483325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3375289568",
+      "properties": {
+        "@id": "node/3375289568",
+        "addr:city": "Gopal Bihar, Sambalpur, Odisha",
+        "addr:postcode": "768005",
+        "addr:street": "National Highway 42",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Dhanupali Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9910236,
+          21.4484298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3430534363",
+      "properties": {
+        "@id": "node/3430534363",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Balasore Main Bus Stand",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.9193621,
+          21.5039578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3433488222",
+      "properties": {
+        "@id": "node/3433488222",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "operator": "Balasore New Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.9242124,
+          21.5010727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3599998019",
+      "properties": {
+        "@id": "node/3599998019",
+        "addr:city": "Chatrapur",
+        "addr:postcode": "761020",
+        "amenity": "bus_station",
+        "name": "Chatrapur Main Bus stand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9871841,
+          19.3555959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3956130035",
+      "properties": {
+        "@id": "node/3956130035",
+        "bench": "yes",
+        "bus": "yes",
+        "designation": "Sergarh",
+        "highway": "bus_stop",
+        "local_ref": "Sergarh square",
+        "name": "Sergarh",
+        "name:or": "ସେରଗଡ଼",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "source": "Wikipedia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.8435953,
+          21.4360649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3956137110",
+      "properties": {
+        "@id": "node/3956137110",
+        "bench": "yes",
+        "covered": "yes",
+        "highway": "bus_stop",
+        "name": "Santa Bus Stop",
+        "name:or": "ସାନ୍ତା ବସ ଷ୍ଟପ",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.8320675,
+          21.4462282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3989535062",
+      "properties": {
+        "@id": "node/3989535062",
+        "bench": "yes",
+        "bus": "yes",
+        "designation": "Sergarh",
+        "highway": "bus_stop",
+        "local_ref": "Sergarh square",
+        "name": "Sergarh",
+        "name:or": "ସେରଗଡ଼",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "source": "Wikipedia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.8435239,
+          21.435876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4119338824",
+      "properties": {
+        "@id": "node/4119338824",
+        "highway": "bus_stop",
+        "name": "Gandhi Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.9183504,
+          20.5277852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4119366913",
+      "properties": {
+        "@id": "node/4119366913",
+        "bench": "no",
+        "covered": "no",
+        "highway": "bus_stop",
+        "name": "Chudakia, Birat Bazaar",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.9103705,
+          20.5416559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4183319302",
+      "properties": {
+        "@id": "node/4183319302",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8430449,
+          19.8031552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4183321047",
+      "properties": {
+        "@id": "node/4183321047",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1004002,
+          19.8890347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4183321049",
+      "properties": {
+        "@id": "node/4183321049",
+        "highway": "bus_stop",
+        "name": "Chandrabhaga beach"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1113774,
+          19.8658261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4183332743",
+      "properties": {
+        "@id": "node/4183332743",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8372958,
+          19.80613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4183385010",
+      "properties": {
+        "@id": "node/4183385010",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.850899,
+          19.8054996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4185008302",
+      "properties": {
+        "@id": "node/4185008302",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8099948,
+          20.2821721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4246253533",
+      "properties": {
+        "@id": "node/4246253533",
+        "addr:postcode": "759026 ",
+        "amenity": "bus_station",
+        "name": "Hadubereni, Kamagara high school, Dhenkanal "
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5557563,
+          20.7627774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4343744196",
+      "properties": {
+        "@id": "node/4343744196",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kamakshya Chakka",
+        "name:or": "କାମାକ୍ଷା ଛକ",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.570554,
+          20.6921352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4361039353",
+      "properties": {
+        "@id": "node/4361039353",
+        "highway": "bus_stop",
+        "name": "Siaria Chhaka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.1874377,
+          20.4217235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4378939896",
+      "properties": {
+        "@id": "node/4378939896",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8455348,
+          20.2530086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4408127186",
+      "properties": {
+        "@id": "node/4408127186",
+        "highway": "bus_stop",
+        "name": "Chandahandi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.4912652,
+          19.8452162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4532538461",
+      "properties": {
+        "@id": "node/4532538461",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Koraput bus station",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.7116976,
+          18.8124896
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4556609173",
+      "properties": {
+        "@id": "node/4556609173",
+        "amenity": "bus_station",
+        "name": "Private Bus Stand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8838846,
+          20.4577631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4556713003",
+      "properties": {
+        "@id": "node/4556713003",
+        "amenity": "bus_station",
+        "name": "New Bus Stand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7823553,
+          20.4816172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4561658890",
+      "properties": {
+        "@id": "node/4561658890",
+        "addr:postcode": "752011",
+        "addr:street": "Gopinathpur bus stand",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "internet_access": "wlan",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.578415,
+          19.7529659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4562936485",
+      "properties": {
+        "@id": "node/4562936485",
+        "amenity": "bus_station",
+        "name": "New Bus Stand Athagarh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.6276602,
+          20.5170017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4572587485",
+      "properties": {
+        "@id": "node/4572587485",
+        "highway": "bus_stop",
+        "name": "OTM Chhaka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.9237251,
+          20.5292522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4572590684",
+      "properties": {
+        "@id": "node/4572590684",
+        "highway": "bus_stop",
+        "name": "Mundamala Chaka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.9283967,
+          20.5300268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4572998886",
+      "properties": {
+        "@id": "node/4572998886",
+        "highway": "bus_stop",
+        "name": "Gandhi Chhaka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.3434509,
+          20.4183854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4576625089",
+      "properties": {
+        "@id": "node/4576625089",
+        "highway": "bus_stop",
+        "name": "Bahanaga",
+        "name:en": "Bahanaga",
+        "name:hi": "Bahanaga",
+        "operator": "bls"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.7611197,
+          21.3407517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4576632789",
+      "properties": {
+        "@id": "node/4576632789",
+        "addr:street": "kati dukan",
+        "amenity": "bus_station",
+        "name": "Gopalpur",
+        "name:en": "Gopalpur",
+        "name:hi": "Gopalpur"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.82192,
+          21.3223682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4594222883",
+      "properties": {
+        "@id": "node/4594222883",
+        "amenity": "bus_station",
+        "name": "Nandankanan Bus Stand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8266071,
+          20.3936153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4739149122",
+      "properties": {
+        "@id": "node/4739149122",
+        "addr:postcode": "768201",
+        "addr:street": "Main Market Road",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Old Bus Stand (JSG)",
+        "name:en": "Old Bus Stand (JSG)",
+        "name:sat": "ᱢᱟᱨᱮ ᱵᱚᱥ ᱥᱴᱟᱱᱰ(JSG)",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0239208,
+          21.8650158
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5498872347",
+      "properties": {
+        "@id": "node/5498872347",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Rusipada Chhaka",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.1955225,
+          20.4197272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5498872348",
+      "properties": {
+        "@id": "node/5498872348",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Atanda Chhaka",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.2058147,
+          20.4172478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5498872349",
+      "properties": {
+        "@id": "node/5498872349",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Baselihata Chhaka",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.2086118,
+          20.416674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5598274154",
+      "properties": {
+        "@id": "node/5598274154",
+        "bench": "yes",
+        "bench:type": "lounger",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "kerb": "no",
+        "lit": "yes",
+        "name": "Shastrinagar",
+        "name:or": "ଶାସ୍ତ୍ରୀନଗର",
+        "operator": "Capital Region Urban Transport (CRUT)",
+        "passenger_information_display": "no",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8266287,
+          20.2813621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5612886311",
+      "properties": {
+        "@id": "node/5612886311",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Boudh bus stand",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.3221303,
+          20.8383598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5768604038",
+      "properties": {
+        "@id": "node/5768604038",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "description": "gunupur new bus stand",
+        "name": "Gunupur Bus Station",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.8122769,
+          19.0692592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5885180867",
+      "properties": {
+        "@id": "node/5885180867",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "SCHOOL",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.5152988,
+          20.1385948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6160646717",
+      "properties": {
+        "@id": "node/6160646717",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Chandanpur Bus Stop",
+        "name:or": "ଚନ୍ଦନପୁର ବସ ଷ୍ଟପ",
+        "operator": "Private",
+        "public_transport": "platform",
+        "surface": "asphalt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8171569,
+          19.8895763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6295712741",
+      "properties": {
+        "@id": "node/6295712741",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "New Bus Station",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9827352,
+          19.3527902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6392883202",
+      "properties": {
+        "@id": "node/6392883202",
+        "addr:city": "Chatrapur",
+        "addr:postcode": "761020",
+        "addr:street": "Onslow School Road",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "internet_access": "yes",
+        "name": "CHATRAPUR BUS STATION",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9816138,
+          19.351127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315910",
+      "properties": {
+        "@id": "node/6427315910",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Collectrate Bus Station",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.980441,
+          19.3536893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315911",
+      "properties": {
+        "@id": "node/6427315911",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Collectrate Bus Station",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9802564,
+          19.3537208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315912",
+      "properties": {
+        "@id": "node/6427315912",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Upper Bus Station",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9809258,
+          19.3560875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315913",
+      "properties": {
+        "@id": "node/6427315913",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Station squar Bus Station",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9795817,
+          19.3555208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315914",
+      "properties": {
+        "@id": "node/6427315914",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Railway Station Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9732732,
+          19.358598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315915",
+      "properties": {
+        "@id": "node/6427315915",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9775266,
+          19.3546637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315916",
+      "properties": {
+        "@id": "node/6427315916",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Visweswaraya Temple Bus Stop",
+        "network": "001",
+        "public_transport": "platform",
+        "ref": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9731845,
+          19.3527143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315917",
+      "properties": {
+        "@id": "node/6427315917",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "DRDA Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9781997,
+          19.3505938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315918",
+      "properties": {
+        "@id": "node/6427315918",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bus Station",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9824714,
+          19.3507194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315919",
+      "properties": {
+        "@id": "node/6427315919",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Science college Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9855667,
+          19.3504815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315920",
+      "properties": {
+        "@id": "node/6427315920",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Science college squar Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9853333,
+          19.3520581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315921",
+      "properties": {
+        "@id": "node/6427315921",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Arabindoschool Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9856445,
+          19.3520075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315922",
+      "properties": {
+        "@id": "node/6427315922",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Chatrapur OLD Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9871841,
+          19.3554795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315924",
+      "properties": {
+        "@id": "node/6427315924",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Rickapalli Squar Bus Stop",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9886512,
+          19.3596702
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315925",
+      "properties": {
+        "@id": "node/6427315925",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Cort Station Squair",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9839517,
+          19.35993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315926",
+      "properties": {
+        "@id": "node/6427315926",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "ITI Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9825683,
+          19.3645129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315927",
+      "properties": {
+        "@id": "node/6427315927",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Basana palli Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9826037,
+          19.3685831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315928",
+      "properties": {
+        "@id": "node/6427315928",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "palia Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9959365,
+          19.3597218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315929",
+      "properties": {
+        "@id": "node/6427315929",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Palia Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9968247,
+          19.3599153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315930",
+      "properties": {
+        "@id": "node/6427315930",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Science college Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9855265,
+          19.3501909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315931",
+      "properties": {
+        "@id": "node/6427315931",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Puruna chatrapur Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9777721,
+          19.3502744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315932",
+      "properties": {
+        "@id": "node/6427315932",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9700283,
+          19.3513196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6427315933",
+      "properties": {
+        "@id": "node/6427315933",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "network": "001",
+        "public_transport": "platform",
+        "ref": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9704454,
+          19.3517788
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6593022518",
+      "properties": {
+        "@id": "node/6593022518",
+        "highway": "bus_stop",
+        "name": "frnds choko"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0940935,
+          18.7722425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6670183387",
+      "properties": {
+        "@id": "node/6670183387",
+        "highway": "bus_stop",
+        "name": "Bus to Bhubaneswar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.0978694,
+          19.8902122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6670184085",
+      "properties": {
+        "@id": "node/6670184085",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Bus to Puri station",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8186734,
+          19.7933187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6984085162",
+      "properties": {
+        "@id": "node/6984085162",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Satapada Bus Stand",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.4378682,
+          19.6663099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7429523004",
+      "properties": {
+        "@id": "node/7429523004",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Hirakud Bus Stand",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.898798,
+          21.5276034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7530803529",
+      "properties": {
+        "@id": "node/7530803529",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "TF college BusStop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0046457,
+          21.4544722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8243057718",
+      "properties": {
+        "@id": "node/8243057718",
+        "addr:street": "NH 26",
+        "highway": "bus_stop",
+        "name": "Irrigation  Colony Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.1732772,
+          19.9168303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8249817207",
+      "properties": {
+        "@id": "node/8249817207",
+        "highway": "bus_stop",
+        "name": "Moter Chowk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.7944201,
+          19.7153297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8850034591",
+      "properties": {
+        "@id": "node/8850034591",
+        "highway": "bus_stop",
+        "shelter": "yes",
+        "source": "MaxarPremium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.3496813,
+          21.3086629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8850034592",
+      "properties": {
+        "@id": "node/8850034592",
+        "highway": "bus_stop",
+        "shelter": "yes",
+        "source": "MaxarPremium"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.3495808,
+          21.3090653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9099423718",
+      "properties": {
+        "@id": "node/9099423718",
+        "amenity": "bus_station",
+        "name": "Sambalpur bus station",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9816401,
+          21.4951192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10562204809",
+      "properties": {
+        "@id": "node/10562204809",
+        "amenity": "bus_station",
+        "name:en": "Bus to Puri"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1006315,
+          19.8890494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10831654151",
+      "properties": {
+        "@id": "node/10831654151",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Parlakhemundi Bus Station",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0888505,
+          18.7872445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10831660816",
+      "properties": {
+        "@id": "node/10831660816",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Parlakhemundi Three Road Junction Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0979726,
+          18.7734121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10831740298",
+      "properties": {
+        "@id": "node/10831740298",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Hadduhbangi Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9448783,
+          18.8141848
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10831769068",
+      "properties": {
+        "@id": "node/10831769068",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Kashinagar Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.8812094,
+          18.8587319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10831950896",
+      "properties": {
+        "@id": "node/10831950896",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Damanjodi Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.8980199,
+          18.7610321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10831950897",
+      "properties": {
+        "@id": "node/10831950897",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Damanjodi Junction Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9193258,
+          18.7559899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10831971162",
+      "properties": {
+        "@id": "node/10831971162",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Similiguda Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.8542204,
+          18.7066343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10831971163",
+      "properties": {
+        "@id": "node/10831971163",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Sunabeda Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.834553,
+          18.7360861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10837784470",
+      "properties": {
+        "@id": "node/10837784470",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "ONUKUDELLI BUS STOP",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.4314944,
+          18.5187619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10837784472",
+      "properties": {
+        "@id": "node/10837784472",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "ONUKUDELLI BUS STOP",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.4318902,
+          18.5193691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10837784474",
+      "properties": {
+        "@id": "node/10837784474",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Lamtaput Bus  Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.5924448,
+          18.6185346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10855892487",
+      "properties": {
+        "@id": "node/10855892487",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Dandu Gedda Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.6596601,
+          19.0738459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10855892489",
+      "properties": {
+        "@id": "node/10855892489",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Dandu Gedda Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.6601433,
+          19.0739298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10855892491",
+      "properties": {
+        "@id": "node/10855892491",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Cheekatibalarampuram",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.6548492,
+          19.0688635
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10855892492",
+      "properties": {
+        "@id": "node/10855892492",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Cheekatibalarampuram",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.6551841,
+          19.0687731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10880410891",
+      "properties": {
+        "@id": "node/10880410891",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.5824796,
+          22.1867767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11025833376",
+      "properties": {
+        "@id": "node/11025833376",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Ramanguda Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.6650503,
+          19.2149612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11026164177",
+      "properties": {
+        "@id": "node/11026164177",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Battili / Gunupur X Roads Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.7707986,
+          19.03144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11137519135",
+      "properties": {
+        "@id": "node/11137519135",
+        "addr:city": "Bhadrak",
+        "addr:district": "Bhadrak",
+        "addr:postcode": "756100",
+        "addr:street": "New Bus Stand",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "internet_access": "no",
+        "name": "New Bus Stand",
+        "operator": "Bhadrak Municipality",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.5021799,
+          21.073849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11287851383",
+      "properties": {
+        "@id": "node/11287851383",
+        "check_date": "2023-10-25",
+        "highway": "bus_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.140591,
+          20.9219805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11390744712",
+      "properties": {
+        "@id": "node/11390744712",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Gopalpur Main Bus Terminal",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9004722,
+          19.2585806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11425364620",
+      "properties": {
+        "@id": "node/11425364620",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Unit-8 Bus stop",
+        "name:or": "ୟୁନିଟ-8 ବସ ଷ୍ଟପ",
+        "public_transport": "platform",
+        "ref": "Unit-8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8193743,
+          20.2761241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11426142390",
+      "properties": {
+        "@id": "node/11426142390",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Motu Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.404404,
+          17.8338858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11494489511",
+      "properties": {
+        "@id": "node/11494489511",
+        "bench": "yes",
+        "bin": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "kerb": "no",
+        "lit": "yes",
+        "name": "SAIL Office",
+        "name:or": "ସେଲ ଅଫିସ",
+        "network": "Mo Bus",
+        "operator": "CRUT",
+        "passenger_information_display": "no",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8264294,
+          20.2795491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11494489512",
+      "properties": {
+        "@id": "node/11494489512",
+        "bench": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "kerb": "no",
+        "lit": "yes",
+        "name": "Power House Square",
+        "name:or": "ପାୱାର ହାଉସ ଛକ",
+        "network": "Mo Bus",
+        "operator": "CRUT",
+        "passenger_information_display": "no",
+        "public_transport": "platform",
+        "shelter": "yes",
+        "tactile_paving": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.825008,
+          20.2747774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11494499156",
+      "properties": {
+        "@id": "node/11494499156",
+        "bench": "yes",
+        "bench:type": "seated",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "name": "AG square bus stop",
+        "name:or": "ଏଜି ଛକ ବସ ଷ୍ଟପ",
+        "network": "Mo Bus",
+        "operator": "CRUT",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8290475,
+          20.2667504
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11494501069",
+      "properties": {
+        "@id": "node/11494501069",
+        "bench": "yes",
+        "bus": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "name": "Nautala Bus Stop",
+        "name:or": "ନତାଲା ବସ ଷ୍ଟପ୍",
+        "network": "Mo Bus",
+        "operator": "CRUT",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8293972,
+          20.2715088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11586008392",
+      "properties": {
+        "@id": "node/11586008392",
+        "addr:city": "Nimapara",
+        "addr:district": "Puri",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "internet_access": "no",
+        "name": "Nimapara Bus Stand",
+        "operator": "Govt of Odisha",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.990804,
+          20.0668733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11668828074",
+      "properties": {
+        "@id": "node/11668828074",
+        "addr:city": "Kakatpur",
+        "addr:district": "Puri",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Kakatpur New Bus Stand",
+        "network": "Goverment",
+        "operator": "OSRTC",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1878812,
+          20.0066486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11747960772",
+      "properties": {
+        "@id": "node/11747960772",
+        "amenity": "bus_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.4156382,
+          21.6856939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11769119026",
+      "properties": {
+        "@id": "node/11769119026",
+        "addr:city": "Konark",
+        "addr:district": "Puri",
+        "addr:postcode": "752111",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Konark Bus Stand",
+        "operator": "OSRTC",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.1021442,
+          19.891183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11823879005",
+      "properties": {
+        "@id": "node/11823879005",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Birapratappur",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8103703,
+          19.9009628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11944924114",
+      "properties": {
+        "@id": "node/11944924114",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Vattada Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.444994,
+          19.0005219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11944944826",
+      "properties": {
+        "@id": "node/11944944826",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Hata Seskhal Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4410633,
+          19.0109375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11944944827",
+      "properties": {
+        "@id": "node/11944944827",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Hata Seskhal.",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4485538,
+          19.0188648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11944944834",
+      "properties": {
+        "@id": "node/11944944834",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Seskhal Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4338738,
+          19.0135253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11944944864",
+      "properties": {
+        "@id": "node/11944944864",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Jimidi Peta Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4297097,
+          19.0373258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11944945057",
+      "properties": {
+        "@id": "node/11944945057",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Ladda Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4137373,
+          19.1067428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11944945136",
+      "properties": {
+        "@id": "node/11944945136",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Pitamahel Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.412337,
+          19.1331073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11944945177",
+      "properties": {
+        "@id": "node/11944945177",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Rayagada Bus Stand",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4081186,
+          19.1680777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11944945241",
+      "properties": {
+        "@id": "node/11944945241",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Kothapeta Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4222084,
+          19.2046414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11944945310",
+      "properties": {
+        "@id": "node/11944945310",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Jaykaypur Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.4216499,
+          19.2438228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11967095715",
+      "properties": {
+        "@id": "node/11967095715",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Kisiri",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.6081997,
+          19.2372054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11982638683",
+      "properties": {
+        "@id": "node/11982638683",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "check_date": "2024-06-15",
+        "name": "Semiliguda Bus Stand",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.8536473,
+          18.7065017
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11982641728",
+      "properties": {
+        "@id": "node/11982641728",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "check_date": "2024-06-15",
+        "name": "OSRTC Bus Terminal",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.847267,
+          18.7165533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176792396",
+      "properties": {
+        "@id": "node/12176792396",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Sambalpur City Railway Station",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "1",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0067186,
+          21.4763817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176792397",
+      "properties": {
+        "@id": "node/12176792397",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Sambalpur City Railway Station Square",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "2",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0040063,
+          21.4753833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176792398",
+      "properties": {
+        "@id": "node/12176792398",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Shaktipara",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "3",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9981698,
+          21.4801037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176792399",
+      "properties": {
+        "@id": "node/12176792399",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Amruth Vihar",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "4",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9914432,
+          21.4904601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176792400",
+      "properties": {
+        "@id": "node/12176792400",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Birsa Munda Chowk Ainthapali",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "5",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9887113,
+          21.493553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828701",
+      "properties": {
+        "@id": "node/12176828701",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Ainthapali Chowk",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "6",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9863569,
+          21.4943578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828702",
+      "properties": {
+        "@id": "node/12176828702",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "internet_access": "yes",
+        "internet_access:fee": "yes",
+        "name": "Ainthapali Bus Terminal",
+        "network": "200, 202",
+        "operator": "CRUT MOBUS",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9839559,
+          21.4953852
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828703",
+      "properties": {
+        "@id": "node/12176828703",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Ainthapali Chowk",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "8",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9863739,
+          21.4946634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828704",
+      "properties": {
+        "@id": "node/12176828704",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Birsa Munda Chowk Ainthapali",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "9",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9889151,
+          21.4937466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828705",
+      "properties": {
+        "@id": "node/12176828705",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "PHD Field",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "10",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9869038,
+          21.4927375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828706",
+      "properties": {
+        "@id": "node/12176828706",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Education And Training Center Ainthpali",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "11",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9858933,
+          21.4911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828707",
+      "properties": {
+        "@id": "node/12176828707",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "LIC Offfice Ainthapali",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "12",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9842813,
+          21.4879304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828708",
+      "properties": {
+        "@id": "node/12176828708",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Srit Colony",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "13",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9834136,
+          21.4856781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828709",
+      "properties": {
+        "@id": "node/12176828709",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Budharaja Temple",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "14",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9813234,
+          21.4830451
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828710",
+      "properties": {
+        "@id": "node/12176828710",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Sai Temple",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "15",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9791741,
+          21.4807285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828711",
+      "properties": {
+        "@id": "node/12176828711",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Reliance Smart Budharaja",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "16",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9782917,
+          21.4788936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828712",
+      "properties": {
+        "@id": "node/12176828712",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "GM University",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "17",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9764776,
+          21.4746916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828713",
+      "properties": {
+        "@id": "node/12176828713",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "District Head Quarter Hospital",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "18",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9742444,
+          21.4731869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828714",
+      "properties": {
+        "@id": "node/12176828714",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Pani Tank Chowk Sambalpur",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "19",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9719275,
+          21.4720171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828715",
+      "properties": {
+        "@id": "node/12176828715",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Modipara Chowk",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "20",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9687823,
+          21.4709252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828716",
+      "properties": {
+        "@id": "node/12176828716",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "OSRTC Depot",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "21",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9677915,
+          21.4730309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828717",
+      "properties": {
+        "@id": "node/12176828717",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "City Center Mall",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "22",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9656717,
+          21.4748705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828718",
+      "properties": {
+        "@id": "node/12176828718",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Cherupara Chowk",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "23",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9634879,
+          21.4768752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828719",
+      "properties": {
+        "@id": "node/12176828719",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "JLN Road",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "24",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9610181,
+          21.4795955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12176828720",
+      "properties": {
+        "@id": "node/12176828720",
+        "bus": "yes",
+        "departures_board": "timetable",
+        "highway": "bus_stop",
+        "name": "Khetrajpur Railway Station",
+        "network": "200",
+        "operator": "CRUT MOBUS",
+        "public_transport": "platform",
+        "ref": "25",
+        "shelter": "no",
+        "source": "https://ugc.production.linktr.ee/8d28a342-3ea6-463b-b5bc-0d3cc692e876_Mo-Bus-Sambalpur-Schedule.pdf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.9596969,
+          21.4816689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12260543513",
+      "properties": {
+        "@id": "node/12260543513",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Badheimunda Chowk",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0394708,
+          21.8628467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12260719727",
+      "properties": {
+        "@id": "node/12260719727",
+        "highway": "bus_stop",
+        "name": "Master Canteen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8400299,
+          20.2669106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12362643901",
+      "properties": {
+        "@id": "node/12362643901",
+        "highway": "bus_stop",
+        "name": "Malidihi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.274471,
+          21.8132533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12362706502",
+      "properties": {
+        "@id": "node/12362706502",
+        "highway": "bus_stop",
+        "name": "Badbahal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.2045418,
+          21.8104195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12362706601",
+      "properties": {
+        "@id": "node/12362706601",
+        "highway": "bus_stop",
+        "name": "Badbahal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.2257043,
+          21.8084694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12362715802",
+      "properties": {
+        "@id": "node/12362715802",
+        "highway": "bus_stop",
+        "name": "Samasingha"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.1886835,
+          21.7805557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12362715803",
+      "properties": {
+        "@id": "node/12362715803",
+        "highway": "bus_stop",
+        "name": "Junadihi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.1629403,
+          21.70361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12362715804",
+      "properties": {
+        "@id": "node/12362715804",
+        "highway": "bus_stop",
+        "name": "Jogiadihi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.2772856,
+          21.8275854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12362715805",
+      "properties": {
+        "@id": "node/12362715805",
+        "highway": "bus_stop",
+        "name": "Khandokata"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.3260823,
+          21.795413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12362715806",
+      "properties": {
+        "@id": "node/12362715806",
+        "highway": "bus_stop",
+        "name": "Patrapali"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.3534515,
+          21.7776575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12362733601",
+      "properties": {
+        "@id": "node/12362733601",
+        "highway": "bus_stop",
+        "name": "Pokharasalhe"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.2257069,
+          21.8084827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12362733603",
+      "properties": {
+        "@id": "node/12362733603",
+        "highway": "bus_stop",
+        "name": "Saeda"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.3590857,
+          21.7621678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12362733801",
+      "properties": {
+        "@id": "node/12362733801",
+        "highway": "bus_stop",
+        "name": "Junani"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.3137626,
+          21.797672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12363074276",
+      "properties": {
+        "@id": "node/12363074276",
+        "highway": "bus_stop",
+        "name": "Malidihi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.2744817,
+          21.8132558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12363200752",
+      "properties": {
+        "@id": "node/12363200752",
+        "highway": "bus_stop",
+        "name": "Khandokata"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.3261166,
+          21.7955448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12363220834",
+      "properties": {
+        "@id": "node/12363220834",
+        "highway": "bus_stop",
+        "name": "Junani"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.3142431,
+          21.7976553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12363800801",
+      "properties": {
+        "@id": "node/12363800801",
+        "highway": "bus_stop",
+        "name": "Taesar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.4947108,
+          21.7616575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12595642776",
+      "properties": {
+        "@id": "node/12595642776",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "bus stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.903591,
+          18.7595387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12595642800",
+      "properties": {
+        "@id": "node/12595642800",
+        "addr:city": "damanjodi",
+        "addr:district": "koraput",
+        "addr:postcode": "763008",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "name": "damanjodi bus terminal",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.8985369,
+          18.7591775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12745157729",
+      "properties": {
+        "@id": "node/12745157729",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Luhapank Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.4040443,
+          21.0705095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12745192222",
+      "properties": {
+        "@id": "node/12745192222",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Betagargh Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.4106282,
+          21.0671916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12863088005",
+      "properties": {
+        "@id": "node/12863088005",
+        "highway": "bus_stop",
+        "name": "Jamu Chaka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.6634956,
+          21.5525537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12863088009",
+      "properties": {
+        "@id": "node/12863088009",
+        "highway": "bus_stop",
+        "name": "Kartik Chaka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.6593179,
+          21.5431449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13124608765",
+      "properties": {
+        "@id": "node/13124608765",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "SECTOR 2 BUS STOP",
+        "public_transport": "platform",
+        "ref": "SECTOR 2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8788303,
+          22.2456522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13133707620",
+      "properties": {
+        "@id": "node/13133707620",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8438811,
+          20.4713432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13133800492",
+      "properties": {
+        "@id": "node/13133800492",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8528449,
+          20.4721456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13133811622",
+      "properties": {
+        "@id": "node/13133811622",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8528151,
+          20.4717719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13133820001",
+      "properties": {
+        "@id": "node/13133820001",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8526886,
+          20.4719791
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13286415716",
+      "properties": {
+        "@id": "node/13286415716",
+        "bench": "yes",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Puri Canal",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8817925,
+          20.3197671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13335877494",
+      "properties": {
+        "@id": "node/13335877494",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "covered": "yes",
+        "departures_board": "no",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Bhutasarasingi Bus Stop",
+        "public_transport": "platform",
+        "route_ref": "Behrampur, Purushottampur, Kodala, Polsara, Aska",
+        "shelter": "yes",
+        "sign": "yes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8621543,
+          19.5366342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13335978121",
+      "properties": {
+        "@id": "node/13335978121",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "check_date": "2026-11-20",
+        "name": "Purushottampur Bus Stand",
+        "name:en": "Purushottampur Bus Stand",
+        "name:or": "ପୁରୁଷୋତ୍ତମପୁର ବସ୍ ଷ୍ଟାଣ୍ଡ",
+        "public_transport": "station",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.887749,
+          19.5200417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13337147201",
+      "properties": {
+        "@id": "node/13337147201",
+        "highway": "bus_stop",
+        "name": "Jaydev vihar bus stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8247042,
+          20.2962223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13337154201",
+      "properties": {
+        "@id": "node/13337154201",
+        "highway": "bus_stop",
+        "name": "Jaydev Vihar to Nandan Kanan Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8244698,
+          20.2961516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13366127075",
+      "properties": {
+        "@id": "node/13366127075",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9677466,
+          19.4461385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13371332872",
+      "properties": {
+        "@id": "node/13371332872",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "ଭାଟକୁମାରଡା",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.872948,
+          19.4382277
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13371364246",
+      "properties": {
+        "@id": "node/13371364246",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Ranajhali bus stop",
+        "name:or": "ରଣଝାଳି",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8673435,
+          19.5018303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13371415611",
+      "properties": {
+        "@id": "node/13371415611",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Pagala Baba Square",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8654262,
+          19.4252671
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13371439865",
+      "properties": {
+        "@id": "node/13371439865",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8458225,
+          19.3078286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13379506436",
+      "properties": {
+        "@id": "node/13379506436",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Dasiamaripalli Bus Stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8492755,
+          19.5421972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13379510990",
+      "properties": {
+        "@id": "node/13379510990",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "Badakharida Bus Stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8370057,
+          19.550446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13379510991",
+      "properties": {
+        "@id": "node/13379510991",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8246187,
+          19.5557412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13383009867",
+      "properties": {
+        "@id": "node/13383009867",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "ବଡ଼ ମେଡ଼ିକାଲ ବସ ଷ୍ଟପ୍",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8126222,
+          19.3069783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13383096128",
+      "properties": {
+        "@id": "node/13383096128",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "no",
+        "name": "ପୁଟବଗଡ",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8736315,
+          19.4013552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13390007106",
+      "properties": {
+        "@id": "node/13390007106",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "ପୁଟିଆପଦର",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.818124,
+          19.4774042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13466572161",
+      "properties": {
+        "@id": "node/13466572161",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Nalabanta",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.6670838,
+          19.5822952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13466577131",
+      "properties": {
+        "@id": "node/13466577131",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.7454515,
+          19.4826536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13466579255",
+      "properties": {
+        "@id": "node/13466579255",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.7161879,
+          19.5170888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13466584278",
+      "properties": {
+        "@id": "node/13466584278",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.7457081,
+          19.4794612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13466588104",
+      "properties": {
+        "@id": "node/13466588104",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.6981485,
+          19.5535571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13466606817",
+      "properties": {
+        "@id": "node/13466606817",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Makarajhola bus stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.7506004,
+          19.4454781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13466633913",
+      "properties": {
+        "@id": "node/13466633913",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Samarjhola",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.7533315,
+          19.4225629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13505712160",
+      "properties": {
+        "@id": "node/13505712160",
+        "highway": "bus_stop",
+        "name": "Lohajhara"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8698449,
+          19.3473282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13519619302",
+      "properties": {
+        "@id": "node/13519619302",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Hindula bus stop",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9289082,
+          19.481081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13519620541",
+      "properties": {
+        "@id": "node/13519620541",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.995926,
+          19.4316413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13546389699",
+      "properties": {
+        "@id": "node/13546389699",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "IGKC Bus Stop",
+        "network": "Ama Bus",
+        "network:wikidata": "Q60768095",
+        "operator": "AMA BUS",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.76379,
+          20.2747384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13690689001",
+      "properties": {
+        "@id": "node/13690689001",
+        "highway": "bus_stop",
+        "name": "Mo Bus Stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8717656,
+          20.3089875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13760312517",
+      "properties": {
+        "@id": "node/13760312517",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Sanachadhiapada",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.7420349,
+          19.5908095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13805563554",
+      "properties": {
+        "@id": "node/13805563554",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Motu Bus Station",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.4004471,
+          17.8333525
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13853634914",
+      "properties": {
+        "@id": "node/13853634914",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Madhupur",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.7594197,
+          21.844244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13853634915",
+      "properties": {
+        "@id": "node/13853634915",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kundeidiha",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.6999204,
+          21.8106415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13853652093",
+      "properties": {
+        "@id": "node/13853652093",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Balia Chowk",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.6666688,
+          21.7861511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13853652170",
+      "properties": {
+        "@id": "node/13853652170",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kansar Bustop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.6482469,
+          21.7942379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13853652217",
+      "properties": {
+        "@id": "node/13853652217",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Burda Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.6077192,
+          21.7850798
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13853652281",
+      "properties": {
+        "@id": "node/13853652281",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Jarda Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.5845343,
+          21.7842215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13853652282",
+      "properties": {
+        "@id": "node/13853652282",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Kusumnali Bus Stop",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.5715699,
+          21.7744712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14026185401",
+      "properties": {
+        "@id": "node/14026185401",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Parlakhemundi  X Roads Bus Stop",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.0978152,
+          18.7719501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14190751996",
+      "properties": {
+        "@id": "node/14190751996",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Jujomura Bus Stand",
+        "network": "OSRTC",
+        "operator": "Government Of Odisha",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.138219,
+          21.2393085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14208200529",
+      "properties": {
+        "@id": "node/14208200529",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Samal Bus Stop",
+        "network": "OSRTC",
+        "operator": "Govt of Odisha",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.7973272,
+          20.9173115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14264615048",
+      "properties": {
+        "@id": "node/14264615048",
+        "amenity": "bus_station",
+        "bus": "yes",
+        "check_date": "2026-09-20",
+        "name": "Raj Berhampur Bus Stand",
+        "public_transport": "station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.6532383,
+          21.5316267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14394533219",
+      "properties": {
+        "@id": "node/14394533219",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Taratarini Temple Hilltop Bus Stop",
+        "name:or": "ତାରାତାରିଣୀ ମନ୍ଦିର ଉପର ବସ୍ ଷ୍ଟପ୍",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8987134,
+          19.4892469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14394533220",
+      "properties": {
+        "@id": "node/14394533220",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Taratarini Temple Foothill Bus Stop",
+        "name:or": "ତାରାତାରିଣୀ ପାଦଦେଶ ବସ୍ ଷ୍ଟପ୍",
+        "public_transport": "platform"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.9005038,
+          19.4921269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14399212523",
+      "properties": {
+        "@id": "node/14399212523",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "lit": "yes",
+        "name": "Kaali Mandira Bus Stop",
+        "name:en": "Kaali Mandira Bus Stop",
+        "name:or": "କାଳୀ ମନ୍ଦିର ଛକ",
+        "public_transport": "platform",
+        "shelter": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8791785,
+          19.5217959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14483076211",
+      "properties": {
+        "@id": "node/14483076211",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.7561383,
+          19.2011256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14486038159",
+      "properties": {
+        "@id": "node/14486038159",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "check_date:bin": "2026-12-25",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          84.8900467,
+          19.5193448
+        ]
+      }
+    }
+  ]
+}
