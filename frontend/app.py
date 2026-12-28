@@ -125,17 +125,6 @@ st.set_page_config(
 
 
 st.markdown("""
-/* Fix invisible form labels */
-.stTextInput label,
-.stTextArea label,
-.stSelectbox label,
-.stNumberInput label,
-.stRadio label,
-.stCheckbox label,
-.stDateInput label {
-    color: #222222 !important;
-    font-weight: 600 !important;
-}
 <style>
 
 /* Sidebar welcome message */
@@ -179,6 +168,17 @@ st.markdown("""
     background-color: #f3f7fb;
 }
 
+/* Fix invisible form labels */
+.stTextInput label,
+.stTextArea label,
+.stSelectbox label,
+.stNumberInput label,
+.stRadio label,
+.stCheckbox label,
+.stDateInput label {
+    color: #222222 !important;
+    font-weight: 600 !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
