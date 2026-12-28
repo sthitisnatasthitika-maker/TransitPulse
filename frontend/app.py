@@ -125,6 +125,17 @@ st.set_page_config(
 
 
 st.markdown("""
+/* Fix invisible form labels */
+.stTextInput label,
+.stTextArea label,
+.stSelectbox label,
+.stNumberInput label,
+.stRadio label,
+.stCheckbox label,
+.stDateInput label {
+    color: #222222 !important;
+    font-weight: 600 !important;
+}
 <style>
 
 /* Sidebar welcome message */
