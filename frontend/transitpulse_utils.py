@@ -4,12 +4,24 @@ import pandas as pd
 import streamlit as st
 
 # API_URL = os.getenv("TRANSITPULSE_API_URL", "http://127.0.0.1:8001")
-API_URL = os.getenv("TRANSITPULSE_API_URL", "http://127.0.0.1:8002")
+# API_URL = os.getenv("TRANSITPULSE_API_URL", "http://127.0.0.1:8002")
+# try:
+#     API_URL = st.secrets.get("TRANSITPULSE_API_URL", API_URL)
+# except Exception:
+#     pass
+# REQUEST_TIMEOUT = 15
+
+API_URL = os.getenv(
+    "TRANSITPULSE_API_URL",
+    "https://transitpulse-2m3b.onrender.com"
+)
+
 try:
     API_URL = st.secrets.get("TRANSITPULSE_API_URL", API_URL)
 except Exception:
     pass
-REQUEST_TIMEOUT = 15
+
+REQUEST_TIMEOUT = 30
 
 @st.cache_data(ttl=45, show_spinner=False)
 def get_stops():

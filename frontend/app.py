@@ -112,6 +112,7 @@
 
 import pandas as pd
 import streamlit as st
+API_URL = "https://transitpulse-2m3b.onrender.com"
 
 from transitpulse_utils import get_stops, page_intro, add_sidebar_links
 from auth import require_login
